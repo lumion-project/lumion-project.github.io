@@ -260,6 +260,7 @@ body {
   <small>© 2026 LUMION. All rights reserved.</small>
 </footer>
 
+
 <script>
 const video = document.getElementById('brandVideo');
 const soundButton = document.getElementById('soundButton');
@@ -267,8 +268,10 @@ const playButton = document.getElementById('playButton');
 
 function updateButtons() {
   soundButton.textContent = video.muted
-    ? '♫ 음악 켜기'
-    : '♫ 음악 끄기';
+    ? '♫ MUSIC OFF · 음악 켜기'
+    : '♫ MUSIC ON · 음악 끄기';
+
+  soundButton.setAttribute('aria-pressed', String(!video.muted));
 
   playButton.textContent = video.paused
     ? '▶ 재생'
@@ -277,9 +280,18 @@ function updateButtons() {
 
 function toggleSound() {
   video.muted = !video.muted;
+
+  try {
+    localStorage.setItem(
+      'lumionMusic',
+      video.muted ? 'off' : 'on'
+    );
+  } catch (e) {}
+
   if (!video.muted && video.paused) {
     video.play().catch(updateButtons);
   }
+
   updateButtons();
 }
 
@@ -296,22 +308,47 @@ function restartVideo() {
   video.play().catch(updateButtons);
 }
 
-video.addEventListener('play',updateButtons);
-video.addEventListener('pause',updateButtons);
-video.addEventListener('volumechange',updateButtons);
+video.addEventListener('play', updateButtons);
+video.addEventListener('pause', updateButtons);
+video.addEventListener('volumechange', updateButtons);
+video.addEventListener('ended', updateButtons);
 
-video.addEventListener('ended',function(){
-  video.load();
-  updateButtons();
-});
-
-if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+async function startBrandFilm() {
   video.autoplay = false;
-  video.pause();
+
+  let musicSetting = null;
+
+  try {
+    musicSetting = localStorage.getItem('lumionMusic');
+  } catch (e) {}
+
+  video.muted = musicSetting === 'off';
+  video.volume = 0.5;
+
+  if (window.matchMedia(
+    '(prefers-reduced-motion: reduce)'
+  ).matches) {
+    video.pause();
+    updateButtons();
+    return;
+  }
+
+  try {
+    await video.play();
+  } catch (e) {
+    video.muted = true;
+
+    try {
+      await video.play();
+    } catch (e) {}
+  }
+
+  updateButtons();
 }
 
-updateButtons();
+startBrandFilm();
 </script>
+
 
 </body>
 </html>
