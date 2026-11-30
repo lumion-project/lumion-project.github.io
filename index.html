@@ -266,10 +266,19 @@ const video = document.getElementById('brandVideo');
 const soundButton = document.getElementById('soundButton');
 const playButton = document.getElementById('playButton');
 
+
 function updateButtons() {
   soundButton.textContent = video.muted
-    ? '♫ MUSIC OFF · 음악 켜기'
-    : '♫ MUSIC ON · 음악 끄기';
+    ? '♫ MUSIC OFF'
+    : '♫ MUSIC ON';
+
+  soundButton.style.background = video.muted
+    ? '#e5eed8'
+    : '#304b3b';
+
+  soundButton.style.color = video.muted
+    ? '#304b3b'
+    : '#ffffff';
 
   soundButton.setAttribute('aria-pressed', String(!video.muted));
 
