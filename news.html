@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEWS | 루미온 LUMION</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <a class="logo" href="index.html">
+      <img src="lumion-logo.png" alt="LUMION">
+    </a>
+
+    <div class="menu">
+      <a href="index.html">HOME</a>
+      <a href="about.html">ABOUT</a>
+      <a href="lecture.html">LECTURE</a>
+      <a href="project.html">PROJECT</a>
+      <a href="archive.html">ARCHIVE</a>
+      <a href="magazine.html">MAGAZINE</a>
+      <a href="news.html" class="active" aria-current="page">NEWS</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-heading">
+    <div class="eyebrow">06 / NEWS</div>
+    <h1>NEWS</h1>
+    <p>새로운 배움의 시작, 루미온의 소식.</p>
+  </section>
+
+  <section style="padding-top:0;">
+
+    <div style="text-align:center;">
+      <div class="eyebrow">STAY CONNECTED</div>
+
+      <h2>루미온의 새로운 소식</h2>
+
+      <p>
+        루미온의 새로운 이야기와<br>
+        함께할 배움의 기회를 만나보세요.
+      </p>
+    </div>
+
+    <div class="news-tabs">
+
+      <button type="button"
+              class="news-tab active"
+              aria-pressed="true"
+              onclick="filterNews('all',this)">
+        전체
+      </button>
+
+      <button type="button"
+              class="news-tab"
+              aria-pressed="false"
+              onclick="filterNews('notice',this)">
+        공지사항
+      </button>
+
+      <button type="button"
+              class="news-tab"
+              aria-pressed="false"
+              onclick="filterNews('lecture',this)">
+        강연 소식
+      </button>
+
+    </div>
+
+    <div class="news-board">
+
+      <details class="news-item"
+               data-category="notice">
+
+        <summary>
+          <span class="news-category">
+            공지사항
+          </span>
+          루미온 홈페이지 안내
+        </summary>
+
+        <div class="news-content">
+          루미온 홈페이지를 방문해 주셔서
+          감사합니다.<br><br>
+
+          현재 홈페이지를 준비하고 있으며,
+          확인된 교육 정보와 활동 소식을
+          순차적으로 게시할 예정입니다.
+        </div>
+
+      </details>
+
+      <details class="news-item"
+               data-category="lecture">
+
+        <summary>
+          <span class="news-category">
+            강연 소식
+          </span>
+          강연 소식 안내
+        </summary>
+
+        <div class="news-content">
+          새로운 강연과 프로젝트에 관한
+          소식은 세부 내용이 확정되는 대로
+          안내하겠습니다.
+        </div>
+
+      </details>
+
+    </div>
+
+    <p style="text-align:center;
+       color:#667c60; margin-top:30px;
+       font-size:14px;">
+      새로운 소식은 이곳에서 확인하실 수 있습니다.
+    </p>
+
+  </section>
+
+  <section style="padding-top:0;">
+
+    <div class="panel"
+         style="text-align:center;">
+
+      <div class="eyebrow">NEW JOURNEY</div>
+
+      <h2>새로운 배움의 여정.</h2>
+
+      <p>
+        루미온의 강연과 프로젝트를
+        만나보세요.
+      </p>
+
+      <a class="btn" href="project.html">
+        루미온 프로젝트 보기 →
+      </a>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer>
+
+  <div class="footer-logo">LUMION</div>
+
+  <p style="font-size:17px;">
+    나를 알아가는 배움, 함께 성장하는 시간.
+  </p>
+
+  <p style="font-size:14px;">
+    부산·경남 지역 강연 프로젝트
+  </p>
+
+  <div class="footer-line"></div>
+
+  <small style="color:#c6d5c3;">
+    © 2026 LUMION. All rights reserved.
+  </small>
+
+</footer>
+
+<script>
+
+function filterNews(category, button) {
+
+  document.querySelectorAll('.news-item')
+    .forEach(item => {
+
+      item.hidden = !(
+        category === 'all' ||
+        item.dataset.category === category
+      );
+
+      if (item.hidden) {
+        item.open = false;
+      }
+
+    });
+
+  document.querySelectorAll('.news-tab')
+    .forEach(tab => {
+
+      tab.classList.remove('active');
+      tab.setAttribute('aria-pressed', 'false');
+
+    });
+
+  button.classList.add('active');
+  button.setAttribute('aria-pressed', 'true');
+
+}
+
+</script>
+
+</body>
+</html>
