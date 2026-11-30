@@ -387,3 +387,114 @@ button:focus-visible {
     animation: none !important;
   }
 }
+
+/* LUMION Mobile Optimization */
+
+.menu-toggle {
+  display: none;
+}
+
+@media screen and (max-width: 760px) {
+
+  header nav {
+    position: relative;
+    justify-content: space-between;
+    padding: 12px 5%;
+    gap: 10px;
+  }
+
+  .logo img {
+    height: 48px;
+    max-width: 180px;
+    object-fit: contain;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: #e5eed8;
+    color: #304b3b;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 15px;
+    font-size: 24px;
+    cursor: pointer;
+  }
+
+  nav:has(.menu-toggle) .menu {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    background: #fffcf6;
+    padding: 10px;
+    border-radius: 16px;
+  }
+
+  nav:has(.menu-toggle) .menu.open {
+    display: flex;
+  }
+
+  .menu a {
+    padding: 12px 15px;
+    font-size: 14px;
+  }
+
+  .brand-film {
+    aspect-ratio: auto !important;
+    overflow: visible !important;
+  }
+
+  .brand-film video {
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: 16/9;
+  }
+
+  .film-controls {
+    position: static !important;
+    justify-content: center;
+    padding: 12px 8px;
+    background: #fffcf6;
+    gap: 6px !important;
+  }
+
+  .film-controls button {
+    font-size: 12px;
+    padding: 10px 12px !important;
+  }
+
+  #welcomePopup {
+    width: 90% !important;
+    max-height: 88dvh;
+    overflow-y: auto;
+    padding: 22px !important;
+  }
+
+  #welcomePopup h2 {
+    font-size: 22px !important;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  h2 {
+    font-size: 25px;
+  }
+
+  p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .feature-image {
+    max-width: 100%;
+    height: auto;
+  }
+
+  footer {
+    padding: 40px 6% 25px;
+  }
+
+}
