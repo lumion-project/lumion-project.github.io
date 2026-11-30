@@ -121,7 +121,18 @@ body {
     <a class="logo" href="index.html">
       <img src="lumion-logo.png" alt="LUMION">
     </a>
-    <div class="menu">
+    
+<button class="menu-toggle"
+        type="button"
+        aria-label="메뉴 열기"
+        aria-expanded="false"
+        aria-controls="mainMenu"
+        onclick="const open = this.nextElementSibling.classList.toggle('open'); this.setAttribute('aria-expanded', String(open)); this.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기'); this.textContent = open ? '✕' : '☰';">
+  ☰
+</button>
+
+<div class="menu" id="mainMenu">
+
       <a href="index.html" class="active" aria-current="page">HOME</a>
       <a href="about.html">ABOUT</a>
       <a href="lecture.html">LECTURE</a>
