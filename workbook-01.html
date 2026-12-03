@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>나를 알아가는 시간 | LUMION</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #f8f5ed;
+  color: #40543b;
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+header {
+  background: #fffdf8;
+  padding: 22px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e4e7db;
+}
+
+header a {
+  color: #627b4e;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #849474;
+}
+
+h1 {
+  font-family: serif;
+  font-size: 38px;
+  margin: 18px 0;
+}
+
+.subtitle {
+  color: #7d8873;
+  line-height: 1.8;
+}
+
+.viewer {
+  background: #e9eddf;
+  padding: 28px;
+  border-radius: 25px;
+  margin: 35px auto 20px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 720px;
+  margin: auto;
+  background: white;
+  box-shadow: 0 8px 30px rgba(0,0,0,.12);
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin: 25px 0;
+}
+
+button {
+  background: #fffdf8;
+  color: #526747;
+  border: 1px solid #cbd5bf;
+  border-radius: 25px;
+  padding: 13px 20px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #e3ead9;
+}
+
+button:disabled {
+  opacity: .4;
+  cursor: default;
+}
+
+.download {
+  display: inline-block;
+  background: #627b4e;
+  color: white;
+  padding: 16px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin: 15px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  background: #40543b;
+  color: white;
+  line-height: 2;
+}
+
+#status {
+  font-size: 14px;
+  color: #627b4e;
+}
+
+@media(max-width:600px) {
+  main { padding: 30px 12px; }
+  h1 { font-size: 29px; }
+  .viewer { padding: 10px; }
+  .controls { gap: 12px; }
+  button { padding: 12px 14px; }
+  .logo { font-size: 17px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="archive.html#growth-workbook">
+    ← ARCHIVE 돌아가기
+  </a>
+  <div class="logo">LUMION</div>
+</header>
+
+<main>
+
+  <div class="eyebrow">
+    LUMION GROWTH WORKBOOK · VOL. 01
+  </div>
+
+  <h1>나를 알아가는 시간</h1>
+
+  <p class="subtitle">
+    내 안의 가능성을 발견하는 작은 여정.<br>
+    한 페이지씩 천천히 만나보세요.
+  </p>
+
+  <div class="viewer">
+    <p id="status" role="status">
+      워크북을 불러오고 있습니다...
+    </p>
+    <canvas id="pdfCanvas"
+            aria-label="워크북 페이지 미리보기">
+    </canvas>
+  </div>
+
+  <div class="controls">
+    <button id="prev" disabled>
+      〈 이전
+    </button>
+
+    <strong id="pageInfo">- / -</strong>
+
+    <button id="next" disabled>
+      다음 〉
+    </button>
+  </div>
+
+  <a class="download"
+     href="lumion-workbook-01.pdf"
+     download>
+    ↓ 무료 PDF 다운로드
+  </a>
+
+  <p class="subtitle">
+    개인 기록은 제출할 필요 없이<br>
+    자유롭게 활용하실 수 있습니다.
+  </p>
+
+</main>
+
+<footer>
+  <strong style="letter-spacing:5px;">LUMION</strong>
+  <br>
+  나를 알아가는 배움, 함께 성장하는 시간.
+  <br>
+  <small>© 2026 LUMION</small>
+</footer>
+
+<script type="module">
+import * as pdfjsLib from
+'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs';
+
+pdfjsLib.GlobalWorkerOptions.workerSrc =
+'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+
+let pdf = null;
+let pageNumber = 1;
+let rendering = false;
+
+const canvas = document.getElementById('pdfCanvas');
+const context = canvas.getContext('2d');
+const prev = document.getElementById('prev');
+const next = document.getElementById('next');
+const status = document.getElementById('status');
+
+async function renderPage() {
+  if (!pdf || rendering) return;
+
+  rendering = true;
+  prev.disabled = true;
+  next.disabled = true;
+
+  try {
+    const page = await pdf.getPage(pageNumber);
+    const viewport = page.getViewport({ scale: 2 });
+
+    canvas.width = viewport.width;
+    canvas.height = viewport.height;
+
+    await page.render({
+      canvasContext: context,
+      viewport: viewport
+    }).promise;
+
+    document.getElementById('pageInfo').textContent =
+      pageNumber + ' / ' + pdf.numPages;
+
+    status.textContent = '';
+
+  } catch (error) {
+    status.textContent =
+      '페이지를 불러오지 못했습니다. 다시 시도해 주세요.';
+  } finally {
+    rendering = false;
+    prev.disabled = pageNumber <= 1;
+    next.disabled = pageNumber >= pdf.numPages;
+  }
+}
+
+prev.addEventListener('click', () => {
+  if (rendering || pageNumber <= 1) return;
+  pageNumber--;
+  renderPage();
+});
+
+next.addEventListener('click', () => {
+  if (rendering || !pdf || pageNumber >= pdf.numPages) return;
+  pageNumber++;
+  renderPage();
+});
+
+try {
+  pdf = await pdfjsLib.getDocument(
+    'lumion-workbook-01.pdf'
+  ).promise;
+
+  await renderPage();
+
+} catch (error) {
+  status.textContent =
+    '미리보기를 불러올 수 없습니다. 아래 PDF 다운로드를 이용해 주세요.';
+}
+</script>
+
+</body>
+</html>
