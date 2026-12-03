@@ -176,30 +176,54 @@
     <p>나만의 속도로 읽고, 생각하고, 성장하는 시간.</p>
   </div>
 
-  <div class="archive-links">
+  
+<style>
+.archive-links .archive-link {
+  padding: 0;
+  background: transparent;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(70, 80, 50, .08);
+  transition: transform .3s, box-shadow .3s;
+}
 
-    <a class="archive-link archive-green"
-       href="#lecture-library">
-      <div>01 / LECTURE</div>
-      <strong>강연 자료실</strong>
-      <span>강연의 지혜를 다시 만나는 공간</span>
-    </a>
+.archive-links .archive-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
 
-    <a class="archive-link archive-purple"
-       href="#growth-workbook">
-      <div>02 / WORKBOOK</div>
-      <strong>성장 워크북</strong>
-      <span>나를 발견하고 성장하는 실천형 교재</span>
-    </a>
+.archive-links .archive-link:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(70, 80, 50, .15);
+}
+</style>
 
-    <a class="archive-link archive-peach"
-       href="#growth-activity">
-      <div>03 / ACTIVITY</div>
-      <strong>마음성장 활동지</strong>
-      <span>작은 실천이 변화를 만드는 활동자료</span>
-    </a>
+<div class="archive-links">
 
-  </div>
+  <a class="archive-link"
+     href="#lecture-library">
+    <img src="archive-lecture.png"
+         alt="강연 자료실"
+         loading="lazy">
+  </a>
+
+  <a class="archive-link"
+     href="#growth-workbook">
+    <img src="archive-workbook.png"
+         alt="성장 워크북"
+         loading="lazy">
+  </a>
+
+  <a class="archive-link"
+     href="#growth-activity">
+    <img src="archive-activity.png"
+         alt="마음성장 활동지"
+         loading="lazy">
+  </a>
+
+</div>
+
 
   <div id="lecture-library"
        class="archive-content archive-green">
