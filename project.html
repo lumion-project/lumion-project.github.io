@@ -115,6 +115,121 @@
   </section>
 
 
+
+<style>
+  #our-projects {
+    padding: 70px 24px;
+    background: #faf9f5;
+  }
+
+  .lumion-gallery {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .lecture-group {
+    margin: 50px 0 70px;
+  }
+
+  .lecture-label {
+    color: #849575;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 700;
+  }
+
+  .lecture-group h3 {
+    font-size: 32px;
+    color: #304a39;
+    margin: 12px 0;
+  }
+
+  .lecture-description {
+    color: #70796a;
+    line-height: 1.8;
+    margin-bottom: 28px;
+  }
+
+  .lecture-feature {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .lecture-stack {
+    display: grid;
+    gap: 16px;
+  }
+
+  .lecture-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .lumion-gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+  }
+
+  .lecture-stack img,
+  .lecture-grid img {
+    aspect-ratio: 16 / 10;
+  }
+
+  .lecture-wide {
+    aspect-ratio: 16 / 9;
+    margin-top: 16px;
+  }
+
+  .lecture-divider {
+    border: 0;
+    border-top: 1px solid #dce2d5;
+    margin: 60px 0;
+  }
+
+  .lecture-message {
+    text-align: center;
+    color: #304a39;
+    font-size: 23px;
+    line-height: 1.8;
+    padding: 30px 0;
+  }
+
+  @media (max-width: 600px) {
+    #our-projects {
+      padding: 40px 18px;
+    }
+
+    .lecture-feature,
+    .lecture-grid {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .lecture-stack {
+      gap: 12px;
+    }
+
+    .lecture-group h3 {
+      font-size: 26px;
+    }
+
+    .lecture-feature img {
+      height: auto;
+    }
+
+    .lecture-message {
+      font-size: 19px;
+    }
+  }
+</style>
+
 <section id="our-projects">
 
   <div class="page-heading">
@@ -123,19 +238,86 @@
     <p>발견과 변화, 그리고 성장의 이야기를 담아갑니다.</p>
   </div>
 
-  <div style="max-width:1100px; margin:0 auto;
-              padding:40px 24px;
-              background:#f0f5e8;
-              border-radius:24px;
-              text-align:center;">
+  <div class="lumion-gallery">
 
-    <h3>새로운 배움의 이야기</h3>
-    <p>루미온의 강연 프로젝트와 활동 소식을
-       순차적으로 소개합니다.</p>
+    <div class="lecture-group">
+
+      <div class="lecture-label">01 / HUMANITIES</div>
+
+      <h3>인문학 강연</h3>
+
+      <p class="lecture-description">
+        나를 이해하고, 삶을 바라보는 새로운 시선을 만나는 시간.
+      </p>
+
+      <div class="lecture-feature">
+
+        <div class="lecture-stack">
+          <img src="lumion-03.png" alt="행복 세미나 강연" loading="lazy">
+          <img src="lumion-04.png" alt="인문학 강연 현장" loading="lazy">
+        </div>
+
+        <img src="lumion-09.png" alt="강연자 모습" loading="lazy">
+
+      </div>
+
+      <div class="lecture-grid">
+        <img src="lumion-08.png" alt="강연 진행 모습" loading="lazy">
+        <img src="lumion-05.png" alt="강연장 전경" loading="lazy">
+        <img src="lumion-06.png" alt="세미나 현장" loading="lazy">
+        <img src="lumion-07.png" alt="인문학 강연 자료" loading="lazy">
+      </div>
+
+      <img class="lecture-wide"
+           src="lumion-10.png"
+           alt="소규모 소통과 배움"
+           loading="lazy">
+
+      <div class="lecture-message">
+        강연으로 만나는 배움,<br>
+        소통으로 깊어지는 성장.
+      </div>
+
+    </div>
+
+    <hr class="lecture-divider">
+
+    <div class="lecture-group">
+
+      <div class="lecture-label" style="color:#9383a6;">
+        02 / RELIGIOUS SCRIPTURES
+      </div>
+
+      <h3>종교 경서 강연</h3>
+
+      <p class="lecture-description">
+        경서에 담긴 지혜를 살펴보고
+        삶의 본질과 가치를 생각하는 시간.
+      </p>
+
+      <div class="lecture-grid">
+        <img src="lumion-02.png" alt="종교 담론 행사 전경" loading="lazy">
+        <img src="lumion-01.png" alt="공식 강연 모습" loading="lazy">
+      </div>
+
+    </div>
+
+    <hr class="lecture-divider">
+
+    <div class="lecture-message">
+      나를 알아가는 배움,<br>
+      함께 성장하는 시간.
+
+      <div style="font-size:14px; letter-spacing:6px;
+                  color:#849575; margin-top:20px;">
+        LUMION
+      </div>
+    </div>
 
   </div>
 
 </section>
+
 
 </main>
 
