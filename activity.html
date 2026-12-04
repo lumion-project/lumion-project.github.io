@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>마음성장 활동지 | LUMION</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #faf7ef;
+  color: #40543b;
+  font-family: "Noto Sans KR", sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 5%;
+  background: #fffdf8;
+  border-bottom: 1px solid #dce5ce;
+}
+
+header a {
+  color: #627b4e;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 5px;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 50px 24px;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #78896b;
+}
+
+h1 {
+  font-family: serif;
+  font-size: 38px;
+  margin: 20px 0;
+}
+
+.subtitle {
+  color: #78836e;
+  line-height: 1.9;
+}
+
+.activity-menu {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin: 35px 0;
+}
+
+.activity-button {
+  border: 2px solid transparent;
+  border-radius: 18px;
+  padding: 22px 10px;
+  color: #40543b;
+  font-size: 15px;
+  line-height: 1.7;
+  cursor: pointer;
+  transition: transform .2s;
+}
+
+.activity-button:hover {
+  transform: translateY(-4px);
+}
+
+.activity-button.active {
+  border-color: #627b4e;
+  box-shadow: 0 5px 15px rgba(70,80,50,.12);
+}
+
+.activity-button span {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.viewer {
+  background: #e9eddf;
+  border-radius: 25px;
+  padding: 30px;
+  margin: 25px 0;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 720px;
+  margin: auto;
+  background: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,.12);
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin: 25px 0;
+}
+
+.nav-button {
+  padding: 12px 20px;
+  border: 1px solid #cbd5bf;
+  border-radius: 30px;
+  background: #fffdf8;
+  color: #526747;
+  cursor: pointer;
+}
+
+.nav-button:disabled {
+  opacity: .4;
+  cursor: default;
+}
+
+.notice {
+  background: #f0f3e8;
+  border: 1px solid #dce5ce;
+  border-radius: 22px;
+  padding: 30px 20px;
+  margin-top: 35px;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+footer {
+  background: #40543b;
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
+  line-height: 2;
+}
+
+@media(max-width:700px) {
+  main { padding: 30px 12px; }
+  h1 { font-size: 29px; }
+  .activity-menu {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .activity-button {
+    padding: 15px 8px;
+    font-size: 14px;
+  }
+  .viewer { padding: 10px; }
+  .controls { gap: 15px; }
+  .logo { font-size: 17px; }
+}
+
+@media print {
+  .viewer { display: none !important; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="archive.html#growth-activity">
+    ← ARCHIVE 돌아가기
+  </a>
+  <div class="logo">LUMION</div>
+</header>
+
+<main>
+
+  <div class="eyebrow">
+    LUMION GROWTH ACTIVITY SERIES
+  </div>
+
+  <h1>마음성장 활동지</h1>
+
+  <p class="subtitle">
+    나를 이해하고 마음을 돌보는 시간.<br>
+    작은 실천이 일상의 성장으로 이어집니다.
+  </p>
+
+  <div class="activity-menu">
+
+    <button class="activity-button"
+            style="background:#e6edd9;"
+            onclick="selectActivity(1)">
+      <span>ACTIVITY 01</span>
+      나를 알아보기
+    </button>
+
+    <button class="activity-button"
+            style="background:#eee4f4;"
+            onclick="selectActivity(2)">
+      <span>ACTIVITY 02</span>
+      마음 들여다보기
+    </button>
+
+    <button class="activity-button"
+            style="background:#fae8d7;"
+            onclick="selectActivity(3)">
+      <span>ACTIVITY 03</span>
+      생각 바꾸기
+    </button>
+
+    <button class="activity-button"
+            style="background:#e2edf5;"
+            onclick="selectActivity(4)">
+      <span>ACTIVITY 04</span>
+      관계 성장하기
+    </button>
+
+    <button class="activity-button"
+            style="background:#f5e2e6;"
+            onclick="selectActivity(5)">
+      <span>ACTIVITY 05</span>
+      실천하고 성장하기
+    </button>
+
+  </div>
+
+  <h2 id="activityTitle">나를 알아보기</h2>
+
+  <div class="viewer">
+    <p id="status" role="status"></p>
+    <canvas id="activityCanvas"
+            aria-label="마음성장 활동지 열람 화면">
+    </canvas>
+  </div>
+
+  <div class="controls">
+
+    <button class="nav-button" id="prev"
+            onclick="selectActivity(current - 1)">
+      〈 이전
+    </button>
+
+    <strong id="pageInfo">1 / 5</strong>
+
+    <button class="nav-button" id="next"
+            onclick="selectActivity(current + 1)">
+      다음 〉
+    </button>
+
+  </div>
+
+  <div class="notice">
+
+    <div style="font-size:30px;color:#91a77c;">
+      ❧
+    </div>
+
+    <strong>
+      소중한 배움의 가치를 함께 지켜주세요.
+    </strong>
+
+    <p>
+      루미온의 교육 콘텐츠는 개인 학습을 위한<br>
+      온라인 열람용으로 제공됩니다.<br><br>
+      권리자의 허락 없는 복제, 수정 및 재배포를 금합니다.<br>
+      단, 법률상 허용되는 이용은 제외합니다.
+    </p>
+
+    <small style="letter-spacing:3px;">
+      LUMION ORIGINAL CONTENT
+    </small>
+
+  </div>
+
+  <p class="subtitle" style="font-size:13px;">
+    개인 기록은 제출할 필요가 없습니다.<br>
+    편한 질문부터 나만의 속도로 활용해 보세요.
+  </p>
+
+</main>
+
+<footer>
+  <strong style="letter-spacing:5px;">LUMION</strong>
+  <br>
+  나를 알아가는 배움, 함께 성장하는 시간.
+  <br>
+  <small>© 2026 LUMION</small>
+</footer>
+
+<script>
+const titles = [
+  '나를 알아보기',
+  '마음 들여다보기',
+  '생각 바꾸기',
+  '관계 성장하기',
+  '실천하고 성장하기'
+];
+
+let current = 1;
+let requestId = 0;
+
+const canvas = document.getElementById('activityCanvas');
+const context = canvas.getContext('2d');
+const status = document.getElementById('status');
+const buttons = document.querySelectorAll('.activity-button');
+
+function selectActivity(number) {
+
+  if (number < 1 || number > 5) return;
+
+  current = number;
+  const id = ++requestId;
+
+  document.getElementById('activityTitle').textContent =
+    titles[number - 1];
+
+  document.getElementById('pageInfo').textContent =
+    number + ' / 5';
+
+  document.getElementById('prev').disabled = number === 1;
+  document.getElementById('next').disabled = number === 5;
+
+  buttons.forEach(function(button, index) {
+    button.classList.toggle('active', index === number - 1);
+    button.setAttribute('aria-pressed',
+      String(index === number - 1));
+  });
+
+  status.textContent = '활동지를 불러오고 있습니다...';
+  canvas.style.visibility = 'hidden';
+
+  const image = new Image();
+
+  image.onload = function() {
+    if (id !== requestId) return;
+
+    canvas.width = image.naturalWidth;
+    canvas.height = image.naturalHeight;
+
+    context.drawImage(image, 0, 0);
+
+    canvas.style.visibility = 'visible';
+    canvas.setAttribute('aria-label', titles[number - 1]);
+    status.textContent = '';
+  };
+
+  image.onerror = function() {
+    if (id !== requestId) return;
+
+    status.textContent =
+      '활동지를 불러오지 못했습니다. 다시 선택해 주세요.';
+  };
+
+  image.src =
+    'activity-' +
+    String(number).padStart(2, '0') +
+    '.jpg';
+}
+
+const viewer = document.querySelector('.viewer');
+
+['contextmenu', 'dragstart', 'copy'].forEach(
+  function(eventName) {
+    viewer.addEventListener(eventName, function(event) {
+      event.preventDefault();
+    });
+  }
+);
+
+const selected = Number(
+  new URLSearchParams(location.search).get('page')
+);
+
+selectActivity(
+  Number.isInteger(selected) && selected >= 1 && selected <= 5
+    ? selected : 1
+);
+</script>
+
+</body>
+</html>
