@@ -224,15 +224,30 @@ footer {
   <small>© 2026 LUMION</small>
 </footer>
 
-<script type="module">
-import * as pdfjsLib from
-'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs';
 
-pdfjsLib.GlobalWorkerOptions.workerSrc =
-'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
+<style>
+#pdfCanvas {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
 
-let pdf = null;
+.viewer {
+  -webkit-touch-callout: none;
+  user-select: none;
+}
+
+@media print {
+  .viewer {
+    display: none !important;
+  }
+}
+</style>
+
+<script>
 let pageNumber = 1;
+const totalPages = 6;
 let rendering = false;
 
 const canvas = document.getElementById('pdfCanvas');
@@ -240,65 +255,83 @@ const context = canvas.getContext('2d');
 const prev = document.getElementById('prev');
 const next = document.getElementById('next');
 const status = document.getElementById('status');
+const pageInfo = document.getElementById('pageInfo');
 
-async function renderPage() {
-  if (!pdf || rendering) return;
+function renderPage() {
+  if (rendering) return;
 
   rendering = true;
   prev.disabled = true;
   next.disabled = true;
 
-  try {
-    const page = await pdf.getPage(pageNumber);
-    const viewport = page.getViewport({ scale: 2 });
+  status.textContent =
+    '워크북을 불러오고 있습니다...';
 
-    canvas.width = viewport.width;
-    canvas.height = viewport.height;
+  const image = new Image();
 
-    await page.render({
-      canvasContext: context,
-      viewport: viewport
-    }).promise;
+  image.onload = function() {
+    canvas.width = image.naturalWidth;
+    canvas.height = image.naturalHeight;
 
-    document.getElementById('pageInfo').textContent =
-      pageNumber + ' / ' + pdf.numPages;
+    context.clearRect(
+      0, 0, canvas.width, canvas.height
+    );
+
+    context.drawImage(image, 0, 0);
+
+    pageInfo.textContent =
+      pageNumber + ' / ' + totalPages;
 
     status.textContent = '';
 
-  } catch (error) {
-    status.textContent =
-      '페이지를 불러오지 못했습니다. 다시 시도해 주세요.';
-  } finally {
     rendering = false;
     prev.disabled = pageNumber <= 1;
-    next.disabled = pageNumber >= pdf.numPages;
-  }
+    next.disabled = pageNumber >= totalPages;
+  };
+
+  image.onerror = function() {
+    status.textContent =
+      '페이지를 불러오지 못했습니다. 새로고침해 주세요.';
+
+    rendering = false;
+    prev.disabled = pageNumber <= 1;
+    next.disabled = pageNumber >= totalPages;
+  };
+
+  image.src =
+    'workbook-01-page-' +
+    String(pageNumber).padStart(2, '0') +
+    '.jpg';
 }
 
-prev.addEventListener('click', () => {
+prev.addEventListener('click', function() {
   if (rendering || pageNumber <= 1) return;
   pageNumber--;
   renderPage();
 });
 
-next.addEventListener('click', () => {
-  if (rendering || !pdf || pageNumber >= pdf.numPages) return;
+next.addEventListener('click', function() {
+  if (rendering || pageNumber >= totalPages) return;
   pageNumber++;
   renderPage();
 });
 
-try {
-  pdf = await pdfjsLib.getDocument(
-    'lumion-workbook-01.pdf'
-  ).promise;
+const viewer = document.querySelector('.viewer');
 
-  await renderPage();
+['contextmenu', 'dragstart', 'copy'].forEach(
+  function(eventName) {
+    viewer.addEventListener(
+      eventName,
+      function(event) {
+        event.preventDefault();
+      }
+    );
+  }
+);
 
-} catch (error) {
-  status.textContent =
-    '미리보기를 불러올 수 없습니다. 아래 PDF 다운로드를 이용해 주세요.';
-}
+renderPage();
 </script>
+
 
 </body>
 </html>
