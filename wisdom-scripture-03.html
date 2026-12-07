@@ -1,0 +1,1149 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>경서 속에서 만나는 삶의 지혜 | LUMION</title>
+<link rel="stylesheet" href="style.css">
+<script src="footer.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #faf8f1;
+  color: #45483e;
+  font-family: 'Pretendard','Noto Sans KR',sans-serif;
+  word-break: keep-all;
+}
+.story-nav {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.story-nav a {
+  color: #526747;
+  text-decoration: none;
+  font-size: 14px;
+}
+.story-logo {
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+.story {
+  max-width: 920px;
+  margin: 20px auto 70px;
+  padding: 0 24px;
+}
+.story-header {
+  text-align: center;
+  padding: 45px 0;
+}
+.story-label {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #758466;
+}
+.story-category {
+  font-size: 15px;
+  color: #a08063;
+  margin-top: 20px;
+}
+.story-header h1 {
+  font-size: clamp(32px,5vw,52px);
+  color: #344c2d;
+  margin: 20px 0;
+}
+.story-subtitle {
+  font-size: 21px;
+  color: #69765c;
+}
+.story-cover {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.story-intro {
+  padding: 40px 15px;
+  font-size: 18px;
+  line-height: 2;
+}
+.story-section {
+  padding: 35px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+}
+.section-green {
+  background: #eef2e5;
+}
+.section-purple {
+  background: #f1eaf4;
+}
+.section-peach {
+  background: #f8eddf;
+}
+.section-ivory {
+  background: #f0ebdf;
+}
+.section-yellow {
+  background: #f8f2da;
+}
+.section-blue {
+  background: #e8eff3;
+}
+.story-section h2 {
+  color: #40543a;
+  font-size: 25px;
+  margin-top: 12px;
+}
+.story-section p {
+  font-size: 17px;
+  line-height: 2;
+}
+.wisdom-label {
+  color: #758466;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+.classic-quote {
+  background: rgba(255,255,255,0.75);
+  border-left: 4px solid #829474;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px 0;
+}
+.classic-original {
+  color: #40543a;
+  font-size: 23px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+.classic-source {
+  color: #758466;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 15px;
+}
+.life-card {
+  background: rgba(255,255,255,0.75);
+  padding: 25px;
+  border-radius: 18px;
+  margin: 20px 0;
+}
+.life-card h3 {
+  color: #40543a;
+  font-size: 21px;
+  margin: 10px 0;
+}
+.life-card p {
+  font-size: 16px;
+  margin-bottom: 0;
+}
+.wisdom-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 18px;
+  margin: 25px 0;
+}
+.wisdom-card {
+  padding: 30px 20px;
+  border-radius: 20px;
+  text-align: center;
+}
+.wisdom-card h3 {
+  color: #40543a;
+  font-size: 24px;
+  margin: 12px 0;
+}
+.wisdom-card p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+.wisdom-symbol {
+  font-size: 42px;
+  color: #829474;
+  margin-bottom: 10px;
+}
+.card-green {
+  background: #e4eddb;
+}
+.card-purple {
+  background: #ece2f1;
+}
+.card-peach {
+  background: #fae6d6;
+}
+.card-yellow {
+  background: #f7efce;
+}
+.card-blue {
+  background: #e3edf3;
+}
+.card-pink {
+  background: #f4e3e5;
+}
+.growth-step {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 28px;
+  border-radius: 20px;
+}
+.growth-number {
+  min-width: 45px;
+  font-size: 34px;
+  font-weight: 700;
+  color: #829474;
+}
+.growth-content h3 {
+  font-size: 23px;
+  color: #40543a;
+  margin: 8px 0;
+}
+.growth-content p {
+  font-size: 16px;
+  margin: 8px 0;
+  line-height: 1.8;
+}
+.growth-arrow {
+  text-align: center;
+  color: #829474;
+  font-size: 27px;
+  padding: 12px;
+}
+.reflection {
+  background: #fffdf7;
+  border: 1px solid #e4dccd;
+  border-radius: 24px;
+  padding: 35px;
+  margin-top: 35px;
+}
+.reflection h2 {
+  color: #40543a;
+}
+.reflection p {
+  font-size: 17px;
+  line-height: 2;
+}
+.story-reference {
+  font-size: 13px;
+  color: #69765c;
+  line-height: 1.9;
+  padding: 25px 10px;
+}
+.library-message {
+  background: linear-gradient(135deg,#eef2e5,#f8eddf);
+  border-radius: 24px;
+  padding: 45px 25px;
+  text-align: center;
+  margin-top: 35px;
+  color: #526747;
+}
+.library-message h2 {
+  font-size: 26px;
+  line-height: 1.8;
+}
+.library-message p {
+  font-size: 17px;
+  line-height: 2;
+}
+.story-ending {
+  text-align: center;
+  padding: 60px 15px;
+  color: #526747;
+  line-height: 1.9;
+}
+.story-ending h2 {
+  font-size: 25px;
+}
+.story-symbol {
+  font-size: 40px;
+  color: #829474;
+}
+.story-brand {
+  margin-top: 40px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+.back-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 28px;
+  border-radius: 30px;
+  background: #526747;
+  color: white;
+  text-decoration: none;
+}
+@media (max-width:600px) {
+  .story {
+    padding: 0 16px;
+  }
+  .story-section,.reflection {
+    padding: 24px;
+  }
+  .story-section h2 {
+    font-size: 21px;
+  }
+  .story-subtitle {
+    font-size: 17px;
+  }
+  .story-ending h2 {
+    font-size: 21px;
+  }
+  .classic-original {
+    font-size: 20px;
+  }
+  .wisdom-grid {
+    grid-template-columns: 1fr;
+  }
+  .growth-step {
+    padding: 20px;
+    gap: 15px;
+  }
+  .growth-number {
+    font-size: 26px;
+    min-width: 35px;
+  }
+  .growth-content h3 {
+    font-size: 20px;
+  }
+  .library-message h2 {
+    font-size: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="story-nav">
+  <a href="archive.html#lecture-library">← 지혜의 서재</a>
+  <a href="index.html" class="story-logo">LUMION</a>
+</header>
+
+<main class="story">
+
+  <div class="story-header">
+
+    <div class="story-label">
+      LUMION WISDOM LIBRARY
+    </div>
+
+    <div class="story-category">
+      종교 경서 · STORY 03
+    </div>
+
+    <h1>경서 속에서 만나는 삶의 지혜</h1>
+
+    <div class="story-subtitle">
+      오래된 가르침에서 발견하는 오늘의 삶과 성장
+    </div>
+
+  </div>
+
+  <img class="story-cover"
+       src="wisdom-scripture.png"
+       alt="오래된 경서에서 발견하는 삶의 지혜">
+
+  <div class="story-intro">
+
+    <p>
+      시대는 변하고 세상은 달라지지만,
+      인간이 삶 속에서 마주하는 질문에는
+      오랜 시간 이어져 온 것들이 있습니다.
+    </p>
+
+    <p>
+      무엇을 배우며 살아가야 할까?<br>
+      어려움을 만났을 때 어떻게 대처해야 할까?<br>
+      어떤 선택이 더 나은 삶으로 이어질까?
+    </p>
+
+    <p>
+      인류는 이러한 질문에 대한 생각과 경험을
+      다양한 경서와 고전 문헌에 담아왔습니다.
+    </p>
+
+    <p>
+      각각의 문헌은 고유한 시대적 배경과
+      종교적·철학적 의미를 지니고 있습니다.
+      그 가르침을 오늘날의 관점에서 읽으며
+      자신의 삶을 돌아보는 것도
+      하나의 배움이 될 수 있습니다.
+    </p>
+
+    <p>
+      이번 이야기에서는 오래된 문헌 속에서
+      배움과 지혜, 성찰과 인내,
+      실천과 책임이라는 여섯 가지 가치를
+      살펴봅니다.
+    </p>
+
+  </div>
+
+  <section class="story-section section-green">
+
+    <div class="wisdom-label">
+      01 / LEARNING
+    </div>
+
+    <h2>배움 – 새로운 가능성을 발견하다</h2>
+
+    <p>
+      공자는 배움을 단순히 지식을 쌓는 일이 아니라
+      자신의 삶과 행동을 발전시키는 과정으로
+      중요하게 여겼습니다.
+    </p>
+
+    <p>
+      논어의 첫 장은 배우고 익히는 즐거움에
+      관한 이야기로 시작합니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="classic-original" lang="zh-Hant">
+        學而時習之，不亦說乎。
+      </div>
+
+      <p>
+        배우고 때에 맞게 익히니,
+        또한 기쁘지 아니한가.
+      </p>
+
+      <div class="classic-source">
+        논어 학이편 제1편 제1장 · 원문 및 풀이
+      </div>
+
+    </div>
+
+    <p>
+      배운 내용을 반복해서 익히고
+      자신의 삶 속에서 이해하는 과정은
+      지식을 경험으로 연결하는 데 도움을 줍니다.
+    </p>
+
+    <p>
+      배움은 반드시 정해진 나이나
+      특별한 환경에서만 이루어지는 것이 아닙니다.
+      새로운 질문과 경험을 통해
+      우리는 계속해서 배울 수 있습니다.
+    </p>
+
+    <div class="life-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>오늘의 작은 배움</h3>
+
+      <p>
+        새롭게 알게 된 내용을 기록하고,
+        그것이 나의 일상에 어떤 의미를 가지는지
+        생각해 봅니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-yellow">
+
+    <div class="wisdom-label">
+      02 / WISDOM
+    </div>
+
+    <h2>지혜 – 삶을 깊이 바라보다</h2>
+
+    <p>
+      성경의 잠언은 인간의 행동과 관계,
+      판단과 삶의 태도에 관한 가르침을 담은
+      지혜문학 가운데 하나입니다.
+    </p>
+
+    <p>
+      잠언에서는 지혜와 명철을 얻는 일을
+      중요한 삶의 가치로 이야기합니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="classic-original">
+        지혜를 얻는 일을 중요하게 여기고,
+        깊은 이해를 함께 구하라.
+      </div>
+
+      <div class="classic-source">
+        성경 잠언 4장 7절 · 내용 풀이
+      </div>
+
+    </div>
+
+    <p>
+      잠언의 지혜는 하나님에 대한 경외라는
+      종교적 맥락과 연결되어 있습니다.
+    </p>
+
+    <p>
+      이를 현대적인 삶의 관점에서 살펴보면,
+      많은 정보를 아는 것과
+      상황을 깊이 이해하고 판단하는 것의
+      차이를 생각해 볼 수 있습니다.
+    </p>
+
+    <p>
+      충분한 정보를 살펴보고,
+      자신의 판단이 다른 사람에게 미칠 영향까지
+      고려하는 태도는 일상에서도 중요합니다.
+    </p>
+
+    <div class="life-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>한 번 더 생각하는 습관</h3>
+
+      <p>
+        중요한 결정을 내리기 전에
+        다른 관점과 가능한 결과를 살펴보고,
+        충분히 생각한 뒤 선택합니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-purple">
+
+    <div class="wisdom-label">
+      03 / REFLECTION
+    </div>
+
+    <h2>성찰 – 나의 마음과 행동을 돌아보다</h2>
+
+    <p>
+      불교의 법구경은 인간의 마음과 행동,
+      수행과 삶의 태도에 관한 가르침을 담은
+      대표적인 경전 가운데 하나입니다.
+    </p>
+
+    <p>
+      법구경에는 다른 사람의 잘못에만
+      관심을 기울이기보다 자신의 행동을
+      돌아보라는 가르침이 등장합니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="classic-original">
+        다른 사람의 잘못에만 마음을 두기보다,
+        자신이 행한 일과 행하지 않은 일을 살펴보라.
+      </div>
+
+      <div class="classic-source">
+        불교 법구경(Dhammapada) 제50절 · 내용 풀이
+      </div>
+
+    </div>
+
+    <p>
+      이러한 가르침은 불교의 수행과
+      윤리적 실천이라는 맥락 속에서 이해됩니다.
+    </p>
+
+    <p>
+      일상에서도 우리는 다른 사람의 행동을
+      평가하는 데 익숙하지만,
+      자신의 생각과 행동을 살펴보는 일은
+      놓치기 쉽습니다.
+    </p>
+
+    <p>
+      성찰은 자신을 비난하는 일이 아니라,
+      자신의 경험을 이해하고
+      앞으로의 선택을 생각해 보는 과정입니다.
+    </p>
+
+    <div class="life-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>하루를 돌아보는 시간</h3>
+
+      <p>
+        오늘 잘했던 일과 아쉬웠던 일을
+        차분하게 떠올려 보고,
+        내일 시도해 보고 싶은 행동을 생각합니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-peach">
+
+    <div class="wisdom-label">
+      04 / PATIENCE
+    </div>
+
+    <h2>인내 – 어려움 속에서도 희망을 발견하다</h2>
+
+    <p>
+      삶에는 예상하지 못한 변화와
+      어려운 상황이 찾아오기도 합니다.
+    </p>
+
+    <p>
+      이슬람교의 경서인 꾸란에는
+      어려움과 함께 수월함이 있다는
+      가르침이 반복해서 등장합니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="classic-original">
+        어려움과 함께 수월함이 있다.
+      </div>
+
+      <div class="classic-source">
+        꾸란 제94장 5~6절 · 내용 풀이
+      </div>
+
+    </div>
+
+    <p>
+      이 구절은 이슬람 신앙의 맥락에서
+      위로와 격려의 의미를 지니며,
+      하나님에 대한 신뢰와 연결되어 해석됩니다.
+    </p>
+
+    <p>
+      오늘날의 삶에서도 어려운 상황이
+      영원히 지속된다고 단정하기보다
+      새로운 가능성과 도움을 찾아보는 태도가
+      의미를 가질 수 있습니다.
+    </p>
+
+    <p>
+      다만 인내한다는 것은 모든 어려움을
+      혼자 감당하거나 부당한 상황을
+      계속 참아야 한다는 뜻은 아닙니다.
+    </p>
+
+    <p>
+      필요한 도움을 요청하고,
+      충분히 쉬며,
+      상황을 바꾸기 위한 선택을 하는 것도
+      중요한 삶의 지혜입니다.
+    </p>
+
+    <div class="life-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>나에게 필요한 도움 찾기</h3>
+
+      <p>
+        어려운 일이 있을 때 혼자 해결하려 하기보다
+        믿을 수 있는 사람과 이야기를 나누고
+        가능한 해결 방법을 찾아봅니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-blue">
+
+    <div class="wisdom-label">
+      05 / PRACTICE
+    </div>
+
+    <h2>실천 – 배운 가치를 행동으로 옮기다</h2>
+
+    <p>
+      바가바드 기타는 힌두교의 여러 전통에서
+      중요하게 읽히는 문헌으로,
+      크리슈나와 아르주나의 대화를 통해
+      의무와 행동, 지혜와 헌신 등을 다룹니다.
+    </p>
+
+    <p>
+      제2장에는 행동과 그 결과에 대한 집착을
+      구분하는 가르침이 등장합니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="classic-original">
+        행동에 힘쓰되,
+        그 결과에만 집착하지 말라.
+      </div>
+
+      <div class="classic-source">
+        바가바드 기타 제2장 47절 · 내용 풀이
+      </div>
+
+    </div>
+
+    <p>
+      이 가르침은 해당 문헌의 종교적 맥락에서
+      의무와 행위의 결과에 대한 집착을 내려놓는
+      태도와 관련됩니다.
+    </p>
+
+    <p>
+      현대적인 관점에서는 결과만으로
+      자신의 모든 노력과 경험을 평가하기보다,
+      자신이 선택하고 실천할 수 있는 과정에
+      관심을 기울이는 태도를 생각해 볼 수 있습니다.
+    </p>
+
+    <p>
+      물론 행동의 결과를 고려하고
+      그에 대한 책임을 지는 일도 중요합니다.
+      결과에 집착하지 않는 것과
+      결과를 무시하는 것은 서로 다릅니다.
+    </p>
+
+    <div class="life-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>작은 행동부터 시작하기</h3>
+
+      <p>
+        이루고 싶은 목표를 생각하고,
+        오늘 자신의 상황에서 실천할 수 있는
+        작고 구체적인 행동을 선택합니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-ivory">
+
+    <div class="wisdom-label">
+      06 / RESPONSIBILITY
+    </div>
+
+    <h2>책임 – 나와 타인의 삶을 존중하다</h2>
+
+    <p>
+      유대교의 타나크에 포함되며
+      기독교 구약성경에도 전해지는 미가서는
+      사회적 불의와 종교적 책임에 관한
+      예언자의 메시지를 담고 있습니다.
+    </p>
+
+    <p>
+      미가서에는 정의를 실천하고
+      인애를 소중히 여기며
+      하나님과 겸손하게 살아가는 태도에 관한
+      가르침이 등장합니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="classic-original">
+        정의를 행하고,
+        인애를 사랑하며,
+        하나님과 겸손히 함께하는 삶.
+      </div>
+
+      <div class="classic-source">
+        미가서 6장 8절 · 내용 풀이
+      </div>
+
+    </div>
+
+    <p>
+      이 구절은 하나님과 인간의 관계,
+      그리고 사회적·윤리적 책임이라는
+      종교적 맥락 속에서 이해됩니다.
+    </p>
+
+    <p>
+      현대적인 삶의 관점에서는
+      자신의 말과 행동이 타인과 공동체에
+      어떤 영향을 미치는지 생각해 볼 수 있습니다.
+    </p>
+
+    <p>
+      서로의 권리와 존엄성을 인정하고,
+      자신의 선택에 책임을 지는 태도는
+      건강한 관계와 공동체를 만드는 데
+      중요한 역할을 합니다.
+    </p>
+
+    <div class="life-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>함께 살아가는 삶</h3>
+
+      <p>
+        자신의 필요와 타인의 권리를 함께 고려하고,
+        서로의 선택과 경계를 존중하며
+        공정하게 행동하려고 노력합니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-ivory">
+
+    <h2>07. 삶을 밝히는 여섯 가지 지혜</h2>
+
+    <p>
+      서로 다른 경서와 고전은
+      각자의 종교적·철학적 배경 속에서
+      인간의 삶에 관한 가르침을 전해왔습니다.
+    </p>
+
+    <p>
+      다음의 여섯 가지 가치는
+      앞서 살펴본 일부 문헌의 내용을
+      현대적인 삶의 관점에서 정리한 것입니다.
+    </p>
+
+    <div class="wisdom-grid">
+
+      <div class="wisdom-card card-green">
+
+        <div class="wisdom-symbol">❧</div>
+        <div class="story-label">LEARNING</div>
+        <h3>배움</h3>
+
+        <p>
+          새로운 질문을 통해<br>
+          가능성을 발견하다.
+        </p>
+
+      </div>
+
+      <div class="wisdom-card card-yellow">
+
+        <div class="wisdom-symbol">☀</div>
+        <div class="story-label">WISDOM</div>
+        <h3>지혜</h3>
+
+        <p>
+          다양한 관점에서<br>
+          삶을 깊이 바라보다.
+        </p>
+
+      </div>
+
+      <div class="wisdom-card card-purple">
+
+        <div class="wisdom-symbol">◇</div>
+        <div class="story-label">REFLECTION</div>
+        <h3>성찰</h3>
+
+        <p>
+          나의 마음과 행동을<br>
+          차분하게 돌아보다.
+        </p>
+
+      </div>
+
+      <div class="wisdom-card card-peach">
+
+        <div class="wisdom-symbol">❀</div>
+        <div class="story-label">PATIENCE</div>
+        <h3>인내</h3>
+
+        <p>
+          어려움 속에서도<br>
+          도움과 가능성을 찾아보다.
+        </p>
+
+      </div>
+
+      <div class="wisdom-card card-blue">
+
+        <div class="wisdom-symbol">→</div>
+        <div class="story-label">PRACTICE</div>
+        <h3>실천</h3>
+
+        <p>
+          배운 가치를<br>
+          작은 행동으로 옮기다.
+        </p>
+
+      </div>
+
+      <div class="wisdom-card card-pink">
+
+        <div class="wisdom-symbol">♡</div>
+        <div class="story-label">RESPONSIBILITY</div>
+        <h3>책임</h3>
+
+        <p>
+          나와 타인의 삶을<br>
+          소중하게 존중하다.
+        </p>
+
+      </div>
+
+    </div>
+
+    <p>
+      이러한 가치를 이해하고 실천하는 방식은
+      사람마다 다를 수 있습니다.
+    </p>
+
+    <p>
+      특정한 종교를 믿는 사람뿐 아니라
+      종교를 갖지 않은 사람도
+      자신의 경험과 가치관에 따라
+      삶의 지혜를 탐구할 수 있습니다.
+    </p>
+
+  </section>
+
+  <section class="story-section section-green">
+
+    <h2>08. 지혜가 성장으로 이어지는 시간</h2>
+
+    <p>
+      오래된 문헌을 읽는 것은
+      과거의 가르침을 그대로 받아들이는 것만을
+      의미하지 않습니다.
+    </p>
+
+    <p>
+      문헌이 형성된 배경을 이해하고,
+      여러 해석과 관점을 살펴보며,
+      자신의 삶과 연결하여 생각하는 과정도
+      중요한 배움입니다.
+    </p>
+
+    <div class="growth-step card-green">
+
+      <div class="growth-number">01</div>
+
+      <div class="growth-content">
+
+        <div class="story-label">READ</div>
+
+        <h3>읽다</h3>
+
+        <p>
+          오래된 가르침과 새로운 지식을 만나며
+          배움의 시작을 열어갑니다.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="growth-arrow">↓</div>
+
+    <div class="growth-step card-purple">
+
+      <div class="growth-number">02</div>
+
+      <div class="growth-content">
+
+        <div class="story-label">THINK</div>
+
+        <h3>생각하다</h3>
+
+        <p>
+          질문하고 비교하며
+          다양한 관점에서 의미를 발견합니다.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="growth-arrow">↓</div>
+
+    <div class="growth-step card-peach">
+
+      <div class="growth-number">03</div>
+
+      <div class="growth-content">
+
+        <div class="story-label">PRACTICE</div>
+
+        <h3>실천하다</h3>
+
+        <p>
+          자신에게 의미 있는 가치를
+          자유롭게 선택하고
+          일상의 작은 행동으로 옮깁니다.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="growth-arrow">↓</div>
+
+    <div class="growth-step card-yellow">
+
+      <div class="growth-number">04</div>
+
+      <div class="growth-content">
+
+        <div class="story-label">GROW</div>
+
+        <h3>성장하다</h3>
+
+        <p>
+          배움과 경험을 돌아보며
+          자신을 이해하고
+          새로운 가능성을 발견합니다.
+        </p>
+
+      </div>
+
+    </div>
+
+    <p>
+      성장에는 모든 사람에게 적용되는
+      하나의 정답이나 정해진 속도가 없습니다.
+    </p>
+
+    <p>
+      자신의 생각과 선택을 존중하면서
+      다른 사람의 관점에도 귀 기울이는 과정에서
+      우리는 세상을 더욱 넓게 바라볼 수 있습니다.
+    </p>
+
+  </section>
+
+  <div class="reflection">
+
+    <div class="story-label">
+      TODAY'S REFLECTION
+    </div>
+
+    <h2>❧ 오늘의 인문학 질문</h2>
+
+    <p>
+      01. 배움, 지혜, 성찰, 인내, 실천, 책임 중
+      지금 나에게 가장 의미 있는 가치는 무엇인가요?
+    </p>
+
+    <p>
+      02. 오래된 가르침을 오늘날의 삶에 적용할 때
+      어떤 점을 고려해야 할까요?
+    </p>
+
+    <p>
+      03. 나의 삶에서 소중하게 여기고 싶은 가치를
+      실천하기 위해 어떤 작은 행동을 시작할 수 있을까요?
+    </p>
+
+  </div>
+
+  <div class="story-reference">
+
+    <strong>경서 원전 및 참고 문헌</strong><br><br>
+
+    유교 · 논어<br>
+    학이편 제1편 제1장<br><br>
+
+    기독교 및 유대교의 지혜문학 · 잠언<br>
+    제4장 5~9절<br><br>
+
+    불교 · 법구경(Dhammapada)<br>
+    제50절<br><br>
+
+    이슬람교 · 꾸란<br>
+    제94장 5~6절<br><br>
+
+    힌두교 · 바가바드 기타<br>
+    제2장 47~48절<br><br>
+
+    유대교 및 기독교 · 미가서<br>
+    제6장 6~8절<br><br>
+
+    ※ 본문은 다양한 종교적·철학적 전통의
+    일부 문헌을 인문학적 관점에서 소개한 글입니다.
+    논어 한문 원문을 제외한 경서 문구는
+    특정 번역본의 직접 인용이 아닌 내용 풀이입니다.
+    각 문헌의 종교적 의미와 해석은
+    전통과 시대에 따라 달라질 수 있습니다.
+    여섯 가지 삶의 가치와 실천 사례,
+    성장 과정은 루미온의 현대적 재구성입니다.
+    모든 사람의 신앙과 비종교적 세계관,
+    양심과 선택의 자유를 존중합니다.
+
+  </div>
+
+  <div class="library-message">
+
+    <div class="story-label">
+      LUMION WISDOM LIBRARY
+    </div>
+
+    <div class="story-symbol">❧</div>
+
+    <h2>
+      마음을 이해하고,<br>
+      삶을 바라보며,<br>
+      오래된 지혜를 만나는 시간.
+    </h2>
+
+    <p>
+      지혜의 서재에서 만난 다양한 이야기들이<br>
+      일상 속 새로운 질문과<br>
+      작은 발견으로 이어지기를 바랍니다.
+    </p>
+
+    <p>
+      배움은 하나의 정답을 찾는 일만이 아니라,<br>
+      자신과 세상을 이해하는<br>
+      새로운 시선을 발견하는 일이기도 합니다.
+    </p>
+
+  </div>
+
+  <div class="story-ending">
+
+    <div class="story-symbol">❧</div>
+
+    <h2>
+      오래된 지혜를 만나고,<br>
+      오늘의 나를 이해하며,<br>
+      내일의 가능성을 발견합니다.
+    </h2>
+
+    <div class="story-brand">LUMION</div>
+
+    <p>나를 알아가는 배움, 함께 성장하는 시간.</p>
+
+    <a class="back-button"
+       href="archive.html#lecture-library">
+      지혜의 서재로 돌아가기
+    </a>
+
+  </div>
+
+</main>
+
+</body>
+</html>
