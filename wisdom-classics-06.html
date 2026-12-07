@@ -1,0 +1,1093 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>아리스토텔레스 – 좋은 삶이란 무엇인가 | LUMION</title>
+<link rel="stylesheet" href="style.css">
+<script src="footer.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #faf8f1;
+  color: #45483e;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  word-break: keep-all;
+}
+.story-nav {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.story-nav a {
+  color: #526747;
+  text-decoration: none;
+  font-size: 14px;
+}
+.story-logo {
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+.story {
+  max-width: 920px;
+  margin: 20px auto 70px;
+  padding: 0 24px;
+}
+.story-header {
+  text-align: center;
+  padding: 45px 0;
+}
+.story-label {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #758466;
+}
+.story-category {
+  font-size: 15px;
+  color: #758466;
+  margin-top: 20px;
+}
+.story-header h1 {
+  font-size: clamp(32px,5vw,52px);
+  color: #344c2d;
+  margin: 20px 0;
+}
+.story-subtitle {
+  font-size: 21px;
+  color: #69765c;
+}
+.story-cover {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.person-profile {
+  background: #f0ebdf;
+  padding: 35px;
+  border-radius: 24px;
+  margin-top: 30px;
+}
+.person-profile h2 {
+  font-size: 32px;
+  color: #526747;
+  margin: 10px 0;
+}
+.person-profile p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+.story-intro {
+  padding: 40px 15px;
+  font-size: 18px;
+  line-height: 2;
+}
+.story-section {
+  padding: 35px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+}
+.section-green {
+  background: #eef2e5;
+}
+.section-purple {
+  background: #f1eaf4;
+}
+.section-peach {
+  background: #f8eddf;
+}
+.section-ivory {
+  background: #f0ebdf;
+}
+.story-section h2 {
+  color: #40543a;
+  font-size: 25px;
+  margin-top: 0;
+}
+.story-section p {
+  font-size: 17px;
+  line-height: 2;
+}
+.timeline {
+  padding: 20px;
+  background: rgba(255,255,255,0.65);
+  border-radius: 18px;
+  margin: 25px 0;
+}
+.timeline-item {
+  display: flex;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #dce2d3;
+}
+.timeline-item:last-child {
+  border-bottom: none;
+}
+.timeline-year {
+  min-width: 115px;
+  color: #526747;
+  font-weight: 700;
+}
+.timeline-text {
+  font-size: 16px;
+  line-height: 1.8;
+}
+.classic-quote {
+  background: rgba(255,255,255,0.7);
+  border-left: 4px solid #829474;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px 0;
+}
+.classic-original {
+  color: #40543a;
+  font-size: 23px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+.classic-source {
+  color: #758466;
+  font-size: 13px;
+}
+.study-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 18px;
+  margin: 25px 0;
+}
+.study-card {
+  background: rgba(255,255,255,0.7);
+  padding: 25px;
+  border-radius: 18px;
+}
+.study-card h3 {
+  color: #40543a;
+  font-size: 22px;
+  margin: 12px 0;
+}
+.study-card p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+.happiness-display {
+  background: #fffdf7;
+  border-radius: 20px;
+  padding: 35px;
+  margin: 25px 0;
+  text-align: center;
+}
+.greek-word {
+  font-size: clamp(30px,6vw,48px);
+  color: #526747;
+  margin: 20px 0;
+}
+.balance-display {
+  background: #fffdf7;
+  padding: 25px;
+  border-radius: 20px;
+  margin: 25px 0;
+  text-align: center;
+}
+.balance-display svg {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+}
+.balance-table {
+  width: 100%;
+  table-layout: fixed;
+  border-spacing: 6px;
+  margin: 25px 0;
+}
+.balance-table th {
+  padding: 16px 8px;
+  border-radius: 12px;
+  font-size: 16px;
+  color: #40543a;
+}
+.balance-table td {
+  background: #fffdf7;
+  padding: 18px 8px;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 16px;
+  color: #45483e;
+}
+.balance-table .middle {
+  background: #e4eddb;
+  font-weight: 700;
+  color: #40543a;
+}
+.deficiency {
+  background: #ece2f1;
+}
+.mean {
+  background: #e4eddb;
+}
+.excess {
+  background: #fae6d6;
+}
+.growth-flow {
+  margin: 30px 0;
+}
+.flow-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 28px;
+  border-radius: 20px;
+}
+.flow-green {
+  background: #e4eddb;
+}
+.flow-purple {
+  background: #ece2f1;
+}
+.flow-peach {
+  background: #fae6d6;
+}
+.flow-yellow {
+  background: #f7efce;
+}
+.flow-number {
+  font-size: 34px;
+  font-weight: 700;
+  color: #829474;
+  min-width: 50px;
+}
+.flow-content h3 {
+  color: #40543a;
+  font-size: 23px;
+  margin: 8px 0;
+}
+.flow-content p {
+  font-size: 15px;
+  margin: 8px 0;
+  line-height: 1.8;
+}
+.flow-arrow {
+  text-align: center;
+  font-size: 28px;
+  color: #829474;
+  padding: 8px 0;
+}
+.reflection {
+  background: #fffdf7;
+  border: 1px solid #dce5ce;
+  border-radius: 24px;
+  padding: 35px;
+  margin-top: 35px;
+}
+.reflection h2 {
+  color: #40543a;
+}
+.reflection p {
+  font-size: 17px;
+  line-height: 2;
+}
+.story-reference {
+  font-size: 13px;
+  color: #69765c;
+  line-height: 1.9;
+  padding: 25px 10px;
+}
+.story-ending {
+  text-align: center;
+  padding: 60px 15px;
+  color: #526747;
+  line-height: 1.9;
+}
+.story-ending h2 {
+  font-size: 25px;
+}
+.story-symbol {
+  font-size: 40px;
+  color: #829474;
+}
+.story-brand {
+  margin-top: 40px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+.back-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 28px;
+  border-radius: 30px;
+  background: #526747;
+  color: white;
+  text-decoration: none;
+}
+@media (max-width: 600px) {
+  .story {
+    padding: 0 16px;
+  }
+  .story-section, .reflection, .person-profile {
+    padding: 24px;
+  }
+  .story-section h2 {
+    font-size: 21px;
+  }
+  .story-subtitle {
+    font-size: 17px;
+  }
+  .story-ending h2 {
+    font-size: 21px;
+  }
+  .timeline-item {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .classic-original {
+    font-size: 20px;
+  }
+  .study-grid {
+    grid-template-columns: 1fr;
+  }
+  .balance-display {
+    padding: 15px;
+  }
+  .balance-table th,
+  .balance-table td {
+    font-size: 13px;
+    padding: 14px 4px;
+  }
+  .flow-card {
+    padding: 20px;
+    gap: 15px;
+  }
+  .flow-number {
+    font-size: 25px;
+    min-width: 35px;
+  }
+  .flow-content h3 {
+    font-size: 19px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="story-nav">
+  <a href="archive.html#lecture-library">← 지혜의 서재</a>
+  <a href="index.html" class="story-logo">LUMION</a>
+</header>
+
+<main class="story">
+
+  <div class="story-header">
+    <div class="story-label">LUMION WISDOM LIBRARY</div>
+    <div class="story-category">
+      고전 속 인물과 지혜 · STORY 06
+    </div>
+    <h1>아리스토텔레스 – 좋은 삶이란 무엇인가</h1>
+    <div class="story-subtitle">
+      행복을 발견하는 지혜, 좋은 삶을 만드는 실천
+    </div>
+  </div>
+
+  <img class="story-cover"
+       src="wisdom-humanities.png"
+       alt="루미온 고전인문학">
+
+  <div class="person-profile">
+
+    <div class="story-label">
+      CLASSICAL HUMANITIES · 06
+    </div>
+
+    <h2>아리스토텔레스 Aristotle</h2>
+
+    <p>
+      <strong>생몰연대</strong> : 기원전 384년 ~ 기원전 322년<br>
+      <strong>시대</strong> : 고대 그리스<br>
+      <strong>출생지</strong> : 스타게이라<br>
+      <strong>스승</strong> : 플라톤<br>
+      <strong>교육기관</strong> : 아카데메이아, 리케이온<br>
+      <strong>분야</strong> : 철학, 논리학, 자연학, 윤리학, 정치학<br>
+      <strong>대표 저술</strong> : 니코마코스 윤리학, 정치학, 형이상학, 시학<br>
+      <strong>주요 사상</strong> : 행복, 덕, 중용, 실천적 지혜
+    </p>
+
+  </div>
+
+  <div class="story-intro">
+
+    <p>
+      좋은 삶이란 어떤 삶일까요?
+    </p>
+
+    <p>
+      원하는 것을 이루는 삶,
+      경제적으로 풍요로운 삶,
+      소중한 사람들과 함께하는 삶.
+      사람마다 좋은 삶을 바라보는 기준은 다릅니다.
+    </p>
+
+    <p>
+      약 2,400년 전 고대 그리스의 철학자
+      아리스토텔레스 역시 인간이 추구하는
+      좋은 삶과 행복의 의미를 깊이 탐구했습니다.
+    </p>
+
+    <p>
+      그는 행복을 일시적인 즐거움이나
+      외적인 성공만으로 설명하지 않았습니다.
+      인간의 능력을 발휘하고 덕에 따라 행동하는
+      삶의 과정에 주목했습니다.
+    </p>
+
+    <p>
+      이번 이야기에서는 아리스토텔레스의 생애와
+      니코마코스 윤리학을 통해
+      좋은 삶을 만들어가는 지혜를 살펴봅니다.
+    </p>
+
+  </div>
+
+  <section class="story-section section-green">
+
+    <h2>01. 아리스토텔레스는 어떤 시대를 살았을까?</h2>
+
+    <p>
+      아리스토텔레스가 살았던 기원전 4세기의
+      그리스 세계는 철학과 학문이 발전하는 동시에
+      정치적 변화가 크게 일어나던 시대였습니다.
+    </p>
+
+    <p>
+      아테네를 중심으로 다양한 철학적 논의가
+      이루어졌으며, 마케도니아의 성장으로
+      그리스 세계의 정치 질서도 변화하고 있었습니다.
+    </p>
+
+    <p>
+      아리스토텔레스는 플라톤에게 학문을 배우고
+      이후 자신만의 연구와 교육 활동을 펼치면서
+      서양 철학과 학문의 발전에 큰 영향을 주었습니다.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 384년</div>
+        <div class="timeline-text">
+          그리스 북부 스타게이라에서 태어나다.
+          아버지 니코마코스는 마케도니아 왕실과
+          관련된 의사였던 것으로 전해진다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 367년경</div>
+        <div class="timeline-text">
+          아테네로 이동하여 플라톤의 아카데메이아에서
+          학문을 배우기 시작하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">약 20년간</div>
+        <div class="timeline-text">
+          아카데메이아에서 철학을 공부하고
+          다양한 학문적 문제를 탐구하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 347년경</div>
+        <div class="timeline-text">
+          플라톤이 세상을 떠난 뒤 아테네를 떠나
+          다른 지역에서 연구 활동을 이어가다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 343/342년경</div>
+        <div class="timeline-text">
+          마케도니아 왕자 알렉산드로스의
+          교육을 담당한 것으로 전해진다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 335년경</div>
+        <div class="timeline-text">
+          아테네로 돌아와 리케이온에서
+          연구와 교육 활동을 펼치다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 322년</div>
+        <div class="timeline-text">
+          칼키스에서 생을 마감하다.
+          그의 저술과 연구는 후대의 철학과
+          여러 학문 분야에 영향을 미치다.
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      소크라테스에서 플라톤으로,
+      그리고 플라톤에서 아리스토텔레스로 이어지는
+      철학적 전통은 배움이 다음 세대로 이어지면서
+      새로운 사상으로 발전할 수 있음을 보여줍니다.
+    </p>
+
+  </section>
+
+  <section class="story-section section-purple">
+
+    <h2>02. 아리스토텔레스는 무엇을 공부했을까?</h2>
+
+    <p>
+      아리스토텔레스는 인간의 삶뿐만 아니라
+      자연과 생명, 언어와 논리,
+      정치와 예술에 이르기까지
+      매우 다양한 분야를 탐구했습니다.
+    </p>
+
+    <p>
+      그는 사물과 현상을 관찰하고 분류하며,
+      그 원인과 원리를 체계적으로 설명하려고 했습니다.
+    </p>
+
+    <div class="study-grid">
+
+      <div class="study-card">
+        <div class="story-label">STUDY 01</div>
+        <h3>논리학 LOGIC</h3>
+        <p>
+          올바른 추론과 판단은 어떻게 이루어지는가?
+          생각과 논증의 구조를 체계적으로 탐구했습니다.
+        </p>
+      </div>
+
+      <div class="study-card">
+        <div class="story-label">STUDY 02</div>
+        <h3>자연학 NATURE</h3>
+        <p>
+          자연과 생명은 어떤 원리로 움직이는가?
+          동물과 자연 현상을 관찰하고 연구했습니다.
+        </p>
+      </div>
+
+      <div class="study-card">
+        <div class="story-label">STUDY 03</div>
+        <h3>윤리학 ETHICS</h3>
+        <p>
+          인간에게 좋은 삶이란 무엇인가?
+          행복과 덕, 올바른 행동의 의미를 탐구했습니다.
+        </p>
+      </div>
+
+      <div class="study-card">
+        <div class="story-label">STUDY 04</div>
+        <h3>정치학 POLITICS</h3>
+        <p>
+          인간은 어떤 공동체에서 살아가는가?
+          국가와 시민, 공동체의 목적을 연구했습니다.
+        </p>
+      </div>
+
+    </div>
+
+    <p>
+      이러한 연구 가운데 인간의 행복과
+      좋은 삶을 다룬 대표적인 저술이
+      니코마코스 윤리학입니다.
+    </p>
+
+    <p>
+      이 책에서는 인간이 추구하는 목적과 행복,
+      성품과 습관, 우정과 실천적 지혜에 관한
+      철학적 논의가 이루어집니다.
+    </p>
+
+    <p>
+      아리스토텔레스에게 학문은
+      단순히 많은 지식을 쌓는 일이 아니라
+      사물의 원리와 인간의 삶을
+      체계적으로 이해하려는 탐구였습니다.
+    </p>
+
+  </section>
+
+  <section class="story-section section-peach">
+
+    <h2>03. 행복이란 무엇인가?</h2>
+
+    <p>
+      우리는 흔히 행복을 즐거운 감정이나
+      만족스러운 상태로 생각합니다.
+    </p>
+
+    <p>
+      그러나 아리스토텔레스가 니코마코스 윤리학에서
+      탐구한 행복은 일시적인 기분보다
+      더 넓은 의미를 지니고 있습니다.
+    </p>
+
+    <div class="happiness-display">
+
+      <div class="story-label">
+        THE MEANING OF HAPPINESS
+      </div>
+
+      <div class="greek-word" lang="grc">
+        εὐδαιμονία
+      </div>
+
+      <h3>에우다이모니아 Eudaimonia</h3>
+
+      <p>
+        행복, 인간의 번영, 잘 살아가는 삶
+      </p>
+
+      <div class="classic-source">
+        니코마코스 윤리학 제1권
+      </div>
+
+    </div>
+
+    <p>
+      에우다이모니아는 일반적으로 행복으로 번역되지만,
+      인간이 자신의 능력을 발휘하며
+      훌륭하게 살아가는 삶 전체의 상태와 활동을
+      포함하는 개념입니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="story-label">THE CLASSICAL TEXT</div>
+
+      <div class="classic-original" lang="grc">
+        ψυχῆς ἐνέργεια κατ᾽ ἀρετήν
+      </div>
+
+      <p>
+        덕에 따른 영혼의 활동.
+        아리스토텔레스는 인간에게 좋은 것을
+        덕에 따른 활동이라는 관점에서 설명합니다.
+      </p>
+
+      <div class="classic-source">
+        니코마코스 윤리학 제1권 제7장,
+        1098a16~17 중 일부
+      </div>
+
+    </div>
+
+    <p>
+      여기서 덕은 인간이 지닌 능력과 성품을
+      훌륭하게 발휘하는 탁월함을 의미합니다.
+    </p>
+
+    <p>
+      아리스토텔레스는 좋은 삶을 위해
+      덕에 따른 활동뿐만 아니라
+      우정과 일정한 외적 조건도 중요하다고 보았습니다.
+    </p>
+
+    <p>
+      따라서 그의 행복론은 단순히 긍정적인 마음을
+      유지하면 누구나 행복해질 수 있다는
+      주장과는 다릅니다.
+    </p>
+
+    <p>
+      오늘날에는 행복을 개인의 감정뿐 아니라
+      관계와 환경, 의미 있는 활동,
+      삶의 여러 조건과 함께 생각해 보는
+      철학적 관점으로 활용할 수 있습니다.
+    </p>
+
+  </section>
+
+  <section class="story-section section-green">
+
+    <h2>04. 균형 있는 삶을 위한 중용의 지혜</h2>
+
+    <p>
+      아리스토텔레스의 윤리학에서
+      중요한 개념 가운데 하나는 중용입니다.
+    </p>
+
+    <p>
+      중용은 지나침과 부족함 사이에서
+      상황에 맞는 적절한 감정과 행동을
+      찾는 것을 의미합니다.
+    </p>
+
+    <div class="balance-display">
+
+      <div class="story-label">
+        THE GOLDEN MEAN
+      </div>
+
+      <h3>균형 있는 판단과 행동</h3>
+
+      <svg viewBox="0 0 320 160"
+           role="img"
+           aria-label="부족함과 지나침 사이의 적절한 판단을 상징하는 저울">
+
+        <path d="M160 35 L160 118"
+              stroke="#829474"
+              stroke-width="5"
+              stroke-linecap="round"/>
+
+        <path d="M125 125 L195 125 L160 105 Z"
+              fill="#829474"/>
+
+        <path d="M65 40 L255 40"
+              stroke="#526747"
+              stroke-width="5"
+              stroke-linecap="round"/>
+
+        <circle cx="160" cy="40" r="8"
+                fill="#526747"/>
+
+        <circle cx="160" cy="17" r="6"
+                fill="#d6b46d"/>
+
+        <path d="M65 40 L30 95 L100 95 Z"
+              fill="none"
+              stroke="#829474"
+              stroke-width="2"/>
+
+        <path d="M30 95 Q65 132 100 95 Z"
+              fill="#ece2f1"
+              stroke="#829474"
+              stroke-width="1.5"/>
+
+        <path d="M255 40 L220 95 L290 95 Z"
+              fill="none"
+              stroke="#829474"
+              stroke-width="2"/>
+
+        <path d="M220 95 Q255 132 290 95 Z"
+              fill="#fae6d6"
+              stroke="#829474"
+              stroke-width="1.5"/>
+
+        <text x="65" y="150"
+              font-size="13"
+              text-anchor="middle"
+              fill="#69765c">부족함</text>
+
+        <text x="160" y="150"
+              font-size="13"
+              font-weight="bold"
+              text-anchor="middle"
+              fill="#40543a">중용</text>
+
+        <text x="255" y="150"
+              font-size="13"
+              text-anchor="middle"
+              fill="#69765c">지나침</text>
+
+      </svg>
+
+      <table class="balance-table">
+
+        <thead>
+          <tr>
+            <th class="deficiency">부족함</th>
+            <th class="mean">중용</th>
+            <th class="excess">지나침</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>비겁함</td>
+            <td class="middle">용기</td>
+            <td>무모함</td>
+          </tr>
+
+          <tr>
+            <td>인색함</td>
+            <td class="middle">관대함</td>
+            <td>낭비</td>
+          </tr>
+
+          <tr>
+            <td>무감각</td>
+            <td class="middle">절제</td>
+            <td>방종</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+      <div class="classic-source">
+        니코마코스 윤리학 제2권 제6~7장의
+        중용 개념을 이해하기 쉽게 재구성
+      </div>
+
+    </div>
+
+    <p>
+      예를 들어 용기는 두려움이 전혀 없는 상태를
+      의미하지 않습니다.
+      위험과 상황을 판단하고 적절하게 행동하는
+      성품과 관련됩니다.
+    </p>
+
+    <p>
+      또한 관대함은 무조건 많이 베푸는 것이 아니라
+      자신의 상황과 상대방의 필요를 고려하여
+      적절하게 나누는 태도입니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="classic-original">
+        상황에 맞는 적절함을 찾는 지혜
+      </div>
+
+      <p>
+        중용은 모든 상황에서 양극단의
+        산술적인 중간을 선택하는 것이 아닙니다.
+        사람과 상황에 따라 적절한 행동을
+        판단하는 실천적 지혜가 필요합니다.
+      </p>
+
+      <div class="classic-source">
+        니코마코스 윤리학 제2권 제6장 내용 요약
+      </div>
+
+    </div>
+
+    <p>
+      아리스토텔레스는 모든 행동에
+      중용이 존재하는 것은 아니라고 설명했습니다.
+      그 자체로 잘못된 행동까지
+      적당한 수준으로 행해야 한다는 뜻은 아닙니다.
+    </p>
+
+    <p>
+      오늘날에도 중용의 개념은
+      감정과 행동을 돌아보고,
+      상황에 맞는 판단을 내리는 데
+      참고할 수 있는 철학적 관점입니다.
+    </p>
+
+  </section>
+
+  <section class="story-section section-ivory">
+
+    <h2>05. 좋은 삶은 어떻게 만들어지는가?</h2>
+
+    <p>
+      아리스토텔레스는 윤리적 덕이
+      반복적인 행동과 습관을 통해
+      형성된다고 보았습니다.
+    </p>
+
+    <p>
+      좋은 행동이 무엇인지 아는 것과
+      실제로 좋은 행동을 실천하는 것은
+      서로 다른 문제이기 때문입니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="classic-original">
+        배운 것을 행동으로 옮기는 삶
+      </div>
+
+      <p>
+        정의로운 행동을 실천하면서 정의로운 성품을,
+        절제하는 행동을 실천하면서 절제하는 성품을
+        형성해 간다는 것이 아리스토텔레스의 설명입니다.
+      </p>
+
+      <div class="classic-source">
+        니코마코스 윤리학 제2권 제1장 내용 요약
+      </div>
+
+    </div>
+
+    <p>
+      그러나 단순히 같은 행동을 반복하는 것만으로
+      충분한 것은 아닙니다.
+      자신의 행동을 이해하고 스스로 선택하며,
+      상황에 맞게 판단하는 과정도 중요합니다.
+    </p>
+
+    <div class="growth-flow">
+
+      <div class="flow-card flow-green">
+        <div class="flow-number">01</div>
+        <div class="flow-content">
+          <div class="story-label">LEARNING</div>
+          <h3>배움</h3>
+          <p>
+            좋은 삶과 행동에 관한
+            다양한 지식과 관점을 배웁니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-card flow-purple">
+        <div class="flow-number">02</div>
+        <div class="flow-content">
+          <div class="story-label">CHOICE</div>
+          <h3>선택</h3>
+          <p>
+            자신의 상황을 살피고
+            어떤 행동이 적절한지 판단합니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-card flow-peach">
+        <div class="flow-number">03</div>
+        <div class="flow-content">
+          <div class="story-label">PRACTICE</div>
+          <h3>실천</h3>
+          <p>
+            배운 가치를 일상 속에서
+            구체적인 행동으로 옮겨봅니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-card flow-yellow">
+        <div class="flow-number">04</div>
+        <div class="flow-content">
+          <div class="story-label">GROWTH</div>
+          <h3>성장</h3>
+          <p>
+            실천의 경험을 돌아보며
+            자신만의 삶의 태도를 발전시켜 갑니다.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      이 네 단계는 아리스토텔레스의 덕 윤리를
+      오늘날의 배움과 성장이라는 관점에서
+      재구성한 것입니다.
+    </p>
+
+    <p>
+      아리스토텔레스의 철학은 고대 그리스의
+      사회적 환경 속에서 형성되었습니다.
+      당시의 신분과 성별에 관한 제한적인 관점은
+      현대의 평등과 인권의 가치에 비추어
+      비판적으로 살펴볼 필요가 있습니다.
+    </p>
+
+    <p>
+      고전에서 지혜를 발견한다는 것은
+      과거의 모든 생각을 그대로 받아들이는 것이 아니라
+      그 의미와 한계를 함께 이해하고,
+      오늘날의 삶에 필요한 가치를
+      스스로 생각해 보는 과정입니다.
+    </p>
+
+    <p>
+      좋은 삶에 대한 질문 역시
+      모든 사람에게 하나의 정답을 요구하지 않습니다.
+      각자의 환경과 가치관을 존중하면서
+      자신에게 의미 있는 삶을 탐구할 수 있습니다.
+    </p>
+
+  </section>
+
+  <div class="reflection">
+
+    <div class="story-label">TODAY'S REFLECTION</div>
+
+    <h2>❧ 오늘의 인문학 질문</h2>
+
+    <p>
+      01. 내가 생각하는 좋은 삶은
+      어떤 모습인가요?
+    </p>
+
+    <p>
+      02. 나의 일상에서 조금 더 균형 있게
+      바라보고 싶은 생각이나 행동이 있나요?
+    </p>
+
+    <p>
+      03. 지금 배우고 있는 가치 가운데
+      일상에서 실천해 보고 싶은 것은 무엇인가요?
+    </p>
+
+  </div>
+
+  <div class="story-reference">
+
+    <strong>고전 원전 및 참고 문헌</strong><br><br>
+
+    아리스토텔레스, 니코마코스 윤리학
+    (Nicomachean Ethics)<br><br>
+
+    제1권 제7장 · 행복과 인간의 기능<br>
+    제1권 제8~10장 · 행복과 삶의 조건<br>
+    제2권 제1장 · 습관과 윤리적 덕<br>
+    제2권 제4장 · 덕에 따른 행동의 조건<br>
+    제2권 제6~7장 · 중용의 개념과 사례<br>
+    제6권 · 실천적 지혜<br>
+    제8~9권 · 우정<br>
+    제10권 · 행복과 관조적 삶<br><br>
+
+    아리스토텔레스, 정치학(Politics)<br>
+    디오게네스 라에르티오스,
+    유명한 철학자들의 생애와 사상 제5권<br><br>
+
+    ※ 본문은 아리스토텔레스의 생애와
+    철학적 저술을 인문학적 관점에서 정리한 글입니다.
+    고대 인물의 생애에 관한 세부 기록에는
+    불확실성이 존재합니다.
+    고전 원문의 한국어 설명은 이해를 돕기 위한 풀이이며,
+    배움·선택·실천·성장의 네 단계와
+    중용의 시각적 표현은 루미온의 현대적 재구성입니다.
+
+  </div>
+
+  <div class="story-ending">
+
+    <div class="story-symbol">❧</div>
+
+    <h2>
+      좋은 삶은 하루아침에 완성되는 것이 아니라,<br>
+      매일의 선택과 실천으로 만들어집니다.
+    </h2>
+
+    <div class="story-brand">LUMION</div>
+
+    <p>나를 알아가는 배움, 함께 성장하는 시간.</p>
+
+    <a class="back-button" href="archive.html#lecture-library">
+      지혜의 서재로 돌아가기
+    </a>
+
+  </div>
+
+</main>
+
+</body>
+</html>
