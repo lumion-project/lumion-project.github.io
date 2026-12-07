@@ -1,0 +1,743 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>맹자 – 사람의 마음에는 무엇이 있는가 | LUMION</title>
+<link rel="stylesheet" href="style.css">
+<script src="footer.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #faf8f1;
+  color: #45483e;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  word-break: keep-all;
+}
+.story-nav {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.story-nav a {
+  color: #526747;
+  text-decoration: none;
+  font-size: 14px;
+}
+.story-logo {
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+.story {
+  max-width: 920px;
+  margin: 20px auto 70px;
+  padding: 0 24px;
+}
+.story-header {
+  text-align: center;
+  padding: 45px 0;
+}
+.story-label {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #758466;
+}
+.story-category {
+  font-size: 15px;
+  color: #758466;
+  margin-top: 20px;
+}
+.story-header h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  color: #344c2d;
+  margin: 20px 0;
+}
+.story-subtitle {
+  font-size: 21px;
+  color: #69765c;
+}
+.story-cover {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.person-profile {
+  background: #f0ebdf;
+  padding: 35px;
+  border-radius: 24px;
+  margin-top: 30px;
+}
+.person-profile h2 {
+  font-size: 32px;
+  color: #526747;
+  margin: 10px 0;
+}
+.person-profile p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+.story-intro {
+  padding: 40px 15px;
+  font-size: 18px;
+  line-height: 2;
+}
+.story-section {
+  padding: 35px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+}
+.section-green {
+  background: #eef2e5;
+}
+.section-purple {
+  background: #f1eaf4;
+}
+.section-peach {
+  background: #f8eddf;
+}
+.section-ivory {
+  background: #f0ebdf;
+}
+.story-section h2 {
+  color: #40543a;
+  font-size: 25px;
+  margin-top: 0;
+}
+.story-section p {
+  font-size: 17px;
+  line-height: 2;
+}
+.timeline {
+  padding: 20px;
+  background: rgba(255,255,255,0.65);
+  border-radius: 18px;
+  margin: 25px 0;
+}
+.timeline-item {
+  display: flex;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #dce2d3;
+}
+.timeline-item:last-child {
+  border-bottom: none;
+}
+.timeline-year {
+  min-width: 115px;
+  color: #526747;
+  font-weight: 700;
+}
+.timeline-text {
+  font-size: 16px;
+  line-height: 1.8;
+}
+.classic-quote {
+  background: rgba(255,255,255,0.7);
+  border-left: 4px solid #829474;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px 0;
+}
+.classic-original {
+  color: #40543a;
+  font-size: 23px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+.classic-source {
+  color: #758466;
+  font-size: 13px;
+}
+.heart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 18px;
+  margin: 30px 0;
+}
+.heart-card {
+  padding: 28px;
+  border-radius: 20px;
+  border: 1px solid rgba(100,120,90,0.12);
+}
+.heart-green {
+  background: #e4eddb;
+}
+.heart-purple {
+  background: #ece2f1;
+}
+.heart-peach {
+  background: #fae6d6;
+}
+.heart-yellow {
+  background: #f7efce;
+}
+.heart-number {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #758466;
+}
+.heart-character {
+  font-size: 42px;
+  color: #40543a;
+  margin: 10px 0;
+  font-weight: 600;
+}
+.heart-card h3 {
+  font-size: 20px;
+  color: #40543a;
+  margin: 10px 0;
+}
+.heart-card p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+.heart-example {
+  border-top: 1px solid rgba(100,120,90,0.18);
+  padding-top: 15px;
+  margin-top: 15px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #59634e;
+}
+.reflection {
+  background: #fffdf7;
+  border: 1px solid #dce5ce;
+  border-radius: 24px;
+  padding: 35px;
+  margin-top: 35px;
+}
+.reflection h2 {
+  color: #40543a;
+}
+.reflection p {
+  font-size: 17px;
+  line-height: 2;
+}
+.story-reference {
+  font-size: 13px;
+  color: #69765c;
+  line-height: 1.9;
+  padding: 25px 10px;
+}
+.story-ending {
+  text-align: center;
+  padding: 60px 15px;
+  color: #526747;
+  line-height: 1.9;
+}
+.story-ending h2 {
+  font-size: 25px;
+}
+.story-symbol {
+  font-size: 40px;
+  color: #829474;
+}
+.story-brand {
+  margin-top: 40px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+.back-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 28px;
+  border-radius: 30px;
+  background: #526747;
+  color: white;
+  text-decoration: none;
+}
+@media (max-width: 600px) {
+  .story {
+    padding: 0 16px;
+  }
+  .story-section, .reflection, .person-profile {
+    padding: 24px;
+  }
+  .story-section h2 {
+    font-size: 21px;
+  }
+  .story-subtitle {
+    font-size: 17px;
+  }
+  .story-ending h2 {
+    font-size: 21px;
+  }
+  .timeline-item {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .classic-original {
+    font-size: 20px;
+  }
+  .heart-grid {
+    grid-template-columns: 1fr;
+  }
+  .heart-card {
+    padding: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="story-nav">
+  <a href="archive.html#lecture-library">← 지혜의 서재</a>
+  <a href="index.html" class="story-logo">LUMION</a>
+</header>
+
+<main class="story">
+
+  <div class="story-header">
+    <div class="story-label">LUMION WISDOM LIBRARY</div>
+    <div class="story-category">고전 속 인물과 지혜 · STORY 02</div>
+    <h1>맹자 – 사람의 마음에는 무엇이 있는가</h1>
+    <div class="story-subtitle">
+      인간의 마음에서 발견하는 선함의 가능성
+    </div>
+  </div>
+
+  <img class="story-cover"
+       src="wisdom-humanities.png"
+       alt="루미온 고전인문학">
+
+  <div class="person-profile">
+    <div class="story-label">CLASSICAL HUMANITIES · 02</div>
+    <h2>맹자 孟子</h2>
+    <p>
+      <strong>생몰연대</strong> : 기원전 372년경 ~ 기원전 289년경<br>
+      <strong>시대</strong> : 중국 전국시대<br>
+      <strong>이름</strong> : 가(軻)<br>
+      <strong>분야</strong> : 철학, 윤리, 교육, 정치사상<br>
+      <strong>관련 고전</strong> : 맹자(孟子)<br>
+      <strong>핵심 사상</strong> : 성선설, 사단, 왕도정치
+    </p>
+  </div>
+
+  <div class="story-intro">
+    <p>
+      사람은 왜 다른 사람의 어려움을 보면
+      마음이 움직일까요?
+    </p>
+    <p>
+      누군가를 돕고 싶은 마음,
+      잘못된 행동을 돌아보는 마음,
+      다른 사람을 존중하는 마음은
+      어디에서 시작되는 것일까요?
+    </p>
+    <p>
+      약 2,300년 전 중국의 사상가 맹자는
+      이러한 질문을 인간의 본성과 연결하여 탐구했습니다.
+    </p>
+    <p>
+      맹자의 사상을 통해 우리 마음에 있는
+      도덕적 가능성과 성장의 의미를 살펴봅니다.
+    </p>
+  </div>
+
+  <section class="story-section section-green">
+    <h2>01. 맹자는 어떤 시대를 살았을까?</h2>
+
+    <p>
+      맹자가 살았던 전국시대는 여러 나라가
+      영토와 권력을 두고 경쟁하던 혼란의 시기였습니다.
+      전쟁과 정치적 갈등 속에서
+      백성들의 삶도 어려움을 겪었습니다.
+    </p>
+
+    <p>
+      맹자는 이러한 시대에 인간의 도덕적 본성과
+      백성을 존중하는 정치의 중요성을 강조했습니다.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 372년경</div>
+        <div class="timeline-text">
+          중국 추나라에서 태어난 것으로 전해진다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">성장기</div>
+        <div class="timeline-text">
+          유학의 전통을 배우며 인간의 본성과
+          도덕적 삶에 대한 사상을 발전시키다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">성년기</div>
+        <div class="timeline-text">
+          여러 나라를 방문하여 군주들에게
+          백성을 중심으로 하는 정치를 제안하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">말년</div>
+        <div class="timeline-text">
+          교육과 학문에 힘쓴 것으로 전해지며,
+          그의 사상은 제자들과 후학을 통해 이어지다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 289년경</div>
+        <div class="timeline-text">
+          생을 마감한 것으로 전해진다.
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      맹자의 관심은 개인의 도덕적 성장에만
+      머물지 않았습니다.
+      그는 사람들이 인간다운 삶을 살아갈 수 있도록
+      사회적 환경과 정치 역시 중요하다고 보았습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-purple">
+    <h2>02. 맹자는 무엇을 공부했을까?</h2>
+
+    <p>
+      맹자는 공자의 사상을 계승하고 발전시킨
+      대표적인 유학 사상가입니다.
+    </p>
+
+    <p>
+      공자와 맹자는 서로 다른 시대를 살았기 때문에
+      직접 만나지는 않았습니다.
+      사마천의 사기에는 맹자가 공자의 손자인
+      자사의 학문적 계보를 이은 사람들에게
+      배웠다는 전승이 기록되어 있습니다.
+    </p>
+
+    <p>
+      맹자는 유학의 전통과 옛 성왕들의 이야기를 바탕으로
+      인간의 본성, 도덕적 판단, 교육과 정치의 관계를
+      깊이 탐구했습니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="classic-original">
+        盡信書，則不如無書。
+      </div>
+      <p>
+        책의 내용을 모두 그대로 믿는다면,
+        차라리 책이 없는 것만 못하다.
+      </p>
+      <div class="classic-source">
+        맹자 · 진심하 제3장 중 일부
+      </div>
+    </div>
+
+    <p>
+      이 구절은 본래 맹자가 옛 역사 문헌인
+      서(書)의 특정 기록을 비판적으로 검토하면서
+      한 말입니다.
+    </p>
+
+    <p>
+      오늘날에는 권위 있는 글이라 하더라도
+      그 내용을 스스로 생각하고 검토하는
+      배움의 태도와 연결하여 읽을 수 있습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-peach">
+    <h2>03. 인간의 본성은 선한가?</h2>
+
+    <p>
+      맹자의 대표적인 사상은 성선설(性善說)입니다.
+      이는 인간에게 선한 방향으로 성장할 수 있는
+      도덕적 본성이 있다는 철학적 견해입니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="classic-original">
+        人性之善也，猶水之就下也。
+      </div>
+      <p>
+        사람의 본성이 선한 것은
+        물이 아래로 흐르는 것과 같다.
+      </p>
+      <div class="classic-source">
+        맹자 · 고자상 제2장 중 일부
+      </div>
+    </div>
+
+    <p>
+      맹자는 물이 자연스럽게 아래로 흐르는 모습에
+      인간 본성의 선한 방향성을 비유했습니다.
+    </p>
+
+    <p>
+      그러나 이것은 모든 사람이 언제나
+      선한 행동을 한다는 뜻은 아닙니다.
+      맹자는 환경과 욕망, 잘못된 습관 등이
+      인간의 도덕적 성장을 방해할 수 있다고 보았습니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="story-label">A CLASSICAL STORY</div>
+      <h3>우물가에 있는 아이</h3>
+
+      <p>
+        맹자는 사람이 어린아이가 우물에 빠질 듯한
+        모습을 갑자기 보게 된다면,
+        자연스럽게 놀라고 걱정하는 마음이
+        생길 것이라고 이야기했습니다.
+      </p>
+
+      <p>
+        그것은 아이의 부모에게 인정받거나
+        다른 사람의 칭찬을 얻기 위해서가 아니라,
+        타인의 어려움에 반응하는 마음에서
+        비롯된다는 설명입니다.
+      </p>
+
+      <div class="classic-source">
+        맹자 · 공손추상 제6장의 비유를 재구성
+      </div>
+    </div>
+
+    <p>
+      맹자는 이러한 마음을 인간에게 있는
+      도덕적 가능성의 출발점으로 보았습니다.
+      다만 성선설은 인간 본성에 관한 철학적 입장으로,
+      현대 과학에 의해 확정된 사실과는 구분해야 합니다.
+    </p>
+  </section>
+
+  <section class="story-section section-green">
+    <h2>04. 사람의 마음에 있는 네 가지 씨앗</h2>
+
+    <p>
+      맹자는 인간의 마음에 네 가지 도덕적 시작점이
+      있다고 설명했습니다.
+      이를 사단(四端)이라고 합니다.
+    </p>
+
+    <p>
+      사단은 완성된 덕목이 아니라,
+      배움과 실천을 통해 길러갈 수 있는
+      도덕적 마음의 싹을 의미합니다.
+    </p>
+
+    <div class="heart-grid">
+
+      <div class="heart-card heart-green">
+        <div class="heart-number">SEED 01</div>
+        <div class="heart-character">仁</div>
+        <h3>측은지심 惻隱之心</h3>
+        <p>
+          다른 사람의 어려움을 안타깝게 여기고
+          헤아리는 마음.
+        </p>
+        <p>
+          인(仁), 어질고 인간다운 마음의 시작입니다.
+        </p>
+        <div class="heart-example">
+          일상 속 실천<br>
+          힘들어하는 사람의 이야기에 귀 기울이기.
+        </div>
+      </div>
+
+      <div class="heart-card heart-purple">
+        <div class="heart-number">SEED 02</div>
+        <div class="heart-character">義</div>
+        <h3>수오지심 羞惡之心</h3>
+        <p>
+          자신의 잘못을 부끄럽게 여기고
+          그릇된 행동을 옳지 않다고 여기는 마음.
+        </p>
+        <p>
+          의(義), 올바름을 추구하는 마음의 시작입니다.
+        </p>
+        <div class="heart-example">
+          일상 속 실천<br>
+          잘못을 인정하고 책임 있게 바로잡기.
+        </div>
+      </div>
+
+      <div class="heart-card heart-peach">
+        <div class="heart-number">SEED 03</div>
+        <div class="heart-character">禮</div>
+        <h3>사양지심 辭讓之心</h3>
+        <p>
+          다른 사람을 존중하고
+          양보할 줄 아는 마음.
+        </p>
+        <p>
+          예(禮), 존중과 예절의 시작입니다.
+        </p>
+        <div class="heart-example">
+          일상 속 실천<br>
+          서로의 의견과 경계를 존중하기.
+        </div>
+      </div>
+
+      <div class="heart-card heart-yellow">
+        <div class="heart-number">SEED 04</div>
+        <div class="heart-character">智</div>
+        <h3>시비지심 是非之心</h3>
+        <p>
+          무엇이 옳고 그른지
+          판단하고 분별하려는 마음.
+        </p>
+        <p>
+          지(智), 지혜로운 판단의 시작입니다.
+        </p>
+        <div class="heart-example">
+          일상 속 실천<br>
+          여러 관점과 근거를 살펴보고 판단하기.
+        </div>
+      </div>
+
+    </div>
+
+    <div class="classic-quote">
+      <div class="classic-original">
+        惻隱之心，仁之端也。<br>
+        羞惡之心，義之端也。<br>
+        辭讓之心，禮之端也。<br>
+        是非之心，智之端也。
+      </div>
+      <p>
+        측은히 여기는 마음은 인의 시작이며,
+        부끄러워하고 그릇됨을 싫어하는 마음은 의의 시작,
+        양보하는 마음은 예의 시작,
+        옳고 그름을 분별하는 마음은 지의 시작이다.
+      </p>
+      <div class="classic-source">
+        맹자 · 공손추상 제6장
+      </div>
+    </div>
+
+    <p>
+      씨앗이 자라기 위해 적절한 환경과 돌봄이 필요하듯,
+      맹자는 인간의 도덕적 가능성도
+      지속적인 성찰과 실천을 통해
+      발전할 수 있다고 생각했습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-ivory">
+    <h2>05. 마음을 기른다는 것</h2>
+
+    <p>
+      맹자는 인간의 마음을 기르는 데 있어
+      개인의 노력뿐 아니라 환경의 중요성도 강조했습니다.
+    </p>
+
+    <p>
+      맹자에는 우산(牛山)의 나무에 관한 비유가 나옵니다.
+      본래 나무가 자라던 산도 반복적으로 나무를 베고
+      가축이 새싹을 먹어버리면
+      황폐한 모습으로 변할 수 있다는 이야기입니다.
+    </p>
+
+    <p>
+      맹자는 이러한 비유를 통해
+      인간의 도덕적 마음 역시 환경의 영향을 받으며,
+      지속적으로 돌보고 기를 필요가 있다고 설명했습니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="classic-original">
+        苟得其養，無物不長；
+        苟失其養，無物不消。
+      </div>
+      <p>
+        적절한 기름을 얻으면 자라지 않는 것이 없고,
+        그 기름을 잃으면 쇠하지 않는 것이 없다.
+      </p>
+      <div class="classic-source">
+        맹자 · 고자상 제8장 중 일부
+      </div>
+    </div>
+
+    <p>
+      오늘날 우리는 이 이야기를 통해
+      자신을 이해하고 돌보는 일,
+      타인을 존중하는 관계를 만들어가는 일,
+      스스로 생각하고 판단하는 힘을 기르는 일의
+      중요성을 생각해 볼 수 있습니다.
+    </p>
+
+    <p>
+      맹자의 철학을 반드시 받아들여야 하는 것은 아닙니다.
+      인간의 본성에 관한 다양한 견해를 비교하고,
+      자신이 중요하게 여기는 삶의 가치를
+      발견하는 것 또한 인문학적 배움입니다.
+    </p>
+  </section>
+
+  <div class="reflection">
+    <div class="story-label">TODAY'S REFLECTION</div>
+    <h2>❧ 오늘의 인문학 질문</h2>
+
+    <p>
+      01. 다른 사람의 어려움에 마음이 움직였던
+      경험이 있나요?
+    </p>
+
+    <p>
+      02. 측은지심, 수오지심, 사양지심, 시비지심 가운데
+      내가 더 깊이 생각해 보고 싶은 마음은 무엇인가요?
+    </p>
+
+    <p>
+      03. 나와 다른 사람이 함께 성장하기 위해
+      어떤 환경과 관계가 필요할까요?
+    </p>
+  </div>
+
+  <div class="story-reference">
+    <strong>고전 원전 및 참고 문헌</strong><br><br>
+
+    맹자(孟子) · 공손추상 제6장<br>
+    맹자(孟子) · 고자상 제2장<br>
+    맹자(孟子) · 고자상 제8장<br>
+    맹자(孟子) · 진심하 제3장<br>
+    사마천, 사기(史記) · 맹자순경열전(孟子荀卿列傳)
+    <br><br>
+
+    ※ 맹자의 생애와 학문적 계보는 전승 문헌을
+    바탕으로 정리하였으며, 세부 연대에는
+    자료에 따른 차이가 있을 수 있습니다.
+    고전 원문의 한국어 풀이는 이해를 돕기 위해
+    작성하였습니다.
+    현대적 적용 부분은 루미온의 인문학적 해석입니다.
+  </div>
+
+  <div class="story-ending">
+    <div class="story-symbol">❧</div>
+
+    <h2>
+      마음속 작은 씨앗을 발견하고,<br>
+      배움과 실천으로 조금씩 길러가는 시간.
+    </h2>
+
+    <div class="story-brand">LUMION</div>
+    <p>나를 알아가는 배움, 함께 성장하는 시간.</p>
+
+    <a class="back-button" href="archive.html#lecture-library">
+      지혜의 서재로 돌아가기
+    </a>
+  </div>
+
+</main>
+
+</body>
+</html>
