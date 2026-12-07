@@ -1,0 +1,1002 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>인류는 왜 종교를 찾았을까? | LUMION</title>
+<link rel="stylesheet" href="style.css">
+<script src="footer.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #faf8f1;
+  color: #45483e;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  word-break: keep-all;
+}
+.story-nav {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.story-nav a {
+  color: #526747;
+  text-decoration: none;
+  font-size: 14px;
+}
+.story-logo {
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+.story {
+  max-width: 920px;
+  margin: 20px auto 70px;
+  padding: 0 24px;
+}
+.story-header {
+  text-align: center;
+  padding: 45px 0;
+}
+.story-label {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #758466;
+}
+.story-category {
+  font-size: 15px;
+  color: #a08063;
+  margin-top: 20px;
+}
+.story-header h1 {
+  font-size: clamp(32px,5vw,52px);
+  color: #344c2d;
+  margin: 20px 0;
+}
+.story-subtitle {
+  font-size: 21px;
+  color: #69765c;
+}
+.story-cover {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.story-intro {
+  padding: 40px 15px;
+  font-size: 18px;
+  line-height: 2;
+}
+.story-section {
+  padding: 35px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+}
+.section-green {
+  background: #eef2e5;
+}
+.section-purple {
+  background: #f1eaf4;
+}
+.section-peach {
+  background: #f8eddf;
+}
+.section-ivory {
+  background: #f0ebdf;
+}
+.story-section h2 {
+  color: #40543a;
+  font-size: 25px;
+  margin-top: 0;
+}
+.story-section p {
+  font-size: 17px;
+  line-height: 2;
+}
+.question-grid,
+.religion-grid,
+.culture-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 18px;
+  margin: 25px 0;
+}
+.question-card,
+.religion-card,
+.culture-card {
+  padding: 28px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.75);
+}
+.question-card {
+  text-align: center;
+}
+.question-card h3,
+.religion-card h3,
+.culture-card h3 {
+  color: #40543a;
+  font-size: 22px;
+  margin: 12px 0;
+}
+.question-card p,
+.religion-card p,
+.culture-card p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+.question-symbol {
+  font-size: 40px;
+  color: #829474;
+}
+.card-yellow {
+  background: #f7efce;
+}
+.card-green {
+  background: #e4eddb;
+}
+.card-purple {
+  background: #ece2f1;
+}
+.card-peach {
+  background: #fae6d6;
+}
+.religion-name {
+  font-size: 12px;
+  color: #a08063;
+  letter-spacing: 2px;
+}
+.scripture-name {
+  background: #eef2e5;
+  color: #40543a;
+  border-radius: 12px;
+  padding: 12px 15px;
+  font-size: 15px;
+  font-weight: 600;
+  margin: 15px 0;
+}
+.timeline {
+  padding: 20px;
+  background: rgba(255,255,255,0.7);
+  border-radius: 18px;
+  margin: 25px 0;
+}
+.timeline-item {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #deded2;
+}
+.timeline-item:last-child {
+  border-bottom: none;
+}
+.timeline-year {
+  min-width: 135px;
+  color: #526747;
+  font-weight: 700;
+}
+.timeline-text {
+  font-size: 16px;
+  line-height: 1.8;
+}
+.classic-quote {
+  background: rgba(255,255,255,0.75);
+  border-left: 4px solid #829474;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px 0;
+}
+.classic-original {
+  color: #40543a;
+  font-size: 23px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+.classic-source {
+  color: #758466;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.respect-card {
+  background: #fffdf7;
+  border-radius: 18px;
+  padding: 25px;
+  margin: 15px 0;
+}
+.respect-card h3 {
+  color: #526747;
+  font-size: 20px;
+  margin-top: 0;
+}
+.respect-card p {
+  font-size: 16px;
+  margin-bottom: 0;
+}
+.reflection {
+  background: #fffdf7;
+  border: 1px solid #e4dccd;
+  border-radius: 24px;
+  padding: 35px;
+  margin-top: 35px;
+}
+.reflection h2 {
+  color: #40543a;
+}
+.reflection p {
+  font-size: 17px;
+  line-height: 2;
+}
+.story-reference {
+  font-size: 13px;
+  color: #69765c;
+  line-height: 1.9;
+  padding: 25px 10px;
+}
+.story-reference a {
+  color: #526747;
+}
+.story-ending {
+  text-align: center;
+  padding: 60px 15px;
+  color: #526747;
+  line-height: 1.9;
+}
+.story-ending h2 {
+  font-size: 25px;
+}
+.story-symbol {
+  font-size: 40px;
+  color: #829474;
+}
+.story-brand {
+  margin-top: 40px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+.back-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 28px;
+  border-radius: 30px;
+  background: #526747;
+  color: white;
+  text-decoration: none;
+}
+@media (max-width: 600px) {
+  .story {
+    padding: 0 16px;
+  }
+  .story-section, .reflection {
+    padding: 24px;
+  }
+  .story-section h2 {
+    font-size: 21px;
+  }
+  .story-subtitle {
+    font-size: 17px;
+  }
+  .story-ending h2 {
+    font-size: 21px;
+  }
+  .timeline-item {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .question-grid,
+  .religion-grid,
+  .culture-grid {
+    grid-template-columns: 1fr;
+  }
+  .classic-original {
+    font-size: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="story-nav">
+  <a href="archive.html#lecture-library">← 지혜의 서재</a>
+  <a href="index.html" class="story-logo">LUMION</a>
+</header>
+
+<main class="story">
+
+  <div class="story-header">
+
+    <div class="story-label">
+      LUMION WISDOM LIBRARY
+    </div>
+
+    <div class="story-category">
+      종교 경서 · STORY 01
+    </div>
+
+    <h1>인류는 왜 종교를 찾았을까?</h1>
+
+    <div class="story-subtitle">
+      인간의 오랜 질문, 삶의 의미를 찾아가는 여정
+    </div>
+
+  </div>
+
+  <img class="story-cover"
+       src="wisdom-scripture.png"
+       alt="다양한 종교와 경서에 담긴 인류의 지혜">
+
+  <div class="story-intro">
+
+    <p>
+      인류는 오랜 역사 속에서
+      자신을 둘러싼 세상을 이해하기 위해
+      수많은 질문을 던져왔습니다.
+    </p>
+
+    <p>
+      자연은 어떻게 움직이는 것일까?
+      인간은 어디에서 왔으며,
+      우리는 어떻게 살아가야 할까?
+    </p>
+
+    <p>
+      이러한 질문에 답을 찾는 과정에서
+      철학과 과학, 예술과 종교 등
+      다양한 문화와 사상이 발전했습니다.
+    </p>
+
+    <p>
+      종교는 인류가 세계와 인간의 존재,
+      삶의 의미를 이해해 온 여러 방식 가운데
+      하나입니다.
+    </p>
+
+    <p>
+      이번 이야기에서는 종교의 역사와
+      다양한 경서를 살펴보며
+      인간이 오랫동안 탐구해 온 질문들을
+      함께 생각해 봅니다.
+    </p>
+
+  </div>
+
+  <section class="story-section section-peach">
+
+    <h2>01. 종교는 어떻게 등장했을까?</h2>
+
+    <p>
+      종교가 정확히 언제, 어디에서
+      처음 등장했는지는 알기 어렵습니다.
+      문자 기록이 생기기 이전부터
+      인간은 다양한 상징과 의례를
+      사용했던 것으로 추정됩니다.
+    </p>
+
+    <p>
+      고고학에서 발견되는 매장 유적과
+      상징적 조형물 등은
+      초기 인류의 정신적·문화적 활동을
+      이해하는 중요한 자료입니다.
+      다만 이러한 유물만으로 당시 사람들의
+      구체적인 신앙을 확정하기는 어렵습니다.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-year">선사시대</div>
+        <div class="timeline-text">
+          매장 의례와 상징적 표현 등이 나타나다.
+          그 의미에 대해서는 다양한 해석이 존재한다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">고대 문명</div>
+        <div class="timeline-text">
+          메소포타미아와 이집트 등에서
+          신화와 신전, 종교 의례가 발전하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">고대 인도와 중국</div>
+        <div class="timeline-text">
+          다양한 종교적 전통과 철학적 사상이 발전하며
+          인간의 삶과 윤리에 관한 탐구가 이루어지다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">고대 지중해 세계</div>
+        <div class="timeline-text">
+          여러 종교와 철학적 전통이 교류하고,
+          기원후 1세기에 기독교가 등장하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원후 7세기</div>
+        <div class="timeline-text">
+          아라비아반도에서 이슬람교가 등장하고
+          이후 다양한 지역으로 확산되다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">현대사회</div>
+        <div class="timeline-text">
+          다양한 종교와 철학, 비종교적 세계관이
+          공존하며 서로 교류하다.
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      위의 흐름은 인류의 종교사를 이해하기 위한
+      일부 사례입니다.
+      모든 종교가 동일한 과정이나 순서를 거쳐
+      발전한 것은 아닙니다.
+    </p>
+
+    <p>
+      각 종교에는 고유한 역사와 문화적 배경,
+      그리고 세계를 이해하는 방식이 존재합니다.
+    </p>
+
+  </section>
+
+  <section class="story-section section-green">
+
+    <h2>02. 인간은 왜 종교를 찾았을까?</h2>
+
+    <p>
+      인간이 종교를 형성하고 이어온 이유는
+      하나의 설명으로 정리하기 어렵습니다.
+    </p>
+
+    <p>
+      역사학과 인류학, 심리학, 사회학에서는
+      자연에 대한 이해, 삶의 불확실성,
+      공동체의 형성, 의미와 가치의 탐구 등
+      다양한 관점에서 종교를 연구합니다.
+    </p>
+
+    <div class="question-grid">
+
+      <div class="question-card card-yellow">
+        <div class="question-symbol">☀</div>
+        <div class="story-label">EXISTENCE</div>
+        <h3>존재에 대한 질문</h3>
+        <p>
+          우리는 어디에서 왔을까?<br>
+          세계와 생명은 어떻게 시작되었을까?
+        </p>
+      </div>
+
+      <div class="question-card card-green">
+        <div class="question-symbol">❧</div>
+        <div class="story-label">LIFE</div>
+        <h3>삶에 대한 질문</h3>
+        <p>
+          우리는 어떻게 살아야 할까?<br>
+          무엇이 올바른 행동일까?
+        </p>
+      </div>
+
+      <div class="question-card card-purple">
+        <div class="question-symbol">☾</div>
+        <div class="story-label">MORTALITY</div>
+        <h3>유한성에 대한 질문</h3>
+        <p>
+          인간의 삶이 유한하다는 것은<br>
+          어떤 의미를 지닐까?
+        </p>
+      </div>
+
+      <div class="question-card card-peach">
+        <div class="question-symbol">♡</div>
+        <div class="story-label">MEANING</div>
+        <h3>의미에 대한 질문</h3>
+        <p>
+          무엇이 삶을 가치 있게 할까?<br>
+          우리는 무엇을 소중히 여기며 살아갈까?
+        </p>
+      </div>
+
+    </div>
+
+    <p>
+      다양한 종교는 이러한 질문에 대해
+      각자의 신앙과 사상적 전통을 바탕으로
+      서로 다른 설명을 제시해 왔습니다.
+    </p>
+
+    <p>
+      어떤 전통은 신과 인간의 관계를 중요하게 여기고,
+      어떤 전통은 깨달음과 수행을 강조하며,
+      또 다른 전통은 인간관계와 윤리적 질서에
+      관심을 기울입니다.
+    </p>
+
+    <p>
+      종교를 갖지 않은 사람들도 철학과 과학,
+      인간관계와 사회적 활동 등을 통해
+      삶의 의미와 가치를 탐구합니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="classic-original">
+        인간의 질문은 하나의 답으로만
+        이어지는 것이 아닙니다.
+      </div>
+
+      <p>
+        서로 다른 문화와 경험 속에서
+        인간은 다양한 방식으로
+        자신의 삶과 세계를 이해해 왔습니다.
+      </p>
+
+      <div class="classic-source">
+        루미온 인문학적 해석
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-ivory">
+
+    <h2>03. 세계의 다양한 종교와 경서</h2>
+
+    <p>
+      경서는 종교적 가르침과 역사,
+      윤리와 세계관을 전해 온 중요한 문헌입니다.
+    </p>
+
+    <p>
+      경서의 형성 과정과 권위,
+      읽고 해석하는 방식은
+      종교와 교파에 따라 서로 다릅니다.
+      다음은 세계의 여러 전통 가운데
+      일부를 소개한 것입니다.
+    </p>
+
+    <div class="religion-grid">
+
+      <div class="religion-card">
+
+        <div class="religion-name">CHRISTIANITY</div>
+
+        <h3>기독교</h3>
+
+        <p>
+          기원후 1세기 예수와 초기 신앙 공동체를
+          중심으로 형성된 종교입니다.
+          하나님과 인간의 관계,
+          사랑과 구원 등을 주요 주제로 다룹니다.
+        </p>
+
+        <div class="scripture-name">
+          대표 경서 : 성경
+        </div>
+
+        <p>
+          구약과 신약으로 구성되며
+          교파에 따라 정경의 범위와
+          해석 방식에 차이가 있습니다.
+        </p>
+
+      </div>
+
+      <div class="religion-card">
+
+        <div class="religion-name">BUDDHISM</div>
+
+        <h3>불교</h3>
+
+        <p>
+          고대 인도에서 고타마 붓다의
+          가르침을 중심으로 형성된 종교입니다.
+          괴로움의 원인과 해탈,
+          지혜와 자비 등을 중요하게 다룹니다.
+        </p>
+
+        <div class="scripture-name">
+          대표 경전 : 삼장 및 다양한 불교 경전
+        </div>
+
+        <p>
+          팔리어 삼장과 한역 대장경,
+          티베트 불교 경전 등
+          전통에 따라 다양한 문헌이 전해집니다.
+        </p>
+
+      </div>
+
+      <div class="religion-card">
+
+        <div class="religion-name">ISLAM</div>
+
+        <h3>이슬람교</h3>
+
+        <p>
+          기원후 7세기 아라비아반도에서
+          무함마드를 중심으로 형성된 종교입니다.
+          유일신에 대한 신앙과 자비,
+          정의와 공동체의 책임 등을 강조합니다.
+        </p>
+
+        <div class="scripture-name">
+          대표 경서 : 꾸란
+        </div>
+
+        <p>
+          이슬람 신앙에서는 꾸란을
+          하나님이 무함마드에게 전한
+          계시의 말씀으로 이해합니다.
+          하디스도 중요한 종교적 문헌입니다.
+        </p>
+
+      </div>
+
+      <div class="religion-card">
+
+        <div class="religion-name">HINDUISM</div>
+
+        <h3>힌두교</h3>
+
+        <p>
+          인도에서 오랜 시간에 걸쳐 발전한
+          다양한 종교적·철학적 전통을 포함합니다.
+          다르마와 카르마, 해탈 등의 개념이
+          여러 전통에서 중요하게 다뤄집니다.
+        </p>
+
+        <div class="scripture-name">
+          대표 문헌 : 베다, 우파니샤드,
+          바가바드 기타
+        </div>
+
+        <p>
+          다양한 신앙과 수행 방식이 존재하며
+          문헌의 권위와 해석도 전통마다 다릅니다.
+        </p>
+
+      </div>
+
+      <div class="religion-card">
+
+        <div class="religion-name">JUDAISM</div>
+
+        <h3>유대교</h3>
+
+        <p>
+          고대 이스라엘의 종교적 전통에서
+          발전한 종교입니다.
+          하나님과의 언약, 율법,
+          공동체의 역사와 실천을 중요하게 여깁니다.
+        </p>
+
+        <div class="scripture-name">
+          대표 경서 : 타나크
+        </div>
+
+        <p>
+          토라와 예언서, 성문서로 구성되며
+          탈무드 등의 문헌도
+          종교적 해석과 생활에서 중요한 역할을 합니다.
+        </p>
+
+      </div>
+
+      <div class="religion-card">
+
+        <div class="religion-name">CONFUCIANISM</div>
+
+        <h3>유교</h3>
+
+        <p>
+          고대 중국의 공자와 후대 사상가들의
+          가르침을 중심으로 발전한 전통입니다.
+          인과 예, 인간관계와 도덕적 수양을
+          중요하게 다룹니다.
+        </p>
+
+        <div class="scripture-name">
+          대표 고전 : 사서오경
+        </div>
+
+        <p>
+          논어와 맹자, 대학, 중용 등의 문헌이
+          대표적입니다.
+          종교적 전통과 윤리적·철학적 사상이라는
+          여러 관점에서 연구됩니다.
+        </p>
+
+      </div>
+
+    </div>
+
+    <p>
+      이 밖에도 도교, 시크교, 자이나교,
+      다양한 토착 종교와 신앙 전통이 존재합니다.
+    </p>
+
+    <p>
+      각 종교의 경서를 이해하기 위해서는
+      문헌이 형성된 시대와 문화,
+      해당 전통의 해석 방식 등을
+      함께 살펴보는 것이 중요합니다.
+    </p>
+
+  </section>
+
+  <section class="story-section section-purple">
+
+    <h2>04. 종교가 인류의 삶에 미친 영향</h2>
+
+    <p>
+      종교는 개인의 신앙생활뿐만 아니라
+      인류의 역사와 문화,
+      사회 제도의 형성에도 영향을 미쳐왔습니다.
+    </p>
+
+    <div class="culture-grid">
+
+      <div class="culture-card">
+        <div class="story-label">CULTURE 01</div>
+        <h3>문화와 예술</h3>
+        <p>
+          사원과 성당, 사찰 등의 건축물과
+          종교 음악, 회화, 조각, 문학을 통해
+          다양한 문화유산이 형성되었습니다.
+        </p>
+      </div>
+
+      <div class="culture-card">
+        <div class="story-label">CULTURE 02</div>
+        <h3>윤리와 가치</h3>
+        <p>
+          사랑과 자비, 정의와 책임 등
+          인간의 행동과 관계에 관한
+          다양한 윤리적 논의가 발전했습니다.
+        </p>
+      </div>
+
+      <div class="culture-card">
+        <div class="story-label">CULTURE 03</div>
+        <h3>교육과 학문</h3>
+        <p>
+          여러 시대의 종교 기관은
+          문헌의 보존과 번역,
+          교육과 학문 활동에 참여했습니다.
+        </p>
+      </div>
+
+      <div class="culture-card">
+        <div class="story-label">CULTURE 04</div>
+        <h3>공동체와 나눔</h3>
+        <p>
+          종교 공동체는 구성원 간의 교류와
+          사회적 돌봄, 구호 활동과
+          나눔의 문화를 형성하기도 했습니다.
+        </p>
+      </div>
+
+    </div>
+
+    <p>
+      한편 종교는 역사 속에서 정치적 권력과
+      결합하거나 갈등과 차별에 이용된
+      사례도 존재합니다.
+    </p>
+
+    <p>
+      종교의 사회적 영향은 시대와 지역,
+      제도와 사람들의 행동에 따라 달라집니다.
+      긍정적인 기여와 역사적 한계를
+      함께 살펴보는 태도가 필요합니다.
+    </p>
+
+    <p>
+      또한 예술과 윤리, 교육과 공동체의 발전은
+      종교뿐 아니라 비종교적 사상과
+      다양한 사회적 활동을 통해서도 이루어졌습니다.
+    </p>
+
+  </section>
+
+  <section class="story-section section-green">
+
+    <h2>05. 오늘날 종교를 이해한다는 것</h2>
+
+    <p>
+      오늘날 우리는 서로 다른 종교와 문화,
+      가치관을 가진 사람들과 함께 살아갑니다.
+    </p>
+
+    <p>
+      종교를 공부한다는 것은 반드시
+      특정한 종교를 믿거나 받아들여야 한다는
+      의미가 아닙니다.
+    </p>
+
+    <p>
+      다양한 전통을 역사적·문화적 관점에서
+      이해하고, 서로 다른 생각이 존재하는 이유를
+      살펴보는 인문학적 탐구가 될 수 있습니다.
+    </p>
+
+    <div class="respect-card">
+
+      <div class="story-label">ATTITUDE 01</div>
+
+      <h3>이해 UNDERSTANDING</h3>
+
+      <p>
+        각 종교가 형성된 역사적 배경과
+        고유한 가르침을 살펴봅니다.
+      </p>
+
+    </div>
+
+    <div class="respect-card">
+
+      <div class="story-label">ATTITUDE 02</div>
+
+      <h3>탐구 EXPLORATION</h3>
+
+      <p>
+        다양한 문헌과 자료를 비교하고
+        역사적 사실과 종교적 신앙,
+        개인의 해석을 구분하여 생각합니다.
+      </p>
+
+    </div>
+
+    <div class="respect-card">
+
+      <div class="story-label">ATTITUDE 03</div>
+
+      <h3>존중 RESPECT</h3>
+
+      <p>
+        자신과 다른 종교를 가진 사람과
+        종교를 갖지 않은 사람의
+        생각과 선택을 존중합니다.
+      </p>
+
+    </div>
+
+    <div class="respect-card">
+
+      <div class="story-label">ATTITUDE 04</div>
+
+      <h3>성찰 REFLECTION</h3>
+
+      <p>
+        다양한 관점을 접하면서
+        자신에게 의미 있는 가치와
+        삶의 방향을 자유롭게 생각해 봅니다.
+      </p>
+
+    </div>
+
+    <p>
+      서로 다른 신앙과 사상을 이해하는 일은
+      모든 생각이 같아져야 한다는 뜻이 아닙니다.
+    </p>
+
+    <p>
+      차이를 인정하면서 대화하고,
+      서로의 신념과 양심의 자유를 존중하는 것이
+      함께 살아가는 사회의 중요한 가치입니다.
+    </p>
+
+    <p>
+      오래된 경서와 사상을 읽는 시간은
+      인류가 어떤 질문을 품고 살아왔는지
+      발견하는 계기가 될 수 있습니다.
+    </p>
+
+  </section>
+
+  <div class="reflection">
+
+    <div class="story-label">
+      TODAY'S REFLECTION
+    </div>
+
+    <h2>❧ 오늘의 인문학 질문</h2>
+
+    <p>
+      01. 오랜 역사 속에서 인간이
+      삶의 의미를 탐구해 온 이유는
+      무엇이라고 생각하나요?
+    </p>
+
+    <p>
+      02. 서로 다른 종교와 문화에 대해
+      새롭게 알아보고 싶은 것은 무엇인가요?
+    </p>
+
+    <p>
+      03. 서로 다른 가치관을 가진 사람들과
+      존중하며 살아가기 위해
+      어떤 태도가 필요할까요?
+    </p>
+
+  </div>
+
+  <div class="story-reference">
+
+    <strong>참고 문헌 및 추가 탐구 자료</strong><br><br>
+
+    Ninian Smart,
+    The World's Religions<br>
+
+    Mircea Eliade,
+    The Sacred and the Profane<br>
+
+    Encyclopaedia Britannica,
+    Religion 및 세계 종교 관련 항목<br><br>
+
+    <a href="https://www.britannica.com/topic/religion"
+       target="_blank"
+       rel="noopener noreferrer">
+      브리태니커 종교 관련 자료 살펴보기
+    </a><br><br>
+
+    대표 경서 및 고전 문헌<br>
+
+    성경, 불교 삼장 및 여러 불교 경전,
+    꾸란, 베다, 우파니샤드,
+    바가바드 기타, 타나크, 사서오경<br><br>
+
+    ※ 본문은 종교의 역사와 경서를
+    비교종교학 및 인문학적 관점에서
+    소개하기 위한 개괄적인 글입니다.
+    종교의 기원과 형성 과정에 대해서는
+    다양한 학문적 견해가 존재합니다.
+    각 종교 내부에도 여러 전통과 해석이 있으며,
+    본문에 소개된 내용이 모든 신앙인의
+    견해를 대표하지는 않습니다.
+
+  </div>
+
+  <div class="story-ending">
+
+    <div class="story-symbol">❧</div>
+
+    <h2>
+      서로 다른 시대, 서로 다른 문화,<br>
+      그리고 삶의 의미를 찾는 인간.
+    </h2>
+
+    <p>
+      오래된 질문을 통해<br>
+      오늘의 삶을 새로운 시선으로 바라봅니다.
+    </p>
+
+    <div class="story-brand">LUMION</div>
+
+    <p>나를 알아가는 배움, 함께 성장하는 시간.</p>
+
+    <a class="back-button"
+       href="archive.html#lecture-library">
+      지혜의 서재로 돌아가기
+    </a>
+
+  </div>
+
+</main>
+
+</body>
+</html>
