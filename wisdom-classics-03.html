@@ -1,0 +1,745 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>예수 – 사랑은 어떻게 삶을 변화시키는가 | LUMION</title>
+<link rel="stylesheet" href="style.css">
+<script src="footer.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #faf8f1;
+  color: #45483e;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  word-break: keep-all;
+}
+.story-nav {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.story-nav a {
+  color: #526747;
+  text-decoration: none;
+  font-size: 14px;
+}
+.story-logo {
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+.story {
+  max-width: 920px;
+  margin: 20px auto 70px;
+  padding: 0 24px;
+}
+.story-header {
+  text-align: center;
+  padding: 45px 0;
+}
+.story-label {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #758466;
+}
+.story-category {
+  font-size: 15px;
+  color: #758466;
+  margin-top: 20px;
+}
+.story-header h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  color: #344c2d;
+  margin: 20px 0;
+}
+.story-subtitle {
+  font-size: 21px;
+  color: #69765c;
+}
+.story-cover {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.person-profile {
+  background: #f0ebdf;
+  padding: 35px;
+  border-radius: 24px;
+  margin-top: 30px;
+}
+.person-profile h2 {
+  font-size: 32px;
+  color: #526747;
+  margin: 10px 0;
+}
+.person-profile p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+.story-intro {
+  padding: 40px 15px;
+  font-size: 18px;
+  line-height: 2;
+}
+.story-section {
+  padding: 35px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+}
+.section-green {
+  background: #eef2e5;
+}
+.section-purple {
+  background: #f1eaf4;
+}
+.section-peach {
+  background: #f8eddf;
+}
+.section-ivory {
+  background: #f0ebdf;
+}
+.story-section h2 {
+  color: #40543a;
+  font-size: 25px;
+  margin-top: 0;
+}
+.story-section p {
+  font-size: 17px;
+  line-height: 2;
+}
+.timeline {
+  padding: 20px;
+  background: rgba(255,255,255,0.65);
+  border-radius: 18px;
+  margin: 25px 0;
+}
+.timeline-item {
+  display: flex;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #dce2d3;
+}
+.timeline-item:last-child {
+  border-bottom: none;
+}
+.timeline-year {
+  min-width: 115px;
+  color: #526747;
+  font-weight: 700;
+}
+.timeline-text {
+  font-size: 16px;
+  line-height: 1.8;
+}
+.classic-quote {
+  background: rgba(255,255,255,0.7);
+  border-left: 4px solid #829474;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px 0;
+}
+.classic-original {
+  color: #40543a;
+  font-size: 23px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+.classic-source {
+  color: #758466;
+  font-size: 13px;
+}
+.value-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 18px;
+  margin: 30px 0;
+}
+.value-card {
+  padding: 28px;
+  border-radius: 20px;
+  border: 1px solid rgba(100,120,90,0.12);
+}
+.value-green {
+  background: #e4eddb;
+}
+.value-purple {
+  background: #ece2f1;
+}
+.value-peach {
+  background: #fae6d6;
+}
+.value-yellow {
+  background: #f7efce;
+}
+.value-number {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #758466;
+}
+.value-symbol {
+  font-size: 36px;
+  color: #526747;
+  margin: 12px 0;
+}
+.value-card h3 {
+  font-size: 23px;
+  color: #40543a;
+  margin: 10px 0;
+}
+.value-card p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+.value-example {
+  border-top: 1px solid rgba(100,120,90,0.18);
+  padding-top: 15px;
+  margin-top: 15px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #59634e;
+}
+.reflection {
+  background: #fffdf7;
+  border: 1px solid #dce5ce;
+  border-radius: 24px;
+  padding: 35px;
+  margin-top: 35px;
+}
+.reflection h2 {
+  color: #40543a;
+}
+.reflection p {
+  font-size: 17px;
+  line-height: 2;
+}
+.story-reference {
+  font-size: 13px;
+  color: #69765c;
+  line-height: 1.9;
+  padding: 25px 10px;
+}
+.story-ending {
+  text-align: center;
+  padding: 60px 15px;
+  color: #526747;
+  line-height: 1.9;
+}
+.story-ending h2 {
+  font-size: 25px;
+}
+.story-symbol {
+  font-size: 40px;
+  color: #829474;
+}
+.story-brand {
+  margin-top: 40px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+.back-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 28px;
+  border-radius: 30px;
+  background: #526747;
+  color: white;
+  text-decoration: none;
+}
+@media (max-width: 600px) {
+  .story {
+    padding: 0 16px;
+  }
+  .story-section, .reflection, .person-profile {
+    padding: 24px;
+  }
+  .story-section h2 {
+    font-size: 21px;
+  }
+  .story-subtitle {
+    font-size: 17px;
+  }
+  .story-ending h2 {
+    font-size: 21px;
+  }
+  .timeline-item {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .classic-original {
+    font-size: 20px;
+  }
+  .value-grid {
+    grid-template-columns: 1fr;
+  }
+  .value-card {
+    padding: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="story-nav">
+  <a href="archive.html#lecture-library">← 지혜의 서재</a>
+  <a href="index.html" class="story-logo">LUMION</a>
+</header>
+
+<main class="story">
+
+  <div class="story-header">
+    <div class="story-label">LUMION WISDOM LIBRARY</div>
+    <div class="story-category">고전 속 인물과 지혜 · STORY 03</div>
+    <h1>예수 – 사랑은 어떻게 삶을 변화시키는가</h1>
+    <div class="story-subtitle">
+      사랑과 용서, 인간관계에서 발견하는 삶의 지혜
+    </div>
+  </div>
+
+  <img class="story-cover"
+       src="wisdom-humanities.png"
+       alt="루미온 고전인문학">
+
+  <div class="person-profile">
+    <div class="story-label">CLASSICAL HUMANITIES · 03</div>
+    <h2>예수 Jesus of Nazareth</h2>
+    <p>
+      <strong>생몰연대</strong> : 기원전 6~4년경 ~ 기원후 30~33년경<br>
+      <strong>시대</strong> : 로마 제국 지배기의 유대 사회<br>
+      <strong>주요 활동 지역</strong> : 갈릴리와 유대 지역<br>
+      <strong>분야</strong> : 종교적 가르침과 윤리<br>
+      <strong>관련 문헌</strong> : 신약성경의 복음서<br>
+      <strong>주요 가르침</strong> : 하나님 나라, 사랑, 자비, 용서
+    </p>
+  </div>
+
+  <div class="story-intro">
+    <p>
+      사랑한다는 것은 어떤 의미일까요?
+      나와 가까운 사람에게 따뜻한 마음을 전하는 것일까요,
+      아니면 나와 다른 사람까지 이해하고 존중하는 것일까요?
+    </p>
+    <p>
+      약 2,000년 전 유대 사회에서 활동한 예수는
+      사랑과 자비, 용서에 관한 가르침을 전했습니다.
+    </p>
+    <p>
+      그의 가르침은 기독교 신앙의 중심을 이루며,
+      세계의 역사와 문학, 예술, 윤리 사상에도
+      깊은 영향을 미쳤습니다.
+    </p>
+    <p>
+      이번 이야기에서는 예수의 시대적 배경과
+      복음서에 기록된 가르침을 살펴보고,
+      인간관계와 삶에 관한 질문을 함께 생각해 봅니다.
+    </p>
+  </div>
+
+  <section class="story-section section-green">
+    <h2>01. 예수는 어떤 시대를 살았을까?</h2>
+
+    <p>
+      예수가 활동했던 1세기의 유대 사회는
+      로마 제국의 영향과 지배 아래 있었습니다.
+      정치적 긴장과 경제적 어려움,
+      다양한 종교적 견해가 공존하던 시대였습니다.
+    </p>
+
+    <p>
+      당시 유대인들에게는 하나님과의 언약,
+      율법과 예언서, 공동체의 전통이
+      중요한 삶의 기준이었습니다.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 6~4년경</div>
+        <div class="timeline-text">
+          예수가 태어난 것으로 추정된다.
+          정확한 출생 연도는 알려져 있지 않다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">성장기</div>
+        <div class="timeline-text">
+          복음서에 따르면 갈릴리의 나사렛에서
+          성장하였다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원후 20년대 후반</div>
+        <div class="timeline-text">
+          세례 요한에게 세례를 받은 뒤
+          공개적인 가르침과 활동을 시작한 것으로
+          전해진다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">공적 활동기</div>
+        <div class="timeline-text">
+          갈릴리와 유대 지역에서 하나님 나라와
+          사랑, 자비에 관한 가르침을 전하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원후 30~33년경</div>
+        <div class="timeline-text">
+          로마 총독 본디오 빌라도의 통치기에
+          십자가형으로 생을 마감하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">이후</div>
+        <div class="timeline-text">
+          제자들과 초기 기독교 공동체를 통해
+          예수의 가르침이 전승되다.
+          부활에 대한 믿음은 기독교 신앙의
+          핵심을 이루게 되었다.
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      예수의 생애를 이해하기 위해서는
+      당시의 역사적 상황과 유대교의 전통,
+      복음서의 종교적 성격을 함께 살펴볼 필요가 있습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-purple">
+    <h2>02. 예수의 가르침과 경서</h2>
+
+    <p>
+      예수는 유대교의 문화와 종교적 전통 속에서
+      성장하고 활동했습니다.
+      복음서에는 예수가 율법과 예언서의 내용을
+      인용하고 해석하는 모습이 나타납니다.
+    </p>
+
+    <p>
+      누가복음에는 어린 예수가 예루살렘 성전에서
+      교사들의 이야기를 듣고 질문하는 장면이
+      기록되어 있습니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="story-label">LEARNING THROUGH QUESTIONS</div>
+      <div class="classic-original">
+        듣고, 질문하고, 생각하는 배움
+      </div>
+      <p>
+        누가복음의 이야기는 어린 예수가
+        종교적 가르침을 듣고 질문하며
+        대화하는 모습을 보여줍니다.
+      </p>
+      <div class="classic-source">
+        누가복음 2장 41~52절 내용 요약
+      </div>
+    </div>
+
+    <p>
+      예수가 어떤 교육기관에서 어떤 과정을
+      공부했는지는 역사적으로 자세히 알려져 있지 않습니다.
+      다만 복음서에는 유대 경서에 대한 이해를 바탕으로
+      가르침을 전하는 모습이 기록되어 있습니다.
+    </p>
+
+    <p>
+      마태복음 22장에서는 가장 중요한 계명에 대한
+      질문에 예수가 하나님을 사랑하는 것과
+      이웃을 자신처럼 사랑하는 것을 제시합니다.
+    </p>
+
+    <p>
+      이러한 가르침은 신명기와 레위기에 나타나는
+      유대 경서의 전통과 연결됩니다.
+      예수의 가르침을 이해하는 데 있어
+      경서의 역사와 문화적 배경이 중요한 이유입니다.
+    </p>
+  </section>
+
+  <section class="story-section section-peach">
+    <h2>03. 사랑이란 무엇인가?</h2>
+
+    <p>
+      복음서에서 사랑은 단순한 감정이나
+      친밀한 관계에만 머무르지 않습니다.
+      다른 사람을 어떻게 대하고,
+      어려움에 처한 사람에게 어떻게 반응하는지와
+      연결되어 나타납니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="classic-original">
+        Ἀγαπήσεις τὸν πλησίον σου ὡς σεαυτόν.
+      </div>
+      <p>
+        이웃을 자기 자신처럼 사랑하라는 가르침.
+      </p>
+      <div class="classic-source">
+        마태복음 22장 39절 · 고대 그리스어 본문
+      </div>
+    </div>
+
+    <p>
+      이웃을 자신처럼 사랑한다는 가르침은
+      타인의 삶과 필요를 중요하게 생각하는
+      윤리적 태도와 연결하여 이해할 수 있습니다.
+    </p>
+
+    <p>
+      마태복음 7장에는 자신이 다른 사람에게
+      바라는 대우를 먼저 다른 사람에게 실천하라는
+      가르침도 나타납니다.
+      이는 흔히 황금률이라고 불리는 윤리적 원칙입니다.
+    </p>
+
+    <p>
+      이러한 생각은 공자의 논어를 비롯한
+      여러 문화와 철학 전통에서도
+      서로 다른 형태로 발견할 수 있습니다.
+    </p>
+
+    <p>
+      각각의 사상이 등장한 배경과 의미는 다르지만,
+      타인의 입장을 고려하는 태도라는 공통된 주제를
+      비교하며 생각해 볼 수 있습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-green">
+    <h2>04. 이야기로 만나는 삶의 지혜</h2>
+
+    <p>
+      복음서에는 예수가 일상적인 소재를 활용한
+      비유를 통해 가르침을 전하는 모습이 나타납니다.
+      이러한 이야기들은 독자에게
+      자신의 생각과 행동을 돌아볼 질문을 던집니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="story-label">PARABLE 01</div>
+      <h3>선한 사마리아인의 이야기</h3>
+
+      <p>
+        한 사람이 여행을 하던 중 어려움을 당해
+        길가에 쓰러져 있었습니다.
+        몇몇 사람은 그를 지나쳤지만,
+        한 사마리아인은 그의 어려움을 살피고
+        필요한 도움을 제공했습니다.
+      </p>
+
+      <p>
+        당시 유대인과 사마리아인 사이에는
+        종교적·사회적 갈등이 존재했습니다.
+        이 비유는 집단과 소속의 차이를 넘어
+        타인에게 자비를 실천하는 것이
+        어떤 의미인지 생각하게 합니다.
+      </p>
+
+      <div class="classic-source">
+        누가복음 10장 25~37절 내용 요약
+      </div>
+    </div>
+
+    <div class="classic-quote">
+      <div class="story-label">PARABLE 02</div>
+      <h3>돌아온 아들의 이야기</h3>
+
+      <p>
+        한 아들이 아버지에게 재산을 받아
+        집을 떠났습니다.
+        그러나 재산을 잃고 어려움을 겪은 뒤
+        자신의 행동을 돌아보며 집으로 돌아왔습니다.
+      </p>
+
+      <p>
+        아버지는 돌아온 아들을 맞이했지만,
+        집에 남아 있던 형은 아버지의 태도에
+        불만을 느꼈습니다.
+      </p>
+
+      <p>
+        기독교 전통에서는 이 비유를
+        회개와 하나님의 자비에 관한 이야기로 해석합니다.
+        인문학적으로는 잘못을 돌아보는 태도,
+        관계의 회복, 용서와 공정함에 관한
+        다양한 질문을 생각해 볼 수 있습니다.
+      </p>
+
+      <div class="classic-source">
+        누가복음 15장 11~32절 내용 요약
+      </div>
+    </div>
+
+    <p>
+      다만 용서는 잘못된 행동을 정당화하거나
+      상처를 준 사람과 반드시 관계를 회복해야 한다는
+      의미는 아닙니다.
+      자신의 안전과 경계를 지키는 일도 중요합니다.
+    </p>
+  </section>
+
+  <section class="story-section section-ivory">
+    <h2>05. 오늘날 우리가 생각해 볼 네 가지 가치</h2>
+
+    <p>
+      예수의 가르침과 비유를 통해
+      사랑, 용서, 존중, 공감이라는
+      인간관계의 가치를 살펴볼 수 있습니다.
+    </p>
+
+    <div class="value-grid">
+
+      <div class="value-card value-green">
+        <div class="value-number">VALUE 01</div>
+        <div class="value-symbol">♡</div>
+        <h3>사랑 LOVE</h3>
+        <p>
+          다른 사람의 존재와 삶을
+          소중하게 여기는 태도.
+        </p>
+        <div class="value-example">
+          일상 속 실천<br>
+          상대방에게 필요한 것이 무엇인지
+          먼저 물어보기.
+        </div>
+      </div>
+
+      <div class="value-card value-purple">
+        <div class="value-number">VALUE 02</div>
+        <div class="value-symbol">❧</div>
+        <h3>용서 FORGIVENESS</h3>
+        <p>
+          잘못에 대한 책임을 인정하면서
+          갈등을 다루는 새로운 가능성을 생각하는 태도.
+        </p>
+        <div class="value-example">
+          일상 속 실천<br>
+          자신의 감정과 경계를 존중하며
+          갈등을 돌아보기.
+        </div>
+      </div>
+
+      <div class="value-card value-peach">
+        <div class="value-number">VALUE 03</div>
+        <div class="value-symbol">◇</div>
+        <h3>존중 RESPECT</h3>
+        <p>
+          서로 다른 생각과 배경을 가진 사람의
+          존엄성과 선택을 인정하는 태도.
+        </p>
+        <div class="value-example">
+          일상 속 실천<br>
+          나와 다른 의견이나 신념을 가진 사람의
+          선택을 존중하기.
+        </div>
+      </div>
+
+      <div class="value-card value-yellow">
+        <div class="value-number">VALUE 04</div>
+        <div class="value-symbol">✧</div>
+        <h3>공감 EMPATHY</h3>
+        <p>
+          다른 사람이 경험하는 감정과 상황을
+          이해하려고 노력하는 태도.
+        </p>
+        <div class="value-example">
+          일상 속 실천<br>
+          판단하기 전에 상대방의 이야기를
+          충분히 들어보기.
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      사랑과 용서에 관한 생각은
+      사람마다, 문화마다, 종교마다 다를 수 있습니다.
+      고전을 읽는 과정에서 이러한 차이를 이해하고
+      각자의 관점에서 삶의 가치를 탐구할 수 있습니다.
+    </p>
+
+    <p>
+      서로의 신념을 존중하면서
+      인간관계에 관한 공통된 질문을 나누는 것,
+      그것 또한 인문학적 배움의 한 모습입니다.
+    </p>
+  </section>
+
+  <div class="reflection">
+    <div class="story-label">TODAY'S REFLECTION</div>
+    <h2>❧ 오늘의 인문학 질문</h2>
+
+    <p>
+      01. 내가 생각하는 사랑은
+      어떤 행동과 태도로 표현될 수 있을까요?
+    </p>
+
+    <p>
+      02. 나와 다른 생각을 가진 사람을
+      존중한다는 것은 어떤 의미일까요?
+    </p>
+
+    <p>
+      03. 사랑, 용서, 존중, 공감 가운데
+      오늘 더 깊이 생각해 보고 싶은 가치는 무엇인가요?
+    </p>
+  </div>
+
+  <div class="story-reference">
+    <strong>고전 원전 및 참고 문헌</strong><br><br>
+
+    신명기 6장 4~5절<br>
+    레위기 19장 18절<br>
+    마태복음 7장 12절<br>
+    마태복음 22장 34~40절<br>
+    누가복음 2장 41~52절<br>
+    누가복음 10장 25~37절<br>
+    누가복음 15장 11~32절<br>
+    타키투스, 연대기(Annales) 15권 44장<br><br>
+
+    ※ 본문은 예수의 역사적 배경과 복음서에 기록된
+    가르침을 인문학적 관점에서 살펴본 글입니다.
+    역사적 연구와 종교적 신앙에 따른 해석은
+    구분될 수 있으며, 생애의 세부 연대에는
+    학술적 견해 차이가 있습니다.
+    성경 이야기의 한국어 설명은 원문의 내용을
+    이해하기 쉽게 재구성한 것입니다.
+    특정 종교의 신앙을 전제로 하지 않으며,
+    독자의 다양한 종교적·비종교적 관점을 존중합니다.
+  </div>
+
+  <div class="story-ending">
+    <div class="story-symbol">❧</div>
+
+    <h2>
+      서로를 이해하는 작은 마음에서,<br>
+      함께 살아가는 삶의 지혜가 시작됩니다.
+    </h2>
+
+    <div class="story-brand">LUMION</div>
+    <p>나를 알아가는 배움, 함께 성장하는 시간.</p>
+
+    <a class="back-button" href="archive.html#lecture-library">
+      지혜의 서재로 돌아가기
+    </a>
+  </div>
+
+</main>
+
+</body>
+</html>
