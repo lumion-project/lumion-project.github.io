@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>나이와 상관없이 성장한다는 것 | LUMION</title>
+<link rel="stylesheet" href="style.css">
+<script src="footer.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #faf8f1;
+  color: #45483e;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  word-break: keep-all;
+}
+.story-nav {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.story-nav a {
+  color: #526747;
+  text-decoration: none;
+  font-size: 14px;
+}
+.story-logo {
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+.story {
+  max-width: 920px;
+  margin: 20px auto 70px;
+  padding: 0 24px;
+}
+.story-header {
+  text-align: center;
+  padding: 45px 0;
+}
+.story-label {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #758466;
+}
+.story-category {
+  font-size: 15px;
+  color: #758466;
+  margin-top: 20px;
+}
+.story-header h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  color: #344c2d;
+  margin: 20px 0;
+}
+.story-subtitle {
+  font-size: 21px;
+  color: #69765c;
+}
+.story-cover {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.story-intro {
+  padding: 40px 15px;
+  font-size: 18px;
+  line-height: 2;
+}
+.story-section {
+  padding: 35px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+}
+.section-green {
+  background: #eef2e5;
+}
+.section-purple {
+  background: #f1eaf4;
+}
+.section-peach {
+  background: #f8eddf;
+}
+.story-section h2 {
+  color: #40543a;
+  font-size: 25px;
+  margin-top: 0;
+}
+.story-section p {
+  font-size: 17px;
+  line-height: 2;
+}
+.growth-timeline {
+  margin: 28px 0;
+  padding: 24px;
+  background: rgba(255,255,255,0.65);
+  border-radius: 18px;
+}
+.growth-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 15px 0;
+  border-bottom: 1px solid #ded7e4;
+}
+.growth-step:last-child {
+  border-bottom: none;
+}
+.growth-age {
+  min-width: 65px;
+  color: #79688d;
+  font-size: 20px;
+  font-weight: 700;
+}
+.growth-content {
+  font-size: 16px;
+  line-height: 1.8;
+}
+.growth-content strong {
+  color: #526747;
+}
+.reflection {
+  background: #fffdf7;
+  border: 1px solid #dce5ce;
+  border-radius: 24px;
+  padding: 35px;
+  margin-top: 35px;
+}
+.reflection h2 {
+  color: #40543a;
+}
+.reflection p {
+  font-size: 17px;
+  line-height: 2;
+}
+.story-reference {
+  font-size: 13px;
+  color: #69765c;
+  line-height: 1.8;
+  padding: 20px 10px;
+}
+.story-ending {
+  text-align: center;
+  padding: 60px 15px;
+  color: #526747;
+  line-height: 1.9;
+}
+.story-ending h2 {
+  font-size: 25px;
+}
+.story-symbol {
+  font-size: 40px;
+  color: #829474;
+}
+.story-brand {
+  margin-top: 40px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+.back-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 28px;
+  border-radius: 30px;
+  background: #526747;
+  color: white;
+  text-decoration: none;
+}
+@media (max-width: 600px) {
+  .story {
+    padding: 0 16px;
+  }
+  .story-section, .reflection {
+    padding: 24px;
+  }
+  .story-section h2 {
+    font-size: 21px;
+  }
+  .story-subtitle {
+    font-size: 17px;
+  }
+  .story-ending h2 {
+    font-size: 21px;
+  }
+  .growth-timeline {
+    padding: 15px;
+  }
+  .growth-age {
+    min-width: 45px;
+    font-size: 17px;
+  }
+  .growth-content {
+    font-size: 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="story-nav">
+  <a href="archive.html#lecture-library">← 지혜의 서재</a>
+  <a href="index.html" class="story-logo">LUMION</a>
+</header>
+
+<main class="story">
+
+  <div class="story-header">
+    <div class="story-label">LUMION WISDOM LIBRARY</div>
+    <div class="story-category">인문학 · STORY 03</div>
+    <h1>나이와 상관없이 성장한다는 것</h1>
+    <div class="story-subtitle">
+      배움에는 늦은 때가 없습니다.
+    </div>
+  </div>
+
+  <img class="story-cover"
+       src="wisdom-humanities.png"
+       alt="루미온 인문학 이야기">
+
+  <div class="story-intro">
+    <p>
+      우리는 흔히 배움에는 적절한 시기가 있다고 생각합니다.
+      어린 시절에는 공부하고, 어른이 되어서는
+      배운 것을 활용하며 살아간다고 여깁니다.
+    </p>
+    <p>
+      그러나 삶은 정해진 시기에 완성되는 것이 아닙니다.
+      새로운 경험을 만나고, 생각을 넓히고,
+      자신을 돌아보는 과정은 평생 이어집니다.
+    </p>
+    <p>
+      그렇다면 성장한다는 것은
+      우리에게 어떤 의미일까요?
+    </p>
+  </div>
+
+  <section class="story-section section-green">
+    <h2>01. 성장에는 정해진 나이가 없습니다</h2>
+    <p>
+      어린 시절의 배움이 세상을 알아가는 과정이라면,
+      어른이 된 이후의 배움은 살아온 경험을
+      새로운 시선으로 바라보는 과정이 될 수 있습니다.
+    </p>
+    <p>
+      나이가 들면서 쌓이는 경험은
+      새로운 지식을 이해하고 삶의 의미를 발견하는
+      소중한 자산이 됩니다.
+    </p>
+    <p>
+      성장한다는 것은 단순히 더 많은 것을 아는 것이 아니라,
+      이전보다 깊이 생각하고,
+      자신과 타인을 이해하는 폭을 넓혀가는 것입니다.
+    </p>
+  </section>
+
+  <section class="story-section section-purple">
+    <h2>02. 공자가 보여준 평생 배움의 가치</h2>
+    <p>
+      약 2,500년 전 중국의 사상가 공자는
+      자신의 삶을 돌아보며 나이에 따른
+      배움과 성찰의 과정을 이야기했습니다.
+    </p>
+    <p>
+      『논어』 위정편 제4장에는
+      열다섯 살부터 일흔 살까지 이어지는
+      공자의 자기 성찰이 기록되어 있습니다.
+    </p>
+
+    <div class="growth-timeline">
+
+      <div class="growth-step">
+        <div class="growth-age">15세</div>
+        <div class="growth-content">
+          <strong>지학(志學)</strong><br>
+          배움에 뜻을 세우다.
+        </div>
+      </div>
+
+      <div class="growth-step">
+        <div class="growth-age">30세</div>
+        <div class="growth-content">
+          <strong>이립(而立)</strong><br>
+          스스로 서다.
+        </div>
+      </div>
+
+      <div class="growth-step">
+        <div class="growth-age">40세</div>
+        <div class="growth-content">
+          <strong>불혹(不惑)</strong><br>
+          미혹되지 않다.
+        </div>
+      </div>
+
+      <div class="growth-step">
+        <div class="growth-age">50세</div>
+        <div class="growth-content">
+          <strong>지천명(知天命)</strong><br>
+          하늘의 뜻을 알다.
+        </div>
+      </div>
+
+      <div class="growth-step">
+        <div class="growth-age">60세</div>
+        <div class="growth-content">
+          <strong>이순(耳順)</strong><br>
+          들음이 순조로워지다.
+        </div>
+      </div>
+
+      <div class="growth-step">
+        <div class="growth-age">70세</div>
+        <div class="growth-content">
+          <strong>종심소욕불유구(從心所欲不踰矩)</strong><br>
+          마음이 원하는 대로 행동해도
+          도리에 어긋나지 않다.
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      공자의 이야기는 특정한 나이에
+      반드시 무엇을 이루어야 한다는 기준이 아닙니다.
+      자신의 삶을 돌아보며 기록한 성장의 여정입니다.
+    </p>
+    <p>
+      오늘날 우리는 이 이야기에서
+      배움과 성찰이 어느 한 시기에 끝나는 것이 아니라
+      삶 전체에 걸쳐 이어질 수 있다는 의미를 발견할 수 있습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-peach">
+    <h2>03. 새로운 배움이 새로운 나를 만듭니다</h2>
+    <p>
+      한 권의 책을 읽는 일,
+      새로운 사람의 이야기에 귀 기울이는 일,
+      익숙했던 생각을 다시 살펴보는 일.
+    </p>
+    <p>
+      이러한 작은 경험들도
+      우리를 성장시키는 배움이 될 수 있습니다.
+    </p>
+    <p>
+      새로운 것을 배운다는 것은
+      지금까지의 삶을 부정하는 일이 아닙니다.
+      살아온 시간 위에 새로운 가능성을 더하는 일입니다.
+    </p>
+    <p>
+      다른 사람의 속도와 비교하기보다
+      자신에게 의미 있는 배움을 찾아가는 것.
+      그것이 평생 성장하는 삶의 한 모습일 것입니다.
+    </p>
+  </section>
+
+  <div class="reflection">
+    <div class="story-label">TODAY'S REFLECTION</div>
+    <h2>❧ 오늘의 마음 질문</h2>
+    <p>
+      01. 지금 새롭게 배우고 싶은 것은 무엇인가요?
+    </p>
+    <p>
+      02. 지나온 삶에서 가장 소중하게 배운 것은 무엇인가요?
+    </p>
+    <p>
+      03. 앞으로 어떤 사람으로 성장하고 싶나요?
+    </p>
+  </div>
+
+  <div class="story-reference">
+    <strong>함께 읽으면 좋은 고전</strong><br>
+    『논어(論語)』 위정편(爲政篇) 제4장<br><br>
+
+    吾十有五而志于學，三十而立，四十而不惑，
+    五十而知天命，六十而耳順，
+    七十而從心所欲，不踰矩。<br><br>
+
+    ※ 생애 단계별 설명은 논어 원문의 뜻을
+    쉽게 풀어 쓴 것이며, 본문의 성장에 관한 이야기는
+    이를 현대인의 삶과 연결하여 재구성한 것입니다.
+  </div>
+
+  <div class="story-ending">
+    <div class="story-symbol">❧</div>
+    <h2>
+      나이는 지나온 시간의 기록이고,<br>
+      배움은 앞으로의 가능성을 열어가는 힘입니다.
+    </h2>
+
+    <div class="story-brand">LUMION</div>
+    <p>나를 알아가는 배움, 함께 성장하는 시간.</p>
+
+    <a class="back-button" href="archive.html#lecture-library">
+      지혜의 서재로 돌아가기
+    </a>
+  </div>
+
+</main>
+
+</body>
+</html>
