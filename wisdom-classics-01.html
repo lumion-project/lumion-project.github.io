@@ -1,0 +1,601 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>공자 – 배움에는 끝이 없다 | LUMION</title>
+<link rel="stylesheet" href="style.css">
+<script src="footer.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #faf8f1;
+  color: #45483e;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  word-break: keep-all;
+}
+.story-nav {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.story-nav a {
+  color: #526747;
+  text-decoration: none;
+  font-size: 14px;
+}
+.story-logo {
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+.story {
+  max-width: 920px;
+  margin: 20px auto 70px;
+  padding: 0 24px;
+}
+.story-header {
+  text-align: center;
+  padding: 45px 0;
+}
+.story-label {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #758466;
+}
+.story-category {
+  font-size: 15px;
+  color: #758466;
+  margin-top: 20px;
+}
+.story-header h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  color: #344c2d;
+  margin: 20px 0;
+}
+.story-subtitle {
+  font-size: 21px;
+  color: #69765c;
+}
+.story-cover {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.person-profile {
+  background: #f0ebdf;
+  padding: 35px;
+  border-radius: 24px;
+  margin-top: 30px;
+}
+.person-profile h2 {
+  font-size: 32px;
+  color: #526747;
+  margin: 10px 0;
+}
+.person-profile p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+.story-intro {
+  padding: 40px 15px;
+  font-size: 18px;
+  line-height: 2;
+}
+.story-section {
+  padding: 35px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+}
+.section-green {
+  background: #eef2e5;
+}
+.section-purple {
+  background: #f1eaf4;
+}
+.section-peach {
+  background: #f8eddf;
+}
+.section-ivory {
+  background: #f0ebdf;
+}
+.story-section h2 {
+  color: #40543a;
+  font-size: 25px;
+  margin-top: 0;
+}
+.story-section p {
+  font-size: 17px;
+  line-height: 2;
+}
+.timeline {
+  padding: 20px;
+  background: rgba(255,255,255,0.65);
+  border-radius: 18px;
+  margin: 25px 0;
+}
+.timeline-item {
+  display: flex;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #dce2d3;
+}
+.timeline-item:last-child {
+  border-bottom: none;
+}
+.timeline-year {
+  min-width: 115px;
+  color: #526747;
+  font-weight: 700;
+}
+.timeline-text {
+  font-size: 16px;
+  line-height: 1.8;
+}
+.classic-quote {
+  background: rgba(255,255,255,0.7);
+  border-left: 4px solid #829474;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px 0;
+}
+.classic-original {
+  color: #40543a;
+  font-size: 23px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+.classic-source {
+  color: #758466;
+  font-size: 13px;
+}
+.reflection {
+  background: #fffdf7;
+  border: 1px solid #dce5ce;
+  border-radius: 24px;
+  padding: 35px;
+  margin-top: 35px;
+}
+.reflection h2 {
+  color: #40543a;
+}
+.reflection p {
+  font-size: 17px;
+  line-height: 2;
+}
+.story-reference {
+  font-size: 13px;
+  color: #69765c;
+  line-height: 1.9;
+  padding: 25px 10px;
+}
+.story-ending {
+  text-align: center;
+  padding: 60px 15px;
+  color: #526747;
+  line-height: 1.9;
+}
+.story-ending h2 {
+  font-size: 25px;
+}
+.story-symbol {
+  font-size: 40px;
+  color: #829474;
+}
+.story-brand {
+  margin-top: 40px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+.back-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 28px;
+  border-radius: 30px;
+  background: #526747;
+  color: white;
+  text-decoration: none;
+}
+@media (max-width: 600px) {
+  .story {
+    padding: 0 16px;
+  }
+  .story-section, .reflection, .person-profile {
+    padding: 24px;
+  }
+  .story-section h2 {
+    font-size: 21px;
+  }
+  .story-subtitle {
+    font-size: 17px;
+  }
+  .story-ending h2 {
+    font-size: 21px;
+  }
+  .timeline-item {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .classic-original {
+    font-size: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="story-nav">
+  <a href="archive.html#lecture-library">← 지혜의 서재</a>
+  <a href="index.html" class="story-logo">LUMION</a>
+</header>
+
+<main class="story">
+
+  <div class="story-header">
+    <div class="story-label">LUMION WISDOM LIBRARY</div>
+    <div class="story-category">고전 속 인물과 지혜 · STORY 01</div>
+    <h1>공자 – 배움에는 끝이 없다</h1>
+    <div class="story-subtitle">
+      배움을 삶으로 실천한 사람
+    </div>
+  </div>
+
+  <img class="story-cover"
+       src="wisdom-humanities.png"
+       alt="루미온 고전인문학">
+
+  <div class="person-profile">
+    <div class="story-label">CLASSICAL HUMANITIES · 01</div>
+    <h2>공자 孔子</h2>
+    <p>
+      <strong>생몰연대</strong> : 기원전 551년 ~ 기원전 479년<br>
+      <strong>시대</strong> : 중국 춘추시대<br>
+      <strong>이름</strong> : 구(丘), 자는 중니(仲尼)<br>
+      <strong>분야</strong> : 철학, 윤리, 교육<br>
+      <strong>관련 고전</strong> : 논어(論語)<br>
+      <strong>핵심 사상</strong> : 인(仁), 예(禮), 배움과 실천
+    </p>
+  </div>
+
+  <div class="story-intro">
+    <p>
+      우리는 왜 공부할까요?
+      더 많은 지식을 얻기 위해서일까요,
+      아니면 더 나은 삶을 살아가기 위해서일까요?
+    </p>
+    <p>
+      약 2,500년 전, 배움을 인간의 성장과
+      연결하여 생각했던 사람이 있습니다.
+      바로 동아시아의 사상과 교육에
+      깊은 영향을 남긴 공자입니다.
+    </p>
+    <p>
+      공자의 삶을 통해 배움이란 무엇이며,
+      배운다는 것이 우리의 삶에
+      어떤 의미를 가지는지 살펴봅니다.
+    </p>
+  </div>
+
+  <section class="story-section section-green">
+    <h2>01. 공자는 어떤 시대를 살았을까?</h2>
+
+    <p>
+      공자가 살았던 춘추시대는 주나라 왕실의 권위가 약해지고
+      여러 제후국이 경쟁하던 시기였습니다.
+      기존의 사회 질서가 흔들리면서
+      사람과 공동체가 어떻게 살아가야 하는지에 대한
+      다양한 사상이 등장했습니다.
+    </p>
+
+    <p>
+      노나라에서 태어난 공자는 이러한 시대 속에서
+      인간다운 삶과 바람직한 사회의 모습을 고민했습니다.
+      그는 교육과 도덕적 실천을 통해
+      사람과 사회가 변화할 수 있다고 보았습니다.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 551년</div>
+        <div class="timeline-text">
+          노나라에서 태어나다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">15세 무렵</div>
+        <div class="timeline-text">
+          논어에 따르면 스스로 배움에 뜻을 세우다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">성년기</div>
+        <div class="timeline-text">
+          학문을 탐구하고 제자들을 가르치며
+          노나라의 정치에도 참여하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 497년경</div>
+        <div class="timeline-text">
+          노나라를 떠나 여러 나라를 다니며
+          자신의 정치적 이상을 펼칠 기회를 모색하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 484년경</div>
+        <div class="timeline-text">
+          노나라로 돌아와 교육과 학문에 힘쓰다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">기원전 479년</div>
+        <div class="timeline-text">
+          생을 마감하다. 그의 가르침은
+          제자들과 후학을 통해 전해지다.
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      공자의 삶은 모든 일이 순조롭게 이루어진 삶은 아니었습니다.
+      자신의 이상을 정치적으로 실현하는 데 어려움을 겪었지만,
+      그의 교육과 사상은 후대에 오랫동안 영향을 미쳤습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-purple">
+    <h2>02. 공자는 무엇을 공부했을까?</h2>
+
+    <p>
+      공자는 옛 시대의 역사와 문화,
+      시와 예절, 음악에 깊은 관심을 가졌습니다.
+      과거의 전통에서 인간다운 삶과
+      공동체의 질서를 위한 지혜를 찾고자 했습니다.
+    </p>
+
+    <p>
+      논어에는 시(詩)를 배우고,
+      예(禮)를 익히며,
+      음악을 통해 인격을 기르는 교육의 모습이 나타납니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="classic-original">
+        興於詩，立於禮，成於樂。
+      </div>
+      <p>
+        시에서 감흥을 일으키고,
+        예로써 자신을 세우며,
+        음악으로 완성한다.
+      </p>
+      <div class="classic-source">
+        논어 · 태백편 제8장
+      </div>
+    </div>
+
+    <p>
+      공자에게 학문은 단순히 글을 읽고
+      지식을 기억하는 것만을 의미하지 않았습니다.
+      배움을 통해 감성과 태도를 기르고,
+      다른 사람과 조화롭게 살아가는 방법을
+      익히는 과정이기도 했습니다.
+    </p>
+
+    <p>
+      이러한 교육관은 오늘날 인문학이
+      인간과 삶의 의미를 탐구하는 방식과도
+      연결하여 생각해 볼 수 있습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-peach">
+    <h2>03. 논어에 담긴 배움의 지혜</h2>
+
+    <p>
+      논어는 공자가 직접 집필한 책이라기보다,
+      공자와 제자들의 언행을 후학들이 전승하고
+      편찬한 문헌입니다.
+    </p>
+
+    <p>
+      논어에는 배움과 인간관계,
+      자기 성찰과 도덕적 실천에 관한
+      다양한 이야기가 담겨 있습니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="classic-original">
+        學而時習之，不亦說乎？
+      </div>
+      <p>
+        배우고 때때로 익히면,
+        또한 기쁘지 아니한가?
+      </p>
+      <div class="classic-source">
+        논어 · 학이편 제1장
+      </div>
+    </div>
+
+    <p>
+      배움은 한 번 듣고 끝나는 것이 아니라
+      반복하여 익히고 자신의 것으로 만들어가는
+      과정이라는 의미로 읽을 수 있습니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="classic-original">
+        溫故而知新，可以爲師矣。
+      </div>
+      <p>
+        옛것을 익혀 새로운 것을 알면
+        스승이 될 수 있다.
+      </p>
+      <div class="classic-source">
+        논어 · 위정편 제11장
+      </div>
+    </div>
+
+    <p>
+      고전을 읽는다는 것은 과거의 지식을
+      그대로 받아들이는 것에 그치지 않습니다.
+      오래된 지혜를 오늘의 삶과 연결하고,
+      새로운 의미를 발견하는 과정이 될 수 있습니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="classic-original">
+        三人行，必有我師焉。
+      </div>
+      <p>
+        세 사람이 함께 길을 가면
+        그 가운데 반드시 나의 스승이 있다.
+      </p>
+      <div class="classic-source">
+        논어 · 술이편 제22장 중 일부
+      </div>
+    </div>
+
+    <p>
+      자신보다 뛰어난 사람에게서는 좋은 점을 배우고,
+      다른 사람의 부족한 모습에서는
+      자신의 태도를 돌아볼 수 있습니다.
+      배움의 기회는 책 속에만 있는 것이 아닙니다.
+    </p>
+  </section>
+
+  <section class="story-section section-green">
+    <h2>04. 배움은 어떻게 인격의 성장으로 이어질까?</h2>
+
+    <p>
+      공자의 사상에서 중요한 개념 가운데 하나는
+      인(仁)입니다.
+      인은 사람을 대하는 인간다운 마음과
+      도덕적 관계의 가치를 나타내는 개념입니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="classic-original">
+        己所不欲，勿施於人。
+      </div>
+      <p>
+        자신이 원하지 않는 것을
+        다른 사람에게 행하지 말라.
+      </p>
+      <div class="classic-source">
+        논어 · 위령공편 제24장 중 일부
+      </div>
+    </div>
+
+    <p>
+      많은 것을 아는 사람이라고 해서
+      반드시 다른 사람을 존중하는 것은 아닙니다.
+      공자의 가르침은 지식과 함께
+      자신의 행동과 인간관계를 돌아보도록 이끕니다.
+    </p>
+
+    <p>
+      배운 것을 어떻게 실천하는가,
+      다른 사람을 어떤 태도로 대하는가를
+      함께 생각할 때 배움은 삶의 변화로
+      이어질 수 있습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-ivory">
+    <h2>05. 오늘날 우리가 공자에게 배울 수 있는 것</h2>
+
+    <p>
+      공자가 살았던 시대와 오늘날의 사회는
+      많은 부분에서 다릅니다.
+      따라서 그의 모든 생각을 그대로 적용하기보다는
+      역사적 배경을 이해하고 비판적으로 살펴볼 필요가 있습니다.
+    </p>
+
+    <p>
+      그럼에도 배움에 대한 호기심,
+      자신의 부족함을 돌아보는 태도,
+      다른 사람에게서 지혜를 발견하는 자세는
+      오늘날에도 의미 있는 질문을 던져줍니다.
+    </p>
+
+    <p>
+      새로운 지식을 만났을 때 스스로 질문하고,
+      배운 내용을 자신의 경험과 연결하며,
+      일상에서 작은 실천으로 이어가는 것.
+    </p>
+
+    <p>
+      그것이 오래된 고전에서
+      오늘의 인문학을 발견하는
+      한 가지 방법일 것입니다.
+    </p>
+  </section>
+
+  <div class="reflection">
+    <div class="story-label">TODAY'S REFLECTION</div>
+    <h2>❧ 오늘의 인문학 질문</h2>
+
+    <p>
+      01. 나는 무엇을 위해 배우고 있나요?
+    </p>
+
+    <p>
+      02. 지금까지 만난 사람 가운데
+      나에게 중요한 배움을 준 사람은 누구인가요?
+    </p>
+
+    <p>
+      03. 내가 알고 있는 지혜 중
+      오늘의 삶에서 실천하고 싶은 것은 무엇인가요?
+    </p>
+  </div>
+
+  <div class="story-reference">
+    <strong>고전 원전 및 참고 문헌</strong><br><br>
+
+    논어(論語) · 학이편 제1장<br>
+    논어(論語) · 위정편 제11장<br>
+    논어(論語) · 술이편 제22장<br>
+    논어(論語) · 태백편 제8장<br>
+    논어(論語) · 위령공편 제24장<br>
+    사마천, 사기(史記) · 공자세가(孔子世家)<br><br>
+
+    ※ 공자의 생애는 전승 문헌을 바탕으로 정리하였으며,
+    세부 연대에는 자료에 따른 차이가 있을 수 있습니다.
+    고전 원문의 한국어 풀이는 이해를 돕기 위해 작성하였습니다.
+    현대적 적용 부분은 루미온의 인문학적 해석입니다.
+  </div>
+
+  <div class="story-ending">
+    <div class="story-symbol">❧</div>
+
+    <h2>
+      배움은 지식을 쌓는 시간을 넘어,<br>
+      더 깊은 나를 만들어가는 여정입니다.
+    </h2>
+
+    <div class="story-brand">LUMION</div>
+    <p>나를 알아가는 배움, 함께 성장하는 시간.</p>
+
+    <a class="back-button" href="archive.html#lecture-library">
+      지혜의 서재로 돌아가기
+    </a>
+  </div>
+
+</main>
+
+</body>
+</html>
