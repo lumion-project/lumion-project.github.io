@@ -1,0 +1,1139 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>다양한 종교가 이야기하는 사랑 | LUMION</title>
+<link rel="stylesheet" href="style.css">
+<script src="footer.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #faf8f1;
+  color: #45483e;
+  font-family: 'Pretendard','Noto Sans KR',sans-serif;
+  word-break: keep-all;
+}
+.story-nav {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.story-nav a {
+  color: #526747;
+  text-decoration: none;
+  font-size: 14px;
+}
+.story-logo {
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+.story {
+  max-width: 920px;
+  margin: 20px auto 70px;
+  padding: 0 24px;
+}
+.story-header {
+  text-align: center;
+  padding: 45px 0;
+}
+.story-label {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #758466;
+}
+.story-category {
+  font-size: 15px;
+  color: #a08063;
+  margin-top: 20px;
+}
+.story-header h1 {
+  font-size: clamp(32px,5vw,52px);
+  color: #344c2d;
+  margin: 20px 0;
+}
+.story-subtitle {
+  font-size: 21px;
+  color: #69765c;
+}
+.story-cover {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.story-intro {
+  padding: 40px 15px;
+  font-size: 18px;
+  line-height: 2;
+}
+.story-section {
+  padding: 35px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+}
+.section-green {
+  background: #eef2e5;
+}
+.section-purple {
+  background: #f1eaf4;
+}
+.section-peach {
+  background: #f8eddf;
+}
+.section-ivory {
+  background: #f0ebdf;
+}
+.section-yellow {
+  background: #f8f2da;
+}
+.story-section h2 {
+  color: #40543a;
+  font-size: 25px;
+  margin-top: 0;
+}
+.story-section p {
+  font-size: 17px;
+  line-height: 2;
+}
+.religion-label {
+  color: #a08063;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+.classic-quote {
+  background: rgba(255,255,255,0.75);
+  border-left: 4px solid #829474;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px 0;
+}
+.classic-original {
+  color: #40543a;
+  font-size: 23px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+.classic-source {
+  color: #758466;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.meaning-card {
+  background: rgba(255,255,255,0.7);
+  padding: 25px;
+  border-radius: 18px;
+  margin: 20px 0;
+}
+.meaning-card h3 {
+  color: #40543a;
+  font-size: 21px;
+  margin: 10px 0;
+}
+.meaning-card p {
+  font-size: 16px;
+  margin-bottom: 0;
+}
+.love-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 18px;
+  margin: 25px 0;
+}
+.love-card {
+  padding: 28px;
+  border-radius: 20px;
+  text-align: center;
+}
+.love-card h3 {
+  color: #40543a;
+  font-size: 22px;
+  margin: 12px 0;
+}
+.love-card p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+.love-symbol {
+  font-size: 40px;
+  color: #829474;
+}
+.card-green {
+  background: #e4eddb;
+}
+.card-purple {
+  background: #ece2f1;
+}
+.card-peach {
+  background: #fae6d6;
+}
+.card-yellow {
+  background: #f7efce;
+}
+.comparison-wrap {
+  overflow-x: auto;
+  margin: 25px 0;
+}
+.comparison-table {
+  width: 100%;
+  min-width: 520px;
+  border-spacing: 5px;
+}
+.comparison-table th {
+  background: #dce7d3;
+  color: #40543a;
+  padding: 16px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+.comparison-table td {
+  background: #fffdf7;
+  color: #45483e;
+  padding: 18px 12px;
+  border-radius: 10px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+.comparison-table td:first-child {
+  font-weight: 700;
+  color: #526747;
+}
+.practice-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 25px;
+  margin: 15px 0;
+  border-radius: 18px;
+}
+.practice-number {
+  min-width: 45px;
+  font-size: 32px;
+  font-weight: 700;
+  color: #829474;
+}
+.practice-content h3 {
+  color: #40543a;
+  font-size: 22px;
+  margin: 8px 0;
+}
+.practice-content p {
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 8px 0;
+}
+.reflection {
+  background: #fffdf7;
+  border: 1px solid #e4dccd;
+  border-radius: 24px;
+  padding: 35px;
+  margin-top: 35px;
+}
+.reflection h2 {
+  color: #40543a;
+}
+.reflection p {
+  font-size: 17px;
+  line-height: 2;
+}
+.story-reference {
+  font-size: 13px;
+  color: #69765c;
+  line-height: 1.9;
+  padding: 25px 10px;
+}
+.story-ending {
+  text-align: center;
+  padding: 60px 15px;
+  color: #526747;
+  line-height: 1.9;
+}
+.story-ending h2 {
+  font-size: 25px;
+}
+.story-symbol {
+  font-size: 40px;
+  color: #829474;
+}
+.story-brand {
+  margin-top: 40px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+.back-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 28px;
+  border-radius: 30px;
+  background: #526747;
+  color: white;
+  text-decoration: none;
+}
+@media (max-width:600px) {
+  .story {
+    padding: 0 16px;
+  }
+  .story-section,.reflection {
+    padding: 24px;
+  }
+  .story-section h2 {
+    font-size: 21px;
+  }
+  .story-subtitle {
+    font-size: 17px;
+  }
+  .story-ending h2 {
+    font-size: 21px;
+  }
+  .classic-original {
+    font-size: 20px;
+  }
+  .love-grid {
+    grid-template-columns: 1fr;
+  }
+  .practice-card {
+    gap: 15px;
+    padding: 20px;
+  }
+  .practice-number {
+    font-size: 25px;
+    min-width: 35px;
+  }
+  .practice-content h3 {
+    font-size: 19px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="story-nav">
+  <a href="archive.html#lecture-library">← 지혜의 서재</a>
+  <a href="index.html" class="story-logo">LUMION</a>
+</header>
+
+<main class="story">
+
+  <div class="story-header">
+
+    <div class="story-label">
+      LUMION WISDOM LIBRARY
+    </div>
+
+    <div class="story-category">
+      종교 경서 · STORY 02
+    </div>
+
+    <h1>다양한 종교가 이야기하는 사랑</h1>
+
+    <div class="story-subtitle">
+      서로 다른 가르침에서 발견하는 따뜻한 삶의 가치
+    </div>
+
+  </div>
+
+  <img class="story-cover"
+       src="wisdom-scripture.png"
+       alt="다양한 종교의 경서에 담긴 사랑과 지혜">
+
+  <div class="story-intro">
+
+    <p>
+      사랑이란 무엇일까요?
+    </p>
+
+    <p>
+      소중한 사람을 아끼는 마음,
+      어려움에 처한 사람을 돕는 행동,
+      나와 다른 사람을 이해하려는 태도.
+    </p>
+
+    <p>
+      우리는 일상 속에서 다양한 모습의
+      사랑을 경험하며 살아갑니다.
+    </p>
+
+    <p>
+      오랜 역사 속에서 여러 종교와 사상 역시
+      인간이 서로를 어떻게 대해야 하는지,
+      어떤 마음과 행동으로 살아가야 하는지
+      깊이 탐구해 왔습니다.
+    </p>
+
+    <p>
+      각 종교에서 이야기하는 사랑과 자비,
+      인과 나눔은 서로 다른 역사적 배경과
+      종교적 의미를 지니고 있습니다.
+    </p>
+
+    <p>
+      이번 이야기에서는 여섯 가지 종교적·사상적
+      전통의 경서를 살펴보며
+      인간관계와 삶에 관한 다양한 지혜를 만나봅니다.
+    </p>
+
+  </div>
+
+  <section class="story-section section-peach">
+
+    <div class="religion-label">
+      01 / CHRISTIANITY
+    </div>
+
+    <h2>기독교 – 이웃을 사랑하는 마음</h2>
+
+    <p>
+      기독교에서 사랑은 하나님과 인간의 관계,
+      그리고 인간과 인간의 관계를 이해하는
+      중요한 가르침 가운데 하나입니다.
+    </p>
+
+    <p>
+      마태복음에는 예수가 율법의 중요한 계명에 관한
+      질문을 받고 하나님에 대한 사랑과
+      이웃에 대한 사랑을 함께 이야기하는
+      장면이 기록되어 있습니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="story-label">
+        THE CLASSICAL TEXT
+      </div>
+
+      <div class="classic-original">
+        자신을 아끼듯 이웃을 사랑하라.
+      </div>
+
+      <div class="classic-source">
+        성경 마태복음 22장 39절 · 내용 풀이
+      </div>
+
+    </div>
+
+    <p>
+      누가복음 10장에는 선한 사마리아인의
+      이야기도 기록되어 있습니다.
+    </p>
+
+    <p>
+      이 이야기에서는 어려움에 처한 사람을
+      사회적·집단적 차이를 넘어 돌보는
+      사마리아인의 행동을 통해
+      이웃의 의미를 생각하게 합니다.
+    </p>
+
+    <div class="meaning-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>관심을 행동으로 표현하는 사랑</h3>
+
+      <p>
+        상대방의 어려움을 알아차리고,
+        자신의 상황과 능력 안에서
+        도움을 건네는 태도를 생각해 볼 수 있습니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-purple">
+
+    <div class="religion-label">
+      02 / BUDDHISM
+    </div>
+
+    <h2>불교 – 모든 존재를 향한 자애와 자비</h2>
+
+    <p>
+      불교에서는 자애와 자비를
+      중요한 수행의 가치로 다룹니다.
+    </p>
+
+    <p>
+      자애(Mettā)는 다른 존재의 행복과
+      안녕을 바라는 마음이며,
+      자비(Karuṇā)는 다른 존재가
+      괴로움에서 벗어나기를 바라는 마음과 관련됩니다.
+    </p>
+
+    <p>
+      팔리어 경전인 자애경에는
+      모든 존재를 향한 넓고 따뜻한 마음에 관한
+      가르침이 담겨 있습니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="story-label">
+        THE CLASSICAL TEXT
+      </div>
+
+      <div class="classic-original">
+        모든 존재가 평안하고 행복하기를.
+      </div>
+
+      <div class="classic-source">
+        숫타니파타 1.8,
+        자애경(Karaṇīya Mettā Sutta) · 내용 풀이
+      </div>
+
+    </div>
+
+    <p>
+      불교의 자애와 자비는 가까운 사람에 대한
+      애정에만 머무르지 않고,
+      다양한 존재를 향해 마음을 넓혀가는
+      수행의 의미를 지닙니다.
+    </p>
+
+    <div class="meaning-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>타인의 어려움을 이해하는 마음</h3>
+
+      <p>
+        상대방의 행동만 보고 판단하기보다
+        그 사람이 처한 상황과 어려움을
+        함께 생각해 보는 태도를 배울 수 있습니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-green">
+
+    <div class="religion-label">
+      03 / CONFUCIANISM
+    </div>
+
+    <h2>유교 – 사람을 아끼는 인(仁)의 정신</h2>
+
+    <p>
+      공자의 사상에서 인(仁)은
+      인간의 도덕적 성품과 인간관계를
+      이해하는 핵심 개념입니다.
+    </p>
+
+    <p>
+      논어에는 제자 번지가 인에 관해 질문하자
+      공자가 사람을 사랑하는 것이라고
+      답하는 내용이 기록되어 있습니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="story-label">
+        THE CLASSICAL TEXT
+      </div>
+
+      <div class="classic-original" lang="zh-Hant">
+        樊遲問仁。子曰：愛人。
+      </div>
+
+      <p>
+        번지가 인에 관해 묻자,
+        공자가 사람을 사랑하는 것이라고 답하였다.
+      </p>
+
+      <div class="classic-source">
+        논어 안연편 제12편 제22장 · 원문 및 풀이
+      </div>
+
+    </div>
+
+    <p>
+      논어 위령공편에는 자신이 원하지 않는 일을
+      다른 사람에게 행하지 말라는
+      가르침도 등장합니다.
+    </p>
+
+    <p>
+      이러한 가르침은 자신의 행동이
+      다른 사람에게 어떤 영향을 미치는지
+      돌아보게 합니다.
+    </p>
+
+    <div class="meaning-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>상대방의 입장에서 생각하는 배려</h3>
+
+      <p>
+        자신의 기준만으로 상대방을 판단하지 않고,
+        서로의 입장과 감정을 고려하는
+        인간관계의 태도를 생각해 볼 수 있습니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-yellow">
+
+    <div class="religion-label">
+      04 / ISLAM
+    </div>
+
+    <h2>이슬람교 – 자비와 나눔의 실천</h2>
+
+    <p>
+      이슬람교에서는 하나님의 자비와
+      인간의 윤리적 책임이 중요한 의미를 지닙니다.
+    </p>
+
+    <p>
+      꾸란에는 신앙과 더불어
+      어려운 사람을 돕는 행동,
+      약속을 지키는 태도,
+      정의와 인내 등에 관한 가르침이 담겨 있습니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="story-label">
+        THE CLASSICAL TEXT
+      </div>
+
+      <div class="classic-original">
+        소중히 여기는 재산을 나누고,
+        도움이 필요한 사람을 돌보는 삶.
+      </div>
+
+      <div class="classic-source">
+        꾸란 제2장 177절 중 일부 · 내용 풀이
+      </div>
+
+    </div>
+
+    <p>
+      꾸란 2장 177절은 의로움에 관한 설명 속에서
+      친족과 고아, 가난한 사람과 여행자 등에게
+      재산을 나누는 행동을 언급합니다.
+    </p>
+
+    <p>
+      이슬람 전통에서 자카트는
+      일정한 조건에 따라 행하는 의무적 나눔이며,
+      사다카는 자발적인 자선과 관련된 개념입니다.
+    </p>
+
+    <div class="meaning-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>공동체의 어려움에 관심을 갖는 태도</h3>
+
+      <p>
+        개인의 행복뿐만 아니라
+        주변 사람들의 삶과 공동체의 어려움에도
+        관심을 기울이는 가치를 생각해 볼 수 있습니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-ivory">
+
+    <div class="religion-label">
+      05 / HINDUISM
+    </div>
+
+    <h2>힌두교 – 적대감을 넘어서는 친절과 자비</h2>
+
+    <p>
+      힌두교는 다양한 종교적·철학적 전통을
+      포함하고 있으며,
+      사랑과 헌신에 관한 가르침도
+      전통에 따라 여러 방식으로 이해됩니다.
+    </p>
+
+    <p>
+      대표 문헌 가운데 하나인 바가바드 기타에는
+      신에 대한 헌신과 더불어
+      인간이 갖추어야 할 태도에 관한
+      가르침이 담겨 있습니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="story-label">
+        THE CLASSICAL TEXT
+      </div>
+
+      <div class="classic-original">
+        모든 존재를 미워하지 않으며,
+        친절하고 자비로운 마음을 지닌 사람.
+      </div>
+
+      <div class="classic-source">
+        바가바드 기타 제12장 13절 중 일부 · 내용 풀이
+      </div>
+
+    </div>
+
+    <p>
+      이 구절은 크리슈나에 대한 헌신을 다루는
+      문맥 속에서 바람직한 성품을 설명합니다.
+    </p>
+
+    <p>
+      이를 현대적인 인간관계의 관점에서 읽으면
+      적대감과 지나친 자기중심적 태도를 돌아보고
+      타인을 존중하는 삶에 관해 생각해 볼 수 있습니다.
+    </p>
+
+    <div class="meaning-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>편견을 넘어 상대를 바라보는 시선</h3>
+
+      <p>
+        나와 다른 환경과 생각을 가진 사람에게도
+        존엄성과 가치를 인정하는
+        태도를 생각해 볼 수 있습니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-peach">
+
+    <div class="religion-label">
+      06 / JUDAISM
+    </div>
+
+    <h2>유대교 – 이웃과 낯선 사람에 대한 책임</h2>
+
+    <p>
+      유대교에서는 하나님과의 언약,
+      율법과 공동체의 삶이
+      중요한 종교적 의미를 지닙니다.
+    </p>
+
+    <p>
+      토라에 포함된 레위기에는
+      이웃에 대한 사랑과 함께
+      공동체 안에 거주하는 낯선 사람을
+      대하는 태도에 관한 가르침이 기록되어 있습니다.
+    </p>
+
+    <div class="classic-quote">
+
+      <div class="story-label">
+        THE CLASSICAL TEXT
+      </div>
+
+      <div class="classic-original">
+        함께 살아가는 낯선 사람도
+        자신처럼 사랑하라.
+      </div>
+
+      <div class="classic-source">
+        레위기 19장 34절 중 일부 · 내용 풀이
+      </div>
+
+    </div>
+
+    <p>
+      이 구절은 이스라엘 백성이 이집트에서
+      나그네였던 경험을 기억하도록 하는
+      문맥과 연결되어 있습니다.
+    </p>
+
+    <p>
+      과거의 경험을 기억하고
+      다른 사람의 상황을 이해하는 일이
+      윤리적 책임과 연결되는 모습을 살펴볼 수 있습니다.
+    </p>
+
+    <div class="meaning-card">
+
+      <div class="story-label">
+        WISDOM FOR LIFE
+      </div>
+
+      <h3>낯선 사람에게도 열린 마음</h3>
+
+      <p>
+        익숙한 사람에게만 관심을 기울이기보다
+        새로운 환경에 적응하고 있는 사람의
+        어려움도 살펴보는 태도를 생각해 볼 수 있습니다.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="story-section section-green">
+
+    <h2>07. 서로 다른 경서에서 발견하는 삶의 가치</h2>
+
+    <p>
+      지금까지 살펴본 여섯 가지 전통은
+      서로 다른 신앙과 철학적 배경을 가지고 있습니다.
+    </p>
+
+    <p>
+      사랑과 자비, 인과 나눔의 의미 역시
+      모든 종교에서 동일하지는 않습니다.
+      각각의 가르침은 해당 전통의 역사와
+      신앙적 맥락 속에서 이해할 필요가 있습니다.
+    </p>
+
+    <div class="comparison-wrap">
+
+      <table class="comparison-table">
+
+        <thead>
+          <tr>
+            <th>종교·전통</th>
+            <th>주요 개념</th>
+            <th>살펴볼 삶의 가치</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+          <tr>
+            <td>기독교</td>
+            <td>이웃 사랑</td>
+            <td>관심과 돌봄</td>
+          </tr>
+
+          <tr>
+            <td>불교</td>
+            <td>자애와 자비</td>
+            <td>타인의 안녕과 고통에 대한 관심</td>
+          </tr>
+
+          <tr>
+            <td>유교</td>
+            <td>인(仁)</td>
+            <td>배려와 도덕적 수양</td>
+          </tr>
+
+          <tr>
+            <td>이슬람교</td>
+            <td>자비와 나눔</td>
+            <td>자선과 공동체의 책임</td>
+          </tr>
+
+          <tr>
+            <td>힌두교</td>
+            <td>헌신과 자비</td>
+            <td>친절과 적대감의 극복</td>
+          </tr>
+
+          <tr>
+            <td>유대교</td>
+            <td>이웃 사랑과 율법</td>
+            <td>이웃과 나그네에 대한 책임</td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+    <p>
+      이러한 비교는 종교 전체를 하나의 개념으로
+      정의하기 위한 것이 아니라,
+      본문에서 소개한 일부 경서의 가르침을
+      이해하기 쉽게 정리한 것입니다.
+    </p>
+
+    <div class="love-grid">
+
+      <div class="love-card card-peach">
+        <div class="love-symbol">♡</div>
+        <div class="story-label">LOVE</div>
+        <h3>사랑</h3>
+        <p>
+          다른 사람의 존재와 가치를<br>
+          소중하게 바라보는 마음
+        </p>
+      </div>
+
+      <div class="love-card card-purple">
+        <div class="love-symbol">❀</div>
+        <div class="story-label">COMPASSION</div>
+        <h3>자비</h3>
+        <p>
+          다른 사람의 어려움에<br>
+          관심을 기울이는 마음
+        </p>
+      </div>
+
+      <div class="love-card card-green">
+        <div class="love-symbol">❧</div>
+        <div class="story-label">RESPECT</div>
+        <h3>존중</h3>
+        <p>
+          서로의 차이와 선택을<br>
+          인정하는 태도
+        </p>
+      </div>
+
+      <div class="love-card card-yellow">
+        <div class="love-symbol">☀</div>
+        <div class="story-label">SHARING</div>
+        <h3>나눔</h3>
+        <p>
+          따뜻한 관심을<br>
+          구체적인 행동으로 표현하는 일
+        </p>
+      </div>
+
+    </div>
+
+    <p>
+      사랑과 배려, 존중과 나눔은
+      종교적 신앙을 가진 사람뿐 아니라
+      종교를 갖지 않은 사람도
+      각자의 가치관에 따라 실천할 수 있는
+      인간관계의 중요한 가치입니다.
+    </p>
+
+  </section>
+
+  <section class="story-section section-purple">
+
+    <h2>08. 사랑을 일상에서 실천한다는 것</h2>
+
+    <p>
+      사랑에 관한 오래된 가르침은
+      오늘날의 인간관계 속에서
+      어떤 의미를 가질 수 있을까요?
+    </p>
+
+    <p>
+      거창한 행동이 아니더라도
+      일상의 작은 선택을 통해
+      관심과 배려를 표현할 수 있습니다.
+    </p>
+
+    <div class="practice-card card-green">
+
+      <div class="practice-number">01</div>
+
+      <div class="practice-content">
+
+        <div class="story-label">
+          UNDERSTANDING
+        </div>
+
+        <h3>이해하기</h3>
+
+        <p>
+          상대방의 이야기를 충분히 듣고
+          그 사람의 생각과 상황을 살펴봅니다.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="practice-card card-purple">
+
+      <div class="practice-number">02</div>
+
+      <div class="practice-content">
+
+        <div class="story-label">
+          RESPECT
+        </div>
+
+        <h3>존중하기</h3>
+
+        <p>
+          서로의 생각과 가치관이 다를 수 있음을
+          인정하고 상대방의 선택을 존중합니다.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="practice-card card-peach">
+
+      <div class="practice-number">03</div>
+
+      <div class="practice-content">
+
+        <div class="story-label">
+          CONSIDERATION
+        </div>
+
+        <h3>배려하기</h3>
+
+        <p>
+          자신의 말과 행동이 상대방에게
+          어떤 영향을 줄 수 있는지 생각합니다.
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="practice-card card-yellow">
+
+      <div class="practice-number">04</div>
+
+      <div class="practice-content">
+
+        <div class="story-label">
+          SHARING
+        </div>
+
+        <h3>나누기</h3>
+
+        <p>
+          자신의 시간과 관심, 능력을
+          가능한 범위 안에서 자발적으로 나눕니다.
+        </p>
+
+      </div>
+
+    </div>
+
+    <p>
+      다른 사람을 사랑하고 배려하는 일은
+      자신의 감정과 필요를 무시하거나
+      모든 요구를 받아들여야 한다는 뜻은 아닙니다.
+    </p>
+
+    <p>
+      자신과 상대방의 안전, 존엄성,
+      건강한 관계의 경계를 함께 존중하는 것도
+      중요한 삶의 태도입니다.
+    </p>
+
+    <p>
+      서로 다른 종교의 가르침을 살펴보는 시간은
+      자신의 신념을 강요하거나 바꾸기 위한 것이 아니라
+      다양한 관점을 이해하고
+      자신에게 의미 있는 가치를
+      자유롭게 성찰하는 기회가 될 수 있습니다.
+    </p>
+
+  </section>
+
+  <div class="reflection">
+
+    <div class="story-label">
+      TODAY'S REFLECTION
+    </div>
+
+    <h2>❧ 오늘의 인문학 질문</h2>
+
+    <p>
+      01. 지금까지 살펴본 사랑과 자비,
+      배려와 나눔 가운데
+      나에게 가장 의미 있게 다가온 가치는 무엇인가요?
+    </p>
+
+    <p>
+      02. 나와 생각이 다른 사람을 존중하기 위해
+      어떤 태도가 필요할까요?
+    </p>
+
+    <p>
+      03. 오늘 나 자신과 주변 사람들을 위해
+      실천할 수 있는 작은 배려는 무엇인가요?
+    </p>
+
+  </div>
+
+  <div class="story-reference">
+
+    <strong>경서 원전 및 참고 문헌</strong><br><br>
+
+    기독교 · 성경<br>
+    마태복음 22장 34~40절<br>
+    누가복음 10장 25~37절<br><br>
+
+    불교 · 숫타니파타<br>
+    제1품 제8경 자애경
+    (Karaṇīya Mettā Sutta)<br><br>
+
+    유교 · 논어<br>
+    안연편 제12편 제22장<br>
+    위령공편 제15편 제24장<br><br>
+
+    이슬람교 · 꾸란<br>
+    제2장 177절<br>
+    제9장 60절<br><br>
+
+    힌두교 · 바가바드 기타<br>
+    제12장 13~14절<br><br>
+
+    유대교 · 토라<br>
+    레위기 19장 18절, 33~34절<br><br>
+
+    ※ 본문은 여러 종교의 경서에 나타난
+    사랑과 자비, 배려에 관한 가르침을
+    비교종교학 및 인문학적 관점에서 소개한 글입니다.
+    논어 한문 원문을 제외한 경서 문구는
+    특정 번역본의 직접 인용이 아닌 내용 풀이입니다.
+    각 종교 내부에도 다양한 전통과 해석이 존재합니다.
+    일상에서의 실천 사례는
+    루미온의 현대적 재구성입니다.
+
+  </div>
+
+  <div class="story-ending">
+
+    <div class="story-symbol">❧</div>
+
+    <h2>
+      사랑은 마음에서 시작되고,<br>
+      작은 실천을 통해 삶에 스며듭니다.
+    </h2>
+
+    <p>
+      서로의 다름을 이해하고 존중하는 마음,<br>
+      함께 살아가는 오늘을 따뜻하게 만드는 지혜입니다.
+    </p>
+
+    <div class="story-brand">LUMION</div>
+
+    <p>나를 알아가는 배움, 함께 성장하는 시간.</p>
+
+    <a class="back-button"
+       href="archive.html#lecture-library">
+      지혜의 서재로 돌아가기
+    </a>
+
+  </div>
+
+</main>
+
+</body>
+</html>
