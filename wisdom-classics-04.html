@@ -1,0 +1,853 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>세종 – 배움이 세상을 바꾸다 | LUMION</title>
+<link rel="stylesheet" href="style.css">
+<script src="footer.js" defer></script>
+
+<style>
+body {
+  margin: 0;
+  background: #faf8f1;
+  color: #45483e;
+  font-family: 'Pretendard', 'Noto Sans KR', sans-serif;
+  word-break: keep-all;
+}
+.story-nav {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.story-nav a {
+  color: #526747;
+  text-decoration: none;
+  font-size: 14px;
+}
+.story-logo {
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+.story {
+  max-width: 920px;
+  margin: 20px auto 70px;
+  padding: 0 24px;
+}
+.story-header {
+  text-align: center;
+  padding: 45px 0;
+}
+.story-label {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #758466;
+}
+.story-category {
+  font-size: 15px;
+  color: #758466;
+  margin-top: 20px;
+}
+.story-header h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  color: #344c2d;
+  margin: 20px 0;
+}
+.story-subtitle {
+  font-size: 21px;
+  color: #69765c;
+}
+.story-cover {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 24px;
+}
+.person-profile {
+  background: #f0ebdf;
+  padding: 35px;
+  border-radius: 24px;
+  margin-top: 30px;
+}
+.person-profile h2 {
+  font-size: 32px;
+  color: #526747;
+  margin: 10px 0;
+}
+.person-profile p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+.story-intro {
+  padding: 40px 15px;
+  font-size: 18px;
+  line-height: 2;
+}
+.story-section {
+  padding: 35px;
+  margin-bottom: 24px;
+  border-radius: 24px;
+}
+.section-green {
+  background: #eef2e5;
+}
+.section-purple {
+  background: #f1eaf4;
+}
+.section-peach {
+  background: #f8eddf;
+}
+.section-ivory {
+  background: #f0ebdf;
+}
+.story-section h2 {
+  color: #40543a;
+  font-size: 25px;
+  margin-top: 0;
+}
+.story-section p {
+  font-size: 17px;
+  line-height: 2;
+}
+.timeline {
+  padding: 20px;
+  background: rgba(255,255,255,0.65);
+  border-radius: 18px;
+  margin: 25px 0;
+}
+.timeline-item {
+  display: flex;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #dce2d3;
+}
+.timeline-item:last-child {
+  border-bottom: none;
+}
+.timeline-year {
+  min-width: 115px;
+  color: #526747;
+  font-weight: 700;
+}
+.timeline-text {
+  font-size: 16px;
+  line-height: 1.8;
+}
+.classic-quote {
+  background: rgba(255,255,255,0.7);
+  border-left: 4px solid #829474;
+  border-radius: 12px;
+  padding: 25px;
+  margin: 25px 0;
+}
+.classic-original {
+  color: #40543a;
+  font-size: 23px;
+  line-height: 1.8;
+  font-weight: 600;
+}
+.classic-source {
+  color: #758466;
+  font-size: 13px;
+}
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 18px;
+  margin: 25px 0;
+}
+.research-card {
+  background: rgba(255,255,255,0.7);
+  padding: 25px;
+  border-radius: 18px;
+}
+.research-card h3 {
+  color: #40543a;
+  font-size: 21px;
+  margin: 12px 0;
+}
+.research-card p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+.research-symbol {
+  font-size: 32px;
+  color: #526747;
+}
+.growth-flow {
+  margin: 30px 0;
+}
+.flow-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 28px;
+  border-radius: 20px;
+}
+.flow-green {
+  background: #e4eddb;
+}
+.flow-purple {
+  background: #ece2f1;
+}
+.flow-peach {
+  background: #fae6d6;
+}
+.flow-yellow {
+  background: #f7efce;
+}
+.flow-number {
+  font-size: 34px;
+  font-weight: 700;
+  color: #829474;
+  min-width: 50px;
+}
+.flow-content h3 {
+  color: #40543a;
+  font-size: 23px;
+  margin: 8px 0;
+}
+.flow-content p {
+  font-size: 15px;
+  margin: 8px 0;
+  line-height: 1.8;
+}
+.flow-arrow {
+  text-align: center;
+  font-size: 28px;
+  color: #829474;
+  padding: 8px 0;
+}
+.hangeul-display {
+  background: rgba(255,255,255,0.7);
+  border-radius: 20px;
+  padding: 30px;
+  margin: 25px 0;
+  text-align: center;
+}
+.hangeul-letters {
+  font-size: clamp(30px,6vw,52px);
+  letter-spacing: 10px;
+  color: #526747;
+  line-height: 1.8;
+}
+.reflection {
+  background: #fffdf7;
+  border: 1px solid #dce5ce;
+  border-radius: 24px;
+  padding: 35px;
+  margin-top: 35px;
+}
+.reflection h2 {
+  color: #40543a;
+}
+.reflection p {
+  font-size: 17px;
+  line-height: 2;
+}
+.story-reference {
+  font-size: 13px;
+  color: #69765c;
+  line-height: 1.9;
+  padding: 25px 10px;
+}
+.story-ending {
+  text-align: center;
+  padding: 60px 15px;
+  color: #526747;
+  line-height: 1.9;
+}
+.story-ending h2 {
+  font-size: 25px;
+}
+.story-symbol {
+  font-size: 40px;
+  color: #829474;
+}
+.story-brand {
+  margin-top: 40px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+.back-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 13px 28px;
+  border-radius: 30px;
+  background: #526747;
+  color: white;
+  text-decoration: none;
+}
+@media (max-width: 600px) {
+  .story {
+    padding: 0 16px;
+  }
+  .story-section, .reflection, .person-profile {
+    padding: 24px;
+  }
+  .story-section h2 {
+    font-size: 21px;
+  }
+  .story-subtitle {
+    font-size: 17px;
+  }
+  .story-ending h2 {
+    font-size: 21px;
+  }
+  .timeline-item {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .classic-original {
+    font-size: 20px;
+  }
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+  .flow-card {
+    padding: 20px;
+    gap: 15px;
+  }
+  .flow-number {
+    font-size: 25px;
+    min-width: 35px;
+  }
+  .flow-content h3 {
+    font-size: 19px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="story-nav">
+  <a href="archive.html#lecture-library">← 지혜의 서재</a>
+  <a href="index.html" class="story-logo">LUMION</a>
+</header>
+
+<main class="story">
+
+  <div class="story-header">
+    <div class="story-label">LUMION WISDOM LIBRARY</div>
+    <div class="story-category">고전 속 인물과 지혜 · STORY 04</div>
+    <h1>세종 – 배움이 세상을 바꾸다</h1>
+    <div class="story-subtitle">
+      한 사람의 배움에서 모두를 위한 지혜로
+    </div>
+  </div>
+
+  <img class="story-cover"
+       src="wisdom-humanities.png"
+       alt="루미온 고전인문학">
+
+  <div class="person-profile">
+    <div class="story-label">CLASSICAL HUMANITIES · 04</div>
+    <h2>세종 世宗</h2>
+    <p>
+      <strong>생몰연대</strong> : 1397년 ~ 1450년<br>
+      <strong>재위기간</strong> : 1418년 ~ 1450년<br>
+      <strong>시대</strong> : 조선 초기<br>
+      <strong>이름</strong> : 이도(李祹)<br>
+      <strong>신분</strong> : 조선 제4대 국왕<br>
+      <strong>관련 고전</strong> : 세종실록, 훈민정음<br>
+      <strong>주요 업적</strong> : 훈민정음 창제,
+      학문·과학·문화 발전
+    </p>
+  </div>
+
+  <div class="story-intro">
+    <p>
+      우리가 배우는 지식은 어디에 사용될까요?
+      자신의 능력을 키우기 위해서일 수도 있고,
+      더 나은 삶을 살아가기 위해서일 수도 있습니다.
+    </p>
+
+    <p>
+      그러나 한 사람의 배움이
+      다른 사람의 삶을 변화시키고,
+      사회 전체의 발전으로 이어질 수도 있습니다.
+    </p>
+
+    <p>
+      조선의 네 번째 왕 세종은
+      끊임없는 학문 탐구와 연구를 통해
+      새로운 지식과 제도를 만들어간 인물입니다.
+    </p>
+
+    <p>
+      세종의 삶을 통해 배움의 가치가
+      어떻게 개인을 넘어 공동체로 이어질 수 있는지
+      살펴봅니다.
+    </p>
+  </div>
+
+  <section class="story-section section-green">
+    <h2>01. 세종은 어떤 시대를 살았을까?</h2>
+
+    <p>
+      세종이 살았던 조선 초기에는
+      새로운 국가의 제도와 사회 질서를
+      정비하는 일이 중요한 과제였습니다.
+    </p>
+
+    <p>
+      유교를 바탕으로 국가를 운영하면서
+      정치와 교육, 농업과 과학,
+      문화와 법률 등 다양한 분야의 발전이
+      요구되던 시대였습니다.
+    </p>
+
+    <p>
+      세종은 이러한 시대적 과제 속에서
+      학문을 탐구하고 실제 국가 운영에
+      활용하는 데 힘썼습니다.
+    </p>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-year">1397년</div>
+        <div class="timeline-text">
+          태종의 셋째 아들로 태어나다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">1408년</div>
+        <div class="timeline-text">
+          충녕군에 봉해지다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">1418년</div>
+        <div class="timeline-text">
+          조선의 제4대 국왕으로 즉위하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">1420년</div>
+        <div class="timeline-text">
+          집현전을 정비하여 학문 연구와
+          인재 양성을 활성화하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">1429년</div>
+        <div class="timeline-text">
+          조선의 농업 환경과 경험을 반영한
+          농사직설이 편찬되다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">1443년</div>
+        <div class="timeline-text">
+          새로운 문자 훈민정음 28자를 창제하다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">1446년</div>
+        <div class="timeline-text">
+          훈민정음의 창제 목적과 원리를 담은
+          해설서가 반포되다.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-year">1450년</div>
+        <div class="timeline-text">
+          생을 마감하다.
+          그의 시대에 이루어진 학문과 문화의 성과는
+          후대에 이어지다.
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      세종의 업적은 한 사람의 능력만으로
+      이루어진 것은 아니었습니다.
+      여러 분야의 학자와 기술자,
+      관리들의 연구와 협력이 함께한 결과였습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-purple">
+    <h2>02. 세종은 무엇을 공부했을까?</h2>
+
+    <p>
+      세종은 어린 시절부터 독서와 학문에
+      관심이 깊었던 인물로 전해집니다.
+    </p>
+
+    <p>
+      왕이 된 이후에도 경연(經筵)을 통해
+      신하들과 유교 경전과 역사서를 읽고,
+      그 내용을 정치와 현실의 문제에 연결하여
+      토론했습니다.
+    </p>
+
+    <div class="classic-quote">
+      <div class="story-label">CLASSICAL LEARNING</div>
+      <div class="classic-original">
+        경연 經筵
+      </div>
+
+      <p>
+        국왕과 신하들이 경전과 역사서를 읽으며
+        학문을 탐구하고 정치적 문제를 논의하는
+        조선의 교육 및 토론 제도.
+      </p>
+
+      <div class="classic-source">
+        조선왕조실록의 경연 관련 기록을 바탕으로 정리
+      </div>
+    </div>
+
+    <p>
+      조선의 경연에서는 논어와 맹자,
+      대학과 중용 등 유교 경전과
+      여러 역사 문헌이 주요 학습 자료로 활용되었습니다.
+    </p>
+
+    <p>
+      과거의 역사에서 교훈을 얻고,
+      경전에 담긴 정치와 윤리의 원칙을
+      현실의 문제와 연결하여 생각하는 과정이었습니다.
+    </p>
+
+    <p>
+      세종의 학문 탐구는 경전과 역사에만
+      머무르지 않았습니다.
+      농업, 천문학, 음악, 언어와 의학 등
+      백성의 생활과 관련된 분야에도 관심을 기울였습니다.
+    </p>
+
+    <p>
+      이러한 모습은 다양한 학문을 연결하여
+      현실의 문제를 해결하는 배움의 가치를
+      생각하게 합니다.
+    </p>
+  </section>
+
+  <section class="story-section section-peach">
+    <h2>03. 함께 배우고 연구하는 힘</h2>
+
+    <p>
+      세종은 집현전을 중심으로
+      학자들이 경전과 역사, 제도 등을 연구하고
+      국가 운영에 필요한 지식을 축적하도록 했습니다.
+    </p>
+
+    <p>
+      또한 다양한 분야의 전문가들과 함께
+      조선의 환경과 백성들의 생활에 필요한
+      지식과 기술을 발전시켰습니다.
+    </p>
+
+    <div class="research-grid">
+
+      <div class="research-card">
+        <div class="story-label">RESEARCH 01</div>
+        <div class="research-symbol">農</div>
+        <h3>농업과 생활</h3>
+        <p>
+          농사직설을 편찬하여 조선의 기후와 토양,
+          농민들의 경험에 맞는 농업 지식을 정리했습니다.
+        </p>
+      </div>
+
+      <div class="research-card">
+        <div class="story-label">RESEARCH 02</div>
+        <div class="research-symbol">天</div>
+        <h3>천문과 과학</h3>
+        <p>
+          천문 관측과 역법 연구를 발전시키고
+          자격루, 측우기 등 과학 기구의 제작과
+          활용을 추진했습니다.
+        </p>
+      </div>
+
+      <div class="research-card">
+        <div class="story-label">RESEARCH 03</div>
+        <div class="research-symbol">樂</div>
+        <h3>음악과 문화</h3>
+        <p>
+          박연 등과 함께 음악 제도를 정비하고
+          국가의 의례와 음악 문화를 발전시켰습니다.
+        </p>
+      </div>
+
+      <div class="research-card">
+        <div class="story-label">RESEARCH 04</div>
+        <div class="research-symbol">文</div>
+        <h3>문자와 언어</h3>
+        <p>
+          우리말의 소리를 표현할 수 있는
+          새로운 문자 체계를 창제하여
+          의사소통의 가능성을 넓혔습니다.
+        </p>
+      </div>
+
+    </div>
+
+    <p>
+      이러한 성과는 지식을 축적하는 것에서
+      그치지 않고 현실에 적용하는 연구의
+      중요성을 보여줍니다.
+    </p>
+
+    <p>
+      오늘날에도 서로 다른 전문성과 경험을 가진
+      사람들이 함께 질문하고 연구할 때
+      새로운 해결 방법을 발견할 수 있습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-green">
+    <h2>04. 배움의 기회를 넓히다</h2>
+
+    <p>
+      세종의 대표적인 업적은 훈민정음 창제입니다.
+    </p>
+
+    <p>
+      당시에는 한자가 공식적인 문자 생활의
+      중심이었습니다.
+      그러나 우리말과 한문은 언어 체계가 달랐으며,
+      한문을 익히는 데에도 많은 시간과
+      교육의 기회가 필요했습니다.
+    </p>
+
+    <p>
+      세종은 이러한 어려움을 해결하기 위해
+      1443년 새로운 문자 28자를 창제했습니다.
+      1446년에는 문자의 원리와 사용 방법을
+      설명한 훈민정음 해례본이 반포되었습니다.
+    </p>
+
+    <div class="hangeul-display">
+      <div class="story-label">HUNMINJEONGEUM · 1446</div>
+
+      <div class="hangeul-letters">
+        ㄱ ㄴ ㅁ ㅅ ㅇ
+      </div>
+
+      <div class="hangeul-letters">
+        ㆍ ㅡ ㅣ
+      </div>
+
+      <p>
+        발음 기관의 모양과 천지인의 원리를
+        바탕으로 설계된 기본 글자
+      </p>
+    </div>
+
+    <div class="classic-quote">
+      <div class="story-label">THE CLASSICAL TEXT</div>
+
+      <div class="classic-original">
+        予爲此憫然，新制二十八字，
+        欲使人人易習，便於日用耳。
+      </div>
+
+      <p>
+        이를 안타깝게 여겨 새로 스물여덟 글자를
+        만들었으니, 사람들이 쉽게 익혀
+        일상에서 편리하게 사용하도록 하고자 한다.
+      </p>
+
+      <div class="classic-source">
+        훈민정음 해례본 · 어제서문 중 일부
+      </div>
+    </div>
+
+    <p>
+      훈민정음의 서문에는 새로운 문자를 만든
+      목적이 직접적으로 나타나 있습니다.
+      자신의 뜻을 문자로 표현하기 어려운 사람들을
+      고려한 것입니다.
+    </p>
+
+    <p>
+      물론 훈민정음 창제가 곧바로 모든 사람에게
+      평등한 교육 기회를 제공한 것은 아니었습니다.
+      당시의 신분제와 사회적 제약은 여전히 존재했습니다.
+    </p>
+
+    <p>
+      그러나 새로운 문자 체계는 오랜 시간에 걸쳐
+      더 많은 사람이 자신의 생각을 기록하고
+      지식과 문화를 나눌 수 있는 기반이 되었습니다.
+    </p>
+  </section>
+
+  <section class="story-section section-ivory">
+    <h2>05. 배움이 세상을 바꾸는 방법</h2>
+
+    <p>
+      세종의 시대에 이루어진 여러 성과를 살펴보면
+      배움과 연구, 창조와 나눔이라는
+      연결된 가치를 발견할 수 있습니다.
+    </p>
+
+    <div class="growth-flow">
+
+      <div class="flow-card flow-green">
+        <div class="flow-number">01</div>
+        <div class="flow-content">
+          <div class="story-label">LEARNING</div>
+          <h3>배움</h3>
+          <p>
+            독서와 질문을 통해
+            새로운 지식과 관점을 발견합니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-card flow-purple">
+        <div class="flow-number">02</div>
+        <div class="flow-content">
+          <div class="story-label">RESEARCH</div>
+          <h3>연구</h3>
+          <p>
+            서로 다른 생각과 경험을 나누며
+            현실의 문제를 깊이 탐구합니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-card flow-peach">
+        <div class="flow-number">03</div>
+        <div class="flow-content">
+          <div class="story-label">CREATION</div>
+          <h3>창조</h3>
+          <p>
+            배운 지식을 연결하여
+            새로운 방법과 가능성을 만들어냅니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="flow-arrow">↓</div>
+
+      <div class="flow-card flow-yellow">
+        <div class="flow-number">04</div>
+        <div class="flow-content">
+          <div class="story-label">SHARING</div>
+          <h3>나눔</h3>
+          <p>
+            배움의 성과를 다른 사람과 나누고
+            함께 성장할 기회를 넓혀갑니다.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <p>
+      이 네 단계는 세종의 업적을
+      현대의 배움이라는 관점에서
+      재구성한 것입니다.
+    </p>
+
+    <p>
+      오늘날 우리가 배우는 지식 역시
+      자신의 성장에만 머무르지 않고
+      다른 사람의 어려움을 이해하거나
+      공동체의 문제를 해결하는 데 활용될 수 있습니다.
+    </p>
+
+    <p>
+      배움이 나의 삶을 변화시키고,
+      그 변화가 다른 사람에게도
+      새로운 가능성을 열어주는 것.
+    </p>
+
+    <p>
+      그것이 세종의 이야기에서 발견할 수 있는
+      인문학적 가치 가운데 하나입니다.
+    </p>
+  </section>
+
+  <div class="reflection">
+    <div class="story-label">TODAY'S REFLECTION</div>
+    <h2>❧ 오늘의 인문학 질문</h2>
+
+    <p>
+      01. 지금 내가 배우고 있는 지식은
+      나의 삶에 어떤 변화를 가져오고 있나요?
+    </p>
+
+    <p>
+      02. 내가 가진 지식과 경험을
+      다른 사람과 어떻게 나눌 수 있을까요?
+    </p>
+
+    <p>
+      03. 배움과 연구를 통해 해결해 보고 싶은
+      우리 주변의 문제는 무엇인가요?
+    </p>
+  </div>
+
+  <div class="story-reference">
+    <strong>고전 원전 및 참고 문헌</strong><br><br>
+
+    조선왕조실록 · 세종실록<br>
+    세종실록 · 세종 2년 집현전 관련 기록<br>
+    세종실록 · 세종 25년 12월 30일
+    훈민정음 창제 관련 기록<br>
+    세종실록 · 세종 28년 9월 29일
+    훈민정음 관련 기록<br>
+    훈민정음 해례본(1446) · 어제서문 및 제자해<br>
+    농사직설(1429)<br><br>
+
+    <a href="https://sillok.history.go.kr/"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="color:#526747;">
+      국사편찬위원회 조선왕조실록 살펴보기
+    </a>
+
+    <br><br>
+
+    ※ 본문은 세종의 생애와 조선시대의 역사적 기록을
+    바탕으로 작성하였습니다.
+    고전 원문의 한국어 풀이는 이해를 돕기 위해
+    작성하였으며, 배움·연구·창조·나눔의 네 단계는
+    루미온의 현대적 인문학 해석입니다.
+  </div>
+
+  <div class="story-ending">
+    <div class="story-symbol">❧</div>
+
+    <h2>
+      한 사람의 배움이 새로운 가능성을 만들고,<br>
+      나눔으로 이어질 때 세상은 조금씩 변화합니다.
+    </h2>
+
+    <div class="story-brand">LUMION</div>
+    <p>나를 알아가는 배움, 함께 성장하는 시간.</p>
+
+    <a class="back-button" href="archive.html#lecture-library">
+      지혜의 서재로 돌아가기
+    </a>
+  </div>
+
+</main>
+
+</body>
+</html>
