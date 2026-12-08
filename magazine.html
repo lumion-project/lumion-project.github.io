@@ -350,14 +350,47 @@
         <span class="film-play">▷</span>
       </div>
 
-      <div class="magazine-content">
-        <div class="magazine-label">FILM 01</div>
-        <h3>내 안의 가능성에 빛을 켜다</h3>
-        <p>새로운 나를 발견하는 시간.</p>
-        <span class="magazine-status">COMING SOON</span>
-      </div>
+      <article class="magazine-film">
 
-    </article>
+  <div class="film-cover"
+    style="background-image:url('magazine-film-01.png');cursor:pointer;"
+    onclick="document.getElementById('film01Modal').showModal();document.getElementById('film01Video').play();">
+    <span class="film-play">▷</span>
+  </div>
+
+  <div class="magazine-content">
+    <div class="magazine-label">FILM 01</div>
+    <h3>내 안의 가능성에 빛을 켜다</h3>
+    <p>새로운 나를 발견하는 시간.</p>
+    <span class="magazine-status">WATCH FILM</span>
+  </div>
+
+  <dialog id="film01Modal"
+    style="width:90%;max-width:1000px;padding:16px;border:0;border-radius:18px;background:#111;color:white;"
+    onclose="document.getElementById('film01Video').pause();">
+
+    <button
+      style="display:block;margin:0 0 12px auto;background:none;color:white;border:0;font-size:28px;cursor:pointer;"
+      onclick="document.getElementById('film01Modal').close();">
+      ×
+    </button>
+
+    <video id="film01Video"
+      controls playsinline preload="none"
+      style="width:100%;display:block;border-radius:10px;">
+      <source src="magazine-film-01.mp4"
+        type="video/mp4">
+    </video>
+
+  </dialog>
+
+  <style>
+    #film01Modal::backdrop {
+      background:rgba(0,0,0,0.85);
+    }
+  </style>
+
+</article>
 
     <article class="magazine-film">
 
