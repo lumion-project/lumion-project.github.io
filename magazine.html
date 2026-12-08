@@ -388,19 +388,45 @@
 
     <article class="magazine-film">
 
-      <div class="film-cover"
-           style="background-image:url('magazine-film-02.png');">
-        <span class="film-play">▷</span>
-      </div>
+  <div class="film-cover"
+    style="background-image:url('magazine-film-02.png');cursor:pointer;"
+    onclick="document.getElementById('film02Modal').showModal();document.getElementById('film02Video').play();">
+    <span class="film-play">▷</span>
+  </div>
 
-      <div class="magazine-content">
-        <div class="magazine-label">FILM 02</div>
-        <h3>마음에도 쉼표가 필요합니다</h3>
-        <p>잠시 멈추어 마음을 돌아보는 순간.</p>
-        <span class="magazine-status">COMING SOON</span>
-      </div>
+  <div class="magazine-content">
+    <div class="magazine-label">FILM 02</div>
+    <h3>마음에도 쉼표가 필요합니다</h3>
+    <p>잠시 멈추어 마음을 돌아보는 순간.</p>
+    <span class="magazine-status">WATCH FILM</span>
+  </div>
 
-    </article>
+  <dialog id="film02Modal"
+    style="width:94vw;max-width:1600px;max-height:95vh;box-sizing:border-box;padding:12px;border:0;border-radius:18px;background:#111;color:white;"
+    onclose="document.getElementById('film02Video').pause();">
+
+    <button
+      style="display:block;margin:0 0 12px auto;background:none;color:white;border:0;font-size:28px;cursor:pointer;"
+      onclick="document.getElementById('film02Modal').close();">
+      ×
+    </button>
+
+    <video id="film02Video"
+      controls playsinline preload="none"
+      style="width:100%;max-height:85vh;object-fit:contain;display:block;border-radius:10px;">
+      <source src="magazine-film-02.mp4"
+        type="video/mp4">
+    </video>
+
+  </dialog>
+
+  <style>
+    #film02Modal::backdrop {
+      background:rgba(0,0,0,0.85);
+    }
+  </style>
+
+</article>
 
     <article class="magazine-film">
 
