@@ -242,10 +242,61 @@
     <p>바쁜 일상 속, 잠시 마음이 머무는 시간.</p>
   </div>
 
+  <style>
+.magazine-featured {
+  display:grid;
+  grid-template-columns:1.15fr 1fr;
+  align-items:stretch;
+  transition:box-shadow .3s;
+}
+
+.magazine-featured:hover {
+  box-shadow:0 12px 30px rgba(67,91,53,.12);
+}
+
+.magazine-featured .magazine-photo {
+  height:100%;
+  min-height:320px;
+  aspect-ratio:auto;
+}
+
+.magazine-featured .magazine-content {
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:40px;
+}
+
+.featured-link {
+  display:block;
+  text-decoration:none;
+  color:inherit;
+}
+
+@media(max-width:700px) {
+  .magazine-featured {
+    grid-template-columns:1fr;
+  }
+
+  .magazine-featured .magazine-photo {
+    min-height:0;
+    height:auto;
+    aspect-ratio:16/9;
+  }
+
+  .magazine-featured .magazine-content {
+    padding:26px;
+  }
+}
+</style>
+
+<a class="featured-link"
+   href="magazine-essay-01.html">
+
   <article class="magazine-featured">
 
     <div class="magazine-photo"
-         style="background-image:url('magazine-essay-01.png');">
+      style="background-image:url('magazine-essay-01.png');">
     </div>
 
     <div class="magazine-content">
@@ -261,11 +312,15 @@
         오늘은 나 자신에게도 건네봅니다.
       </p>
 
-      <span class="magazine-status">COMING SOON</span>
+      <span class="magazine-status">
+        READ ESSAY →
+      </span>
 
     </div>
 
   </article>
+
+</a>
 
   <div class="magazine-grid">
 
