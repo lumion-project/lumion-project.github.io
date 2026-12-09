@@ -618,3 +618,40 @@ button:focus-visible {
   }
 
 }
+/* LUMION LECTURE - Mobile Design */
+@media (max-width: 760px) {
+
+  .lecture-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .lecture-grid article:has(.lecture-image) {
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden;
+    border-radius: 18px !important;
+  }
+
+  .lecture-image {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    border-radius: 18px !important;
+    object-fit: contain;
+  }
+
+  section:has(.lecture-image) {
+    padding: 24px 12px !important;
+  }
+
+  section:has(.lecture-image) .notice {
+    margin-top: 16px !important;
+    font-size: 12px;
+    line-height: 1.7;
+    word-break: keep-all;
+  }
+
+}
