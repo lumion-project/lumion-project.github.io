@@ -545,3 +545,38 @@ button:focus-visible {
   }
 
 }
+/* LUMION HOME - Mobile Values */
+@media (max-width: 760px) {
+
+  .home-values {
+    margin: 24px auto 0 !important;
+    padding: 8px 4px 0 !important;
+  }
+
+  .home-values > div:first-child {
+    font-size: 24px !important;
+    line-height: 1.2;
+  }
+
+  .home-values > div:nth-child(2) {
+    margin: 8px 0 12px !important;
+    font-size: 10px !important;
+  }
+
+  .home-values h2 {
+    font-size: 22px !important;
+    line-height: 1.5 !important;
+    margin: 0 0 14px !important;
+  }
+
+  .home-values p {
+    font-size: 14px !important;
+    line-height: 1.8 !important;
+    margin: 0 !important;
+  }
+
+  .home-values p br {
+    display: none;
+  }
+
+}
