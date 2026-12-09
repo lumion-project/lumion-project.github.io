@@ -580,3 +580,41 @@ button:focus-visible {
   }
 
 }
+/* LUMION ABOUT - Mobile Design */
+@media (max-width: 760px) {
+
+  .about-visual {
+    padding: 0 8px 16px !important;
+  }
+
+  .about-visual img {
+    width: 100% !important;
+    height: auto !important;
+    border-radius: 16px !important;
+  }
+
+  .about-contact {
+    padding: 24px 16px 32px !important;
+  }
+
+  .about-contact .page-heading {
+    margin-bottom: 20px !important;
+  }
+
+  .about-contact .page-heading h2 {
+    font-size: 24px !important;
+    line-height: 1.5;
+  }
+
+  .about-contact > div:last-child {
+    padding: 24px 16px !important;
+    border-radius: 20px !important;
+  }
+
+  .about-contact p {
+    font-size: 14px;
+    line-height: 1.8;
+    word-break: keep-all;
+  }
+
+}
