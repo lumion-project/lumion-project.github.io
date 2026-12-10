@@ -656,12 +656,18 @@ button:focus-visible {
 
 }
 /* LUMION Lecture Image Balance */
-.lecture-grid .lecture-image {
+.lecture-grid article:has(.lecture-image) {
+  aspect-ratio: 5 / 4 !important;
+  overflow: hidden;
+  border-radius: 20px;
+  padding: 0 !important;
+}
+
+.lecture-grid article .lecture-image {
   display: block;
   width: 100% !important;
-  aspect-ratio: 5 / 4 !important;
-  height: auto !important;
+  height: 100% !important;
+  aspect-ratio: auto !important;
   object-fit: contain !important;
-  background: #faf7ef;
-  border-radius: 20px;
+  margin: 0 !important;
 }
