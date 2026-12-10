@@ -657,7 +657,7 @@ button:focus-visible {
 }
 /* LUMION Lecture Image Balance */
 .lecture-grid article:has(.lecture-image) {
-  aspect-ratio: 5 / 4 !important;
+  aspect-ratio: 16 / 9 !important;
   overflow: hidden;
   border-radius: 20px;
   padding: 0 !important;
