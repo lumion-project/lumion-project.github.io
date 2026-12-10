@@ -655,3 +655,13 @@ button:focus-visible {
   }
 
 }
+/* LUMION Lecture Image Balance */
+.lecture-grid .lecture-image {
+  display: block;
+  width: 100% !important;
+  aspect-ratio: 5 / 4 !important;
+  height: auto !important;
+  object-fit: contain !important;
+  background: #faf7ef;
+  border-radius: 20px;
+}
